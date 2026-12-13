@@ -30,6 +30,133 @@ COMPETITIONS = [
 ]
 MIN_GAP_SECONDS = 6.2
 _last_call = 0.0
+NHL_API = "https://api-web.nhle.com/v1"
+NHL_LOGO = "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Hockey_League_shield_%282%29.svg"
+
+
+def nhl_get(path: str) -> dict:
+    request = Request(NHL_API + path, headers={
+        "User-Agent": "SportsCentreTV/1.0 (personal hockey dashboard)",
+        "Accept": "application/json",
+    })
+    with urlopen(request, timeout=25) as response:
+        return json.load(response)
+
+
+def api_name(value: object) -> str:
+    if isinstance(value, dict):
+        return str(value.get("default") or value.get("Default") or "")
+    return str(value or "")
+
+
+def nhl_game_row(game: dict) -> dict:
+    away = game.get("awayTeam") or {}
+    home = game.get("homeTeam") or {}
+    start = game.get("startTimeUTC") or ""
+    state = str(game.get("gameState") or "TBD").upper()
+    try:
+        kickoff = datetime.fromisoformat(start.replace("Z", "+00:00")).astimezone(UK) if start else None
+    except ValueError:
+        kickoff = None
+    if state in {"LIVE", "CRIT"}:
+        period = (game.get("periodDescriptor") or {}).get("number")
+        clock = (game.get("clock") or {}).get("timeRemaining") or ""
+        status = f"LIVE · P{period} · {clock}" if period else f"LIVE · {clock}".strip(" ·")
+    elif state in {"OFF", "FINAL"}:
+        period_type = ((game.get("gameOutcome") or {}).get("lastPeriodType") or "").upper()
+        status = "FINAL / " + period_type if period_type in {"OT", "SO"} else "FINAL"
+    elif kickoff:
+        status = kickoff.strftime("%a · %H:%M")
+    else:
+        status = state
+    link = game.get("gameCenterLink") or ""
+    return {
+        "id": str(game.get("id") or ""),
+        "date": game.get("gameDate") or "",
+        "timestamp": start,
+        "away": api_name(away.get("name")) or str(away.get("abbrev") or "Away"),
+        "awayAbbrev": str(away.get("abbrev") or ""),
+        "awayLogo": str(away.get("logo") or ""),
+        "awayScore": away.get("score"),
+        "home": api_name(home.get("name")) or str(home.get("abbrev") or "Home"),
+        "homeAbbrev": str(home.get("abbrev") or ""),
+        "homeLogo": str(home.get("logo") or ""),
+        "homeScore": home.get("score"),
+        "status": status,
+        "gameState": state,
+        "url": "https://www.nhl.com" + link if link.startswith("/") else "",
+    }
+
+
+def refresh_nhl_data(now: datetime, previous: dict) -> dict:
+    scoreboard = nhl_get("/score/now")
+    dates = {
+        value for value in (
+            scoreboard.get("prevDate"),
+            scoreboard.get("currentDate"),
+            scoreboard.get("nextDate"),
+            (now - timedelta(days=1)).date().isoformat(),
+            now.date().isoformat(),
+            (now + timedelta(days=1)).date().isoformat(),
+        ) if value
+    }
+    games_by_id: dict[str, dict] = {}
+    current_date = scoreboard.get("currentDate")
+    for date in sorted(dates):
+        payload = scoreboard if date == current_date else nhl_get("/score/" + date)
+        for game in payload.get("games", []):
+            key = str(game.get("id") or "")
+            if key:
+                games_by_id[key] = game
+    cutoff_start, cutoff_end = now - timedelta(hours=24), now + timedelta(hours=24)
+    games = [nhl_game_row(game) for game in games_by_id.values()]
+    games.sort(key=lambda game: game.get("timestamp") or "")
+    scores = []
+    recent = []
+    yesterday = now.astimezone(UK).date() - timedelta(days=1)
+    for row in games:
+        try:
+            kickoff = datetime.fromisoformat(row["timestamp"].replace("Z", "+00:00"))
+        except (ValueError, AttributeError):
+            continue
+        if cutoff_start <= kickoff <= cutoff_end:
+            scores.append(row)
+        if kickoff.astimezone(UK).date() == yesterday and row["gameState"] in {"OFF", "FINAL"}:
+            recent.append(row)
+
+    standings_payload = nhl_get("/standings/now")
+    conferences = {"east": [], "west": []}
+    for item in standings_payload.get("standings", []):
+        abbreviation = str(item.get("conferenceAbbrev") or "").upper()
+        key = "east" if abbreviation in {"E", "EAST"} else "west" if abbreviation in {"W", "WEST"} else ""
+        if not key:
+            continue
+        name = api_name(item.get("teamName")) or str(item.get("teamAbbrev") or "")
+        conferences[key].append({
+            "name": name,
+            "abbrev": str(item.get("teamAbbrev") or ""),
+            "logo": str(item.get("teamLogo") or ""),
+            "conferenceRank": int(item.get("conferenceRank") or 99),
+            "gamesPlayed": item.get("gamesPlayed", 0),
+            "wins": item.get("wins", 0),
+            "losses": item.get("losses", 0),
+            "otLosses": item.get("otLosses", 0),
+            "points": item.get("points", 0),
+            "streakCode": str(item.get("streakCode") or ""),
+            "streakCount": item.get("streakCount", 0),
+        })
+    for rows in conferences.values():
+        rows.sort(key=lambda row: (row["conferenceRank"], row["name"]))
+    old = previous.get("nhl") or {}
+    return {
+        **old,
+        "logo": NHL_LOGO,
+        "scores": scores,
+        "recentResults": recent,
+        "standings": conferences,
+        "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "source": "NHL.com public Web API",
+    }
 
 
 def api_get(path: str, token: str, params: dict | None = None) -> dict:
@@ -251,6 +378,13 @@ def main() -> int:
             leagues[key]["table"] = (old_leagues.get(key) or {}).get("table", [])
         tables_updated_at = last_table
 
+    try:
+        nhl_data = refresh_nhl_data(datetime.now(timezone.utc), previous)
+        print(f"Refreshed NHL scores for {len(nhl_data.get('scores', []))} games and {sum(len(rows) for rows in nhl_data.get('standings', {}).values())} conference standings rows.")
+    except Exception as exc:
+        print(f"NHL refresh failed; retaining previous NHL data: {exc}", file=sys.stderr)
+        nhl_data = previous.get("nhl") or {"scores": [], "recentResults": [], "standings": {"east": [], "west": []}, "news": [], "source": "NHL.com public Web API"}
+
     result = {
         "status": "live",
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
@@ -262,6 +396,7 @@ def main() -> int:
         "logosSource": "Football-Data.org team and competition crests",
         "newsSource": previous.get("newsSource"),
         "news": previous.get("news", []),
+        "nhl": nhl_data,
         "leagues": leagues,
     }
     DATA_FILE.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
