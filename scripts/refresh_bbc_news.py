@@ -160,7 +160,7 @@ def main() -> int:
         nhl_data["newsSource"] = " · ".join(nhl_sources)
         nhl_data["newsUpdatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         payload["nhl"] = nhl_data
-        print(f"Saved {len(nhl_items)} English-language NHL headlines from {len(nhl_sources)} publisher feeds: {
+        print("Saved " + str(len(nhl_items)) + " English-language NHL headlines from " + str(len(nhl_sources)) + " publisher feeds: " + ", ".join(nhl_sources) + ".")
     elif not isinstance(payload.get("nhl"), dict):
         payload["nhl"] = {"scores": [], "recentResults": [], "standings": {"east": [], "west": []}, "news": [], "newsSource": "ESPN NHL · CBS Sports NHL"}
 
