@@ -1,6 +1,10 @@
 name: Refresh football data
 
 on:
+  push:
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/refresh-football-data.yml'
   workflow_dispatch:
   schedule:
     - cron: "*/5 * * * *"
