@@ -7,8 +7,9 @@ A television-first English football Sports Centre demo, designed for the JVC Fir
 This first version is an interactive browser demo. It includes:
 
 - Matchday news panel on the left, with more screen space
-- Compact scores and league table panel on the right
-- Automatic rotation through the Premier League, Championship, League One, League Two and National League every 12 seconds
+- Compact scoreboard panel on the right
+- Full-height results and fixtures view followed by a full-height league table view
+- Automatic rotation across the Premier League, Championship, League One, League Two and National League, advancing every 12 seconds
 - A scrolling Matchday Newswire and live clock/date
 
 **The scores, tables and headlines are illustrative demo content. Live data is not connected yet.**
