@@ -305,13 +305,13 @@ CHAMPIONSHIP_PAGES = (
     ("World Heavyweight Championship", "https://www.wwe.com/classics/titlehistory/world-heavyweight-championship"),
     ("WWE Women's Championship", "https://www.wwe.com/classics/titlehistory/wwe-womens-championship"),
     ("Women's World Championship", "https://www.wwe.com/titlehistory/smackdown-womens-championship"),
-    ("Intercontinental Championship", "https://www.wwe.com/classics/titlehistory/intercontinental"),
+    ("Intercontinental Championship", "https://www.wwe.com/titlehistory/intercontinental-championship"),
     ("United States Championship", "https://www.wwe.com/titlehistory/united-states-championship"),
-    ("Women's Intercontinental Championship", "https://www.wwe.com/titlehistory/womens-intercontinental-championship"),
-    ("Women's United States Championship", "https://www.wwe.com/titlehistory/womens-united-states-championship"),
-    ("World Tag Team Championship", "https://www.wwe.com/titlehistory/world-tag-team-championship"),
-    ("WWE Tag Team Championship", "https://www.wwe.com/titlehistory/wwe-tag-team-championship"),
-    ("WWE Women's Tag Team Championship", "https://www.wwe.com/titlehistory/womens-tag-team-championship"),
+    ("Women's Intercontinental Championship", "https://www.wwe.com/classics/titlehistory/womens-intercontinental-championship"),
+    ("Women's United States Championship", "https://www.wwe.com/classics/titlehistory/womens-united-states-championship"),
+    ("World Tag Team Championship", "https://www.wwe.com/titlehistory/raw-tag-team-championship"),
+    ("WWE Tag Team Championship", "https://www.wwe.com/classics/titlehistory/wwe-tag-team-championship"),
+    ("WWE Women's Tag Team Championship", "https://www.wwe.com/classics/titlehistory/wwe-womens-tag-team-championship"),
     ("NXT Championship", "https://www.wwe.com/titlehistory/nxt-championship"),
     ("NXT Women's Championship", "https://www.wwe.com/titlehistory/nxt-womens-championship"),
     ("NXT Tag Team Championship", "https://www.wwe.com/titlehistory/nxt-tag-team-championship"),
@@ -345,7 +345,7 @@ def fetch_champion(item: tuple[str, str]) -> dict | None:
     except (HTTPError, URLError, TimeoutError):
         return None
     text = plain(" ".join(parser.parts))
-    match = re.search(r"Championship Holder\s+(.+?)(?:\s+Time Held\b|\s+Championship Holders over time\b)", text, re.I)
+    match = re.search(r"Championship Holder\s+(.+?)(?=\s+(?:Time Held\b|Hall of\b|Championship Holders over time\b|Longest Reign\b))", text, re.I)
     if not match:
         return None
     name = plain(match.group(1)).strip(" :-")
