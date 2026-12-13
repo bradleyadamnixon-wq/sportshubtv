@@ -1,28 +1,66 @@
 # Live data sources
 
+## Scope
+
+The dashboard's rotation now follows football-data.org's free competition set:
+
+- England: Premier League and Championship
+- Europe: Champions League and European Championship
+- Portugal: Primeira Liga
+- Netherlands: Eredivisie
+- Germany: Bundesliga
+- France: Ligue 1
+- Italy: Serie A
+- Spain: La Liga
+- Brazil: Serie A
+- World: World Cup
+
+That is 12 competitions. The free plan provides fixtures, tables and delayed scores, with 10 requests per minute. League One, League Two and the National League are not part of the free set.
+
+The three cup competitions (Champions League, European Championship and World Cup) do not have ordinary season tables in this API. Their second rotation view should show group/stage information when available, or a clear cup-stage panel rather than a fake league table.
+
 ## Current state
 
-The dashboard reads `data/live.json` every five minutes. The page can accept story, score and table payloads, while keeping its sample data if the feed is empty or unavailable. Lead stories advance every 60 seconds. The ticker combines news headlines with matches whose status is live.
+The page checks `data/live.json` every five minutes. Lead stories advance every 60 seconds. The ticker combines news headlines with matches marked live by the feed.
 
-The current `data/live.json` is an empty endpoint scaffold; it does not contain real scores or news. The visible match data remains clearly labelled as demo content until a provider is connected.
+The current JSON is an empty endpoint scaffold. The two English demo divisions still have sample data; the other competitions show waiting states until real data is connected. No match results or tables from football-data.org are in the app yet.
 
-## Football scores and tables
+## API integration
 
-API-Football is the best coverage match found for the five English divisions in scope: Premier League, Championship, League One, League Two and National League. Its current Pro plan is listed at $16/month before VAT, with 7,500 requests/day; the free plan allows 100 requests/day, which is too small for useful frequent refreshes across five divisions. Before choosing it, confirm its data display/redistribution terms fit a public GitHub Pages dashboard. Keep its API key in a server-side secret (for example a GitHub Actions secret) and have a scheduled collector publish only the normalized `data/live.json` result. Never put the key in `index.html` or this repository.
+football-data.org uses a registered API token. Never put that token in `index.html`, `data/live.json` or any public file. A server-side collector should read it from a GitHub Actions secret and write a normalized public JSON file. The page should only fetch that JSON. Include the required visible attribution: “Football data provided by the Football-Data.org API”.
 
-Suggested refresh: live fixtures every five minutes while a match is active; tables less frequently and after matchdays. The score/table response should map league keys `premier`, `championship`, `leagueone`, `leaguetwo` and `national`.
+Map the API competition codes to dashboard keys:
 
-Each match is an array in the existing display order:
-`[homeAbbreviation, homeName, homeGoalsOrNull, awayAbbreviation, awayName, awayGoalsOrNull, status, sourceLabel]`.
+| Dashboard key | API code | Competition |
+| --- | --- | --- |
+| `champions` | `CL` | Champions League |
+| `premier` | `PL` | Premier League |
+| `championship` | `ELC` | Championship |
+| `portugal` | `PPL` | Primeira Liga |
+| `netherlands` | `DED` | Eredivisie |
+| `germany` | `BL1` | Bundesliga |
+| `france` | `FL1` | Ligue 1 |
+| `italy` | `SA` | Serie A |
+| `spain` | `PD` | La Liga |
+| `brazil` | `BSA` | Brazilian Serie A |
+| `worldcup` | `WC` | World Cup |
+| `euro` | `EC` | European Championship |
 
-Each table row is:
-`[clubName, played, points, form1, form2, form3, form4, form5]`, where form values are `W`, `D` or `L`.
+Each match in `leagues[key].scores` is:
+`[homeAbbreviation, homeName, homeGoalsOrNull, awayAbbreviation, awayName, awayGoalsOrNull, status, sourceLabel, homeCrestUrl, awayCrestUrl]`.
+
+Each table row in `leagues[key].table` is:
+`[clubName, played, points, form1, form2, form3, form4, form5, crestUrl]`, where form values are `W`, `D` or `L`. The competition object can include `emblem` and `name`. The UI only loads crest images from the provider's HTTPS crests host.
+
+## Logo rights
+
+football-data.org's API supplies competition emblems and team crest URLs, and the dashboard now has image slots for them. Its terms say the graphics remain copyrighted by their legal owners and that the app owner must arrange permission to display them. The URLs alone do not grant those rights. Until rights are confirmed, initials are the safe fallback; do not copy logos into this repo.
 
 ## Football news
 
-BBC Sport provides an official UK football RSS feed, updated ad hoc and often by the minute. Its terms allow people to add the BBC News RSS feed to a website if they leave the feed unchanged and show prominent BBC credit and a nearby link. A custom dashboard that picks/rewrites items into a summary carousel may not fit those conditions; business use requires permission. So we should not copy BBC RSS text into this custom layout until the intended use is confirmed. A licensed news feed or an approved BBC integration is needed for the summary cards.
+BBC Sport has an official UK football RSS feed that is updated ad hoc, often by the minute. For personal use, BBC terms allow adding its News RSS feed to a site if the feed stays unchanged and prominent BBC credit with a nearby hyperlink is included. The terms say not to add the BBC logo or other branding unless it is already embedded in the feed. The app can show a textual “BBC Sport” credit linked to the source story, but it should not add a separate BBC logo. If the app restructures or rewrites RSS content into custom summary cards, confirm that treatment is permitted before connecting it.
 
 A news item in the UI feed shape is:
 `{ "title": "...", "summary": "...", "url": "https://...", "publishedAt": "...", "source": "...", "category": "...", "time": "...", "mark": "NEWS" }`.
 
-The item title, provider summary and source link should be preserved as supplied. The lead box displays one item for roughly one minute, while the ticker cycles the headlines alongside live match scores.
+The lead box displays one story for roughly a minute, with a source link; the ticker cycles news highlights alongside live match scores.
