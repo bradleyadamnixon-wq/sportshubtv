@@ -76,7 +76,10 @@ def match_status(match: dict) -> str:
     kickoff = match.get("utcDate")
     if kickoff:
         try:
-            return datetime.fromisoformat(kickoff.replace("Z", "+00:00")).astimezone(UK).strftime("KO %H:%M")
+            local_kickoff = datetime.fromisoformat(kickoff.replace("Z", "+00:00")).astimezone(UK)
+            if local_kickoff.date() != datetime.now(UK).date():
+                return local_kickoff.strftime("%a %d · KO %H:%M")
+            return local_kickoff.strftime("KO %H:%M")
         except ValueError:
             pass
     return status.replace("_", " ")
@@ -165,15 +168,33 @@ def main() -> int:
 
     now = datetime.now(UK)
     day = now.date().isoformat()
-    # One date-range request supplies all accessible competition fixtures/scores.
-    matches_payload = api_get("/matches", token, {"dateFrom": day, "dateTo": day})
+    # A ten-day window supplies today's results or the next full matchday when today is quiet.
+    window_end = (now + timedelta(days=9)).date().isoformat()
+    matches_payload = api_get("/matches", token, {"dateFrom": day, "dateTo": window_end})
     competitions_payload = api_get("/competitions", token)
     competition_meta = {item.get("code"): item for item in competitions_payload.get("competitions", [])}
-    by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
+    matches_by_code: dict[str, list[tuple[object, dict]]] = {code: [] for _, code, _, _ in COMPETITIONS}
     for match in matches_payload.get("matches", []):
         code = (match.get("competition") or {}).get("code")
-        if code in by_code:
-            by_code[code].append(match_row(match))
+        kickoff = match.get("utcDate")
+        if code not in matches_by_code or not kickoff:
+            continue
+        try:
+            match_day = datetime.fromisoformat(kickoff.replace("Z", "+00:00")).astimezone(UK).date()
+        except ValueError:
+            continue
+        matches_by_code[code].append((match_day, match))
+
+    # Keep one matchday per competition so a full 12-game Championship round fits on TV.
+    by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
+    for code, matches in matches_by_code.items():
+        today_matches = [match for match_day, match in matches if match_day == now.date()]
+        if today_matches:
+            selected_matches = today_matches
+        else:
+            future_days = sorted({match_day for match_day, _ in matches if match_day > now.date()})
+            selected_matches = [match for match_day, match in matches if future_days and match_day == future_days[0]]
+        by_code[code] = [match_row(match) for match in selected_matches]
 
     old_leagues = previous.get("leagues") or {}
     leagues: dict[str, dict] = {}
