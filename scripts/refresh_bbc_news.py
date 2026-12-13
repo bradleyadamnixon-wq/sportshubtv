@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Copy the official BBC Sport football RSS headlines into the dashboard feed."""
+"""Refresh English-language football headlines from BBC, Sky, ESPN and The Guardian."""
 from __future__ import annotations
 
 import html
 import json
 import re
 import sys
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -13,7 +15,13 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "live.json"
-RSS_URL = "http://newsrss.bbc.co.uk/rss/sportonline_uk_edition/football/rss.xml"
+USER_AGENT = "SportsCentreTV/1.0 (personal football dashboard)"
+FEEDS = (
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
+    ("Sky Sports", "https://www.skysports.com/rss/11095"),
+    ("ESPN Soccer", "https://www.espn.com/espn/rss/soccer/news"),
+    ("The Guardian", "https://www.theguardian.com/football/rss"),
+)
 
 
 def plain_text(value: str) -> str:
@@ -21,47 +29,111 @@ def plain_text(value: str) -> str:
     return " ".join(html.unescape(value).split())
 
 
-def main() -> int:
-    request = Request(RSS_URL, headers={"User-Agent": "SportsHubTV/1.0", "Accept": "application/rss+xml, application/xml"})
-    try:
-        with urlopen(request, timeout=25) as response:
-            root = ET.fromstring(response.read())
-    except (HTTPError, URLError, ET.ParseError) as exc:
-        print(f"BBC feed refresh failed: {exc}", file=sys.stderr)
-        return 1
+def local_name(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].casefold()
 
-    items = []
-    channel = root.find("channel")
-    for item in (channel.findall("item") if channel is not None else []):
-        title = plain_text(item.findtext("title", ""))
-        url = (item.findtext("link") or "").strip()
-        summary = plain_text(item.findtext("description", ""))
-        published = (item.findtext("pubDate") or "").strip()
-        if not title or not url:
-            continue
-        items.append({
-            "mark": "NEWS",
-            "category": "Football news",
-            "title": title,
-            "summary": summary,
-            "url": url,
-            "publishedAt": published,
-            "time": "LATEST",
-            "source": "BBC Sport",
+
+def child_text(element: ET.Element, *names: str) -> str:
+    for child in element:
+        if local_name(child.tag) in names:
+            return plain_text("".join(child.itertext()))
+    return ""
+
+
+def entry_link(element: ET.Element) -> str:
+    links = [child for child in element if local_name(child.tag) == "link"]
+    for link in links:
+        rel = link.attrib.get("rel", "alternate").casefold()
+        if rel == "alternate":
+            return link.attrib.get("href") or plain_text("".join(link.itertext()))
+    return links[0].attrib.get("href", "") if links else ""
+
+
+def entry_time(element: ET.Element) -> datetime | None:
+    value = child_text(element, "pubdate", "published", "updated", "date")
+    if not value:
+        return None
+    try:
+        moment = parsedate_to_datetime(value)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment.astimezone(timezone.utc)
+
+
+def main() -> int:
+    items: list[dict] = []
+    available_sources: list[str] = []
+    seen: set[str] = set()
+
+    for source, feed_url in FEEDS:
+        request = Request(feed_url, headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml",
         })
-        if len(items) >= 20:
-            break
+        try:
+            with urlopen(request, timeout=25) as response:
+                root = ET.fromstring(response.read())
+        except (HTTPError, URLError, TimeoutError, ET.ParseError) as exc:
+            print(f"{source} feed refresh failed: {exc}", file=sys.stderr)
+            continue
+
+        available_sources.append(source)
+        entries = [node for node in root.iter() if local_name(node.tag) in {"item", "entry"}]
+        for entry in entries:
+            title = child_text(entry, "title")
+            url = entry_link(entry)
+            published = entry_time(entry)
+            if not title or not url or not published:
+                continue
+            key = re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip()
+            if key in seen:
+                continue
+            seen.add(key)
+            summary = child_text(entry, "description", "summary", "content", "encoded")
+            items.append({
+                "mark": "NEWS",
+                "category": "Football news",
+                "title": title,
+                "summary": summary[:500],
+                "url": url,
+                "publishedAt": published.isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "time": "LATEST",
+                "source": source,
+            })
+
+    items.sort(key=lambda item: item["publishedAt"], reverse=True)
+    # A small quota per publisher keeps international stories visible among the UK feeds.
+    balanced: list[dict] = []
+    counts: dict[str, int] = {}
+    for item in items:
+        source = item["source"]
+        if counts.get(source, 0) >= 8:
+            continue
+        counts[source] = counts.get(source, 0) + 1
+        balanced.append(item)
+    balanced.sort(key=lambda item: item["publishedAt"], reverse=True)
+    balanced = balanced[:32]
 
     try:
         payload = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         payload = {"status": "pending", "leagues": {}}
-    payload["newsSource"] = "BBC Sport"
-    payload["news"] = items
-    payload["newsUpdatedAt"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+    if available_sources:
+        payload["newsSource"] = "English football: " + " · ".join(available_sources)
+        payload["news"] = balanced
+        payload["newsUpdatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+        print(f"Saved {len(balanced)} English-language football headlines from {len(available_sources)} publisher feeds.")
+    else:
+        print("No football news feeds responded; retaining the last available headlines.", file=sys.stderr)
+
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved {len(items)} BBC Sport headlines with source links.")
     return 0
 
 
