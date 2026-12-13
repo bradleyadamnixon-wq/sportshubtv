@@ -42,6 +42,16 @@
       .right-content{padding-top:9px;padding-bottom:10px;gap:7px}.score-row{min-height:42px;padding:5px 7px}.table-section{padding-top:7px}
       .ticker{height:40px;flex-basis:40px}
     }
+    /* Alternate full-height broadcast views: results first, then standings. */
+    .right-content{display:flex;flex-direction:column;flex:1;min-height:0;gap:0;padding:12px 14px}
+    .right-content .score-section,.right-content .table-section{flex:1;min-height:0;display:flex;flex-direction:column}
+    .right-content .table-section{border-top:0;padding-top:0}
+    .right-content .is-hidden{display:none!important}
+    .score-list{flex:1;min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;overflow:hidden}
+    .score-row{min-height:0;padding:10px}
+    .table-wrap{flex:1;min-height:0;overflow:hidden}
+    .league-table{height:100%;min-width:0;table-layout:fixed}
+    .league-table td{padding-top:9px;padding-bottom:9px}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -70,12 +80,12 @@
       <section class="column results-column">
         <div class="panel right-panel">
           <div class="panel-head"><div class="heading-group"><span class="live-dot"></span><h2>Scores &amp; League Table</h2></div><span class="section-tag" id="league-tag">League One</span></div>
-          <div class="right-content">
+          <div class="right-content" id="right-content">
             <section class="score-section">
               <div class="score-heading"><div class="score-title"><span class="live-dot"></span><h3>Live results &amp; fixtures</h3></div><span class="score-note">Illustrative scores</span></div>
               <div class="score-list" id="score-list"></div>
             </section>
-            <section class="table-section">
+            <section class="table-section is-hidden">
               <div class="table-topline"><h3 id="table-heading">League One table</h3><span>Top five · demo</span></div>
               <div class="table-wrap" id="table-wrap"></div>
               <div class="table-disclaimer">Sample standings · updated live tables planned for the full app.</div>
@@ -112,21 +122,22 @@
       {mark:'EFL',category:'League watch',title:'Promotion races tighten as the weekend takes shape',time:'28 MIN AGO'}
     ];
     let currentLeague='premier';
+    let showingTable=false;
     const ROTATION_MS=12000;
     const tickerItems=['DEMO: Charlton Athletic v Wycombe Wanderers · League One','DEMO: Premier League scores and tables','DEMO: Championship matchday updates','DEMO: League Two and National League coverage'];
     const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function renderClock(){const now=new Date();$('#clock-time').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(now);$('#clock-date').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',day:'numeric',month:'long'}).format(now)}
     function renderHeadlines(){ $('#story-list').innerHTML=headlines.map((x,i)=>`<article class="story-card" tabindex="0"><div class="story-mark">${esc(x.mark)}</div><div class="story-copy"><div class="story-category">${esc(x.category)}</div><h4>${esc(x.title)}</h4></div><div class="story-time">${esc(x.time)}</div></article>`).join('');document.querySelectorAll('.story-card').forEach(el=>el.onclick=()=>showToast('Demo story · full article feed will be connected later')) }
-    function renderScores(){const rows=data[currentLeague].scores;$('#score-list').innerHTML=rows.map(m=>{const live=m[6].startsWith('LIVE'),upcoming=m[2]===null&&m[5]===null;return `<article class="score-row" tabindex="0"><div class="score-team home"><span class="team-name">${esc(m[1])}</span><span class="team-abbr">${esc(m[0])}</span></div><div class="score-center ${upcoming?'no-score':''}">${m[2]===null?'–':m[2]}<span>:</span>${m[5]===null?'–':m[5]}</div><div class="score-team away"><span class="team-abbr">${esc(m[3])}</span><span class="team-name">${esc(m[4])}</span></div><div class="score-status ${live?'live':upcoming?'upcoming':''}">${esc(m[6])}</div></article>`}).join('');$('#league-tag').textContent=leagues.find(l=>l.id===currentLeague).name;$('#table-heading').textContent=`${leagues.find(l=>l.id===currentLeague).name} table`}
+    function renderScores(){const rows=data[currentLeague].scores;$('#score-list').innerHTML=rows.map(m=>{const live=m[6].startsWith('LIVE'),upcoming=m[2]===null&&m[5]===null;return `<article class="score-row" tabindex="0"><div class="score-team home"><span class="team-name">${esc(m[1])}</span><span class="team-abbr">${esc(m[0])}</span></div><div class="score-center ${upcoming?'no-score':''}">${m[2]===null?'–':m[2]}<span>:</span>${m[5]===null?'–':m[5]}</div><div class="score-team away"><span class="team-abbr">${esc(m[3])}</span><span class="team-name">${esc(m[4])}</span></div><div class="score-status ${live?'live':upcoming?'upcoming':''}">${esc(m[6])}</div></article>`}).join('');}
     function formHTML(items){return `<span class="form">${items.slice(-5).map(x=>`<i class="${x.toLowerCase()}"></i>`).join('')}</span>`}
     function renderTable(){const rows=data[currentLeague].table;$('#table-wrap').innerHTML=`<table class="league-table"><thead><tr><th>Club</th><th>P</th><th>Pts</th><th>Form</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td class="${r[0]==='Charlton Athletic'?'club-followed':''}"><span class="place">${i+1}</span><span class="club-name">${esc(r[0])}</span></td><td>${r[1]}</td><td>${r[2]}</td><td>${formHTML(r.slice(3))}</td></tr>`).join('')}</tbody></table>`}
     function renderTicker(){const set=[...tickerItems,...tickerItems];$('#ticker-content').innerHTML=set.map(x=>`<span>${esc(x)}</span>`).join('')}
     function showToast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
-    function render(){renderScores();renderTable()}
-    function rotateLeague(){const index=leagues.findIndex(l=>l.id===currentLeague);currentLeague=leagues[(index+1)%leagues.length].id;render()}
+    function render(){const league=leagues.find(l=>l.id===currentLeague);$('#league-tag').textContent=league.name;$('#table-heading').textContent=`${league.name} table`;$('.score-section').classList.toggle('is-hidden',showingTable);$('.table-section').classList.toggle('is-hidden',!showingTable);if(showingTable)renderTable();else renderScores()}
+    function rotateView(){if(showingTable){showingTable=false;const index=leagues.findIndex(l=>l.id===currentLeague);currentLeague=leagues[(index+1)%leagues.length].id}else showingTable=true;render()}
     $('#read-story').onclick=()=>showToast('Demo headline · live football news will be connected in the full build');
-    renderClock();setInterval(renderClock,1000);renderHeadlines();render();renderTicker();setInterval(rotateLeague,ROTATION_MS);
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='Backspace'){currentLeague='premier';render()}});
+    renderClock();setInterval(renderClock,1000);renderHeadlines();render();renderTicker();setInterval(rotateView,ROTATION_MS);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='Backspace'){currentLeague='premier';showingTable=false;render()}});
   </script>
 </body>
 </html>
