@@ -6,15 +6,14 @@ A television-first English football Sports Centre demo, designed for the JVC Fir
 
 This first version is an interactive browser demo. It includes:
 
-- Matchday news panel on the left
-- Scores and fixtures on the right
-- Switchable English league data for the Premier League, Championship, League One, League Two and National League
-- A league table and scrolling Matchday Newswire
-- A live clock and date, with remote-friendly controls
+- Matchday news panel on the left, with more screen space
+- Compact scores and league table panel on the right
+- Automatic rotation through the Premier League, Championship, League One, League Two and National League every 12 seconds
+- A scrolling Matchday Newswire and live clock/date
 
 **The scores, tables and headlines are illustrative demo content. Live data is not connected yet.**
 
-After the GitHub Pages workflow deploys, open the site on your TV in Silk:
+Open the site on your TV in Silk:
 
 https://bradleyadamnixon-wq.github.io/sportshubtv/
 
