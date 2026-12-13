@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:12:52Z",
+  "updatedAt": "2026-12-13T14:13:59Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -834,18 +834,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "CAS",
-          "Casa Pia",
-          null,
-          "CDN",
-          "CD Nacional",
-          null,
-          "KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/6618.png",
-          "https://crests.football-data.org/5529.png"
-        ],
-        [
           "MOR",
           "Moreirense",
           null,
@@ -856,6 +844,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          null,
+          "CDN",
+          "CD Nacional",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
         ],
         [
           "GUI",
@@ -1100,18 +1100,6 @@
           "https://crests.football-data.org/1912.png"
         ],
         [
-          "GRO",
-          "Groningen",
-          3,
-          "FEY",
-          "Feyenoord",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/677.png",
-          "https://crests.football-data.org/675.png"
-        ],
-        [
           "WII",
           "Willem II",
           0,
@@ -1122,6 +1110,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
+        ],
+        [
+          "GRO",
+          "Groningen",
+          3,
+          "FEY",
+          "Feyenoord",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/677.png",
+          "https://crests.football-data.org/675.png"
         ],
         [
           "AZ",
@@ -2386,10 +2386,11 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:12:53Z",
+  "newsUpdatedAt": "2026-12-13T14:13:59Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
+    "championsSource": "WWE.com title history",
     "leagueId": "4444",
     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
     "events": [
@@ -2398,6 +2399,7 @@
         "title": "NXT TLC",
         "date": "2026-12-13",
         "time": "00:00",
+        "timestamp": "2026-12-13T00:00:00+00:00",
         "venue": "",
         "city": "",
         "status": "UPCOMING",
@@ -2411,6 +2413,7 @@
         "title": "John Cena Classic",
         "date": "2026-12-14",
         "time": "",
+        "timestamp": "",
         "venue": "",
         "city": "",
         "status": "UPCOMING",
@@ -2424,6 +2427,7 @@
         "title": "Worlds Collide: Doomsday",
         "date": "2026-12-15",
         "time": "",
+        "timestamp": "",
         "venue": "",
         "city": "",
         "status": "UPCOMING",
@@ -2437,6 +2441,7 @@
         "title": "RAW #1751",
         "date": "2026-12-14",
         "time": "20:00",
+        "timestamp": "2026-12-14T12:00:00",
         "venue": "RAC Arena",
         "city": "Perth, Western Australia",
         "status": "NS",
@@ -2452,6 +2457,7 @@
         "title": "NXT TLC Tables Ladders and Chairs",
         "date": "2026-12-12",
         "time": "19:00",
+        "timestamp": "2026-12-13T00:00:00",
         "venue": "WWE Performance Center",
         "city": "Orlando, Florida",
         "status": "FT",
@@ -2461,7 +2467,50 @@
         "url": "https://www.youtube.com/watch?v=VvZ_DxGsHzY"
       }
     ],
-    "updatedAt": "2026-12-13T14:12:54Z",
+    "champions": [
+      {
+        "title": "Undisputed WWE Championship",
+        "name": "Sami Zayn",
+        "url": "https://www.wwe.com/titlehistory/wwe-championship"
+      },
+      {
+        "title": "World Heavyweight Championship",
+        "name": "Roman Reigns",
+        "url": "https://www.wwe.com/classics/titlehistory/world-heavyweight-championship"
+      },
+      {
+        "title": "WWE Women's Championship",
+        "name": "Tiffany Stratton",
+        "url": "https://www.wwe.com/classics/titlehistory/wwe-womens-championship"
+      },
+      {
+        "title": "Women's World Championship",
+        "name": "Liv Morgan",
+        "url": "https://www.wwe.com/titlehistory/smackdown-womens-championship"
+      },
+      {
+        "title": "United States Championship",
+        "name": "Trick Williams",
+        "url": "https://www.wwe.com/titlehistory/united-states-championship"
+      },
+      {
+        "title": "NXT Championship",
+        "name": "Grayson Waller",
+        "url": "https://www.wwe.com/titlehistory/nxt-championship"
+      },
+      {
+        "title": "NXT Tag Team Championship",
+        "name": "Ultranueva",
+        "url": "https://www.wwe.com/titlehistory/nxt-tag-team-championship"
+      },
+      {
+        "title": "NXT North American Championship",
+        "name": "Jackson Drake",
+        "url": "https://www.wwe.com/titlehistory/nxt-north-american-championship"
+      }
+    ],
+    "championsUpdatedAt": "2026-12-13T14:14:02Z",
+    "updatedAt": "2026-12-13T14:14:02Z",
     "news": [
       {
         "mark": "WWE",
@@ -2470,7 +2519,7 @@
         "summary": "Charlotte Flair says that if she had to pick a team that represented Charlotte Flair, she would select The Dallas Cowboys. Flair is one of the more successful wrestlers of her era, men or women on the WWE roster. That being said, she has been less successful in recent years, last capturing a singles championship…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys",
         "publishedAt": "2026-12-13T14:09:02Z",
-        "time": "3 MIN AGO",
+        "time": "5 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2480,7 +2529,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "25 MIN AGO",
+        "time": "26 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2520,7 +2569,7 @@
         "summary": "DarkState came up short for the AAA Trios Championship at \"WWE NXT\" TLC.",
         "url": "https://www.wrestlinginc.com/2344431/darkstate-comes-up-short-aaa-trios-champs-wwe-nxt-tlc/",
         "publishedAt": "2026-12-13T03:13:42Z",
-        "time": "10 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
