@@ -89,7 +89,7 @@ def get_news() -> list[dict]:
     items: list[dict] = []
     for title, url in parser.items[:8]:
         summary, published = summarize_article(url)
-        title = re.sub(r"\\s+WWE News$", "", title).strip()
+        title = re.sub(r"\s+WWE News$", "", title).strip()
         items.append({
             "mark": "WWE",
             "category": "WWE news",
