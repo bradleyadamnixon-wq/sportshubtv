@@ -116,7 +116,6 @@
 
       <section class="column results-column">
         <div class="panel right-panel">
-          <div class="competition-transition" id="competition-transition" aria-hidden="true"></div>
           <div class="panel-head"><div class="heading-group"><span class="live-dot"></span><h2>Scores &amp; League Table</h2></div><span class="section-tag" id="league-tag">League One</span></div>
           <div class="right-content" id="right-content">
             <section class="score-section">
@@ -133,6 +132,7 @@
       </section>
     </div>
 
+    <div class="competition-transition" id="competition-transition" aria-hidden="true"></div>
     <div class="story-modal" id="story-modal" aria-hidden="true">
       <div class="story-dialog" role="dialog" aria-modal="true" aria-labelledby="story-modal-title">
         <div class="story-modal-head"><div><span class="story-modal-kicker" id="story-modal-source">NEWS</span><h2 id="story-modal-title">News story</h2></div><button class="story-close" id="close-story" type="button" aria-label="Close story">CLOSE ×</button></div>
@@ -277,7 +277,7 @@
       if(showTable)renderTable();else renderScores()
     }
     function showCompetitionTransition(){const el=$('#competition-transition');let label,badge;if(wweView){label='WWE';badge=apiBadge(wweData.logo,'WWE')}else{const league=leagues.find(l=>l.id===currentLeague);label=league?.name||'Football';badge=crest(league?.emblem,label)}el.innerHTML='<div class="competition-transition-brand">'+(badge||'<span class="competition-transition-mark">SC</span>')+'</div><strong>'+esc(label)+'</strong>';el.classList.add('show');clearTimeout(window.competitionTransitionTimer);window.competitionTransitionTimer=setTimeout(()=>el.classList.remove('show'),850)}
-    function rotateView(){const panel=$('.right-panel'),previousKey=wweView?'wwe:'+wweModeIndex:currentLeague;clearTimeout(window.panelTransitionTimer);panel.classList.remove('view-in');panel.classList.add('view-out');window.panelTransitionTimer=setTimeout(()=>{if(wweView){if(wweModeIndex<wweSlides.length-1)wweModeIndex++;else{wweView=false;wweModeIndex=0;currentLeague='premier';showingTable=false}}else if(showingTable||data[currentLeague].scores.length===0){const index=leagues.findIndex(l=>l.id===currentLeague);if(index===leagues.length-1){wweView=true;wweModeIndex=0;showingTable=false}else{currentLeague=leagues[index+1].id;showingTable=false}}else showingTable=true;render();const nextKey=wweView?'wwe:'+wweModeIndex:currentLeague;if(nextKey!==previousKey){currentHeadline=0;renderHeadlines(true);showCompetitionTransition()}panel.classList.remove('view-out');panel.classList.add('view-in');requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.remove('view-in')))},260)}
+    function rotateView(){if($('#story-modal').classList.contains('open'))return;const panel=$('.right-panel'),previousKey=wweView?'wwe:'+wweModeIndex:currentLeague;clearTimeout(window.panelTransitionTimer);panel.classList.remove('view-in');panel.classList.add('view-out');window.panelTransitionTimer=setTimeout(()=>{if(wweView){if(wweModeIndex<wweSlides.length-1)wweModeIndex++;else{wweView=false;wweModeIndex=0;currentLeague='premier';showingTable=false}}else if(showingTable||data[currentLeague].scores.length===0){const index=leagues.findIndex(l=>l.id===currentLeague);if(index===leagues.length-1){wweView=true;wweModeIndex=0;showingTable=false}else{currentLeague=leagues[index+1].id;showingTable=false}}else showingTable=true;render();const nextKey=wweView?'wwe:'+wweModeIndex:currentLeague;if(nextKey!==previousKey){currentHeadline=0;renderHeadlines(true);showCompetitionTransition()}panel.classList.remove('view-out');panel.classList.add('view-in');requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.remove('view-in')))},260)}
     function openStory(story){if(!story?.url){showToast('This story has no source link yet.');return}$('#story-modal-title').textContent=story.title||'News story';$('#story-modal-source').textContent=story.source||'NEWS';$('#story-modal-summary').textContent=story.summary||'This publisher has not supplied a summary.';$('#story-frame').src=story.url;$('#story-new-tab').href=story.url;$('#story-modal').classList.add('open');$('#story-modal').setAttribute('aria-hidden','false')}
     function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-frame').src='about:blank'}
     $('#read-story').onclick=()=>openStory(activeHeadlines()[currentHeadline]);$('#lead-source').onclick=()=>openStory(activeHeadlines()[currentHeadline]);$('#close-story').onclick=closeStory;$('#story-modal').onclick=e=>{if(e.target.id==='story-modal')closeStory()};
