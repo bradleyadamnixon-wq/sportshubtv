@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T15:46:14Z",
+  "updatedAt": "2026-12-13T16:01:17Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -22,20 +22,40 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Arsenal v Bournemouth: Premier League – live",
-      "summary": "⚽ Updates on the 2pm (GMT) kick-off in north London ⚽ Tables | Live scores | Top scorers | Follow us on Instagram Noni Madueke talks to Sky Sports We can’t make excuses, we’ve just gotta go on the pitch and do better than we have been recently. Every game we play, we think we’ll win. Today’s no different. Continue reading...",
+      "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+      "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T15:56:27Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Arsenal 4-1 Bournemouth: Premier League – live reaction",
+      "summary": "⚽ Gunners end winless run with emphatic win ⚽ Tables | Live scores | Top scorers | Follow us on Instagram Noni Madueke talks to Sky Sports We can’t make excuses, we’ve just gotta go on the pitch and do better than we have been recently. Every game we play, we think we’ll win. Today’s no different. Continue reading...",
       "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
-      "publishedAt": "2026-12-13T15:43:51Z",
+      "publishedAt": "2026-12-13T15:55:28Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Serie A | Inter 3-3 Torino: Lautaro rescues a point despite leaky defence",
+      "summary": "Lautaro Martinez scored twice after Nicolò Barella’s equaliser to repeatedly come back, but a point...",
+      "url": "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/",
+      "publishedAt": "2026-12-13T15:54:53Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Coventry v Aston Villa: Premier League – live",
-      "summary": "⚽ Updates from the 4.30pm (GMT) kick-off at the CBS Arena ⚽ Tables | Top scorers | Follow us on Instagram | Mail Michael “There’s no rivalry here for Villa fans,” emails Mike Daniels. “That’s reserved for Birmingham City!” Yes, but then you weren’t the one relegated. So Coventry fans might feel a little differently. Leicester are probably Cov’s biggest rivals historically, but Villa are not far behind. Continue reading...",
+      "summary": "⚽ Updates from the 4.30pm (GMT) kick-off at the CBS Arena ⚽ Tables | Top scorers | Follow us on Instagram | Mail Michael Coventry (3-4-2-1): Rushworth; Thomas, Pinnock, Mfuni; Van Ewijk, Torp, Hamer, Dasilva; Sakamoto, Rudoni; Thomas-Asante. Subs: Bentley, Grimes, Yirenkyi, Mason-Clark, Onyeka, Latibeaudiere, Amenda, Gboho, Cherif. Aston Villa (4-2-3-1): Suzuki; Harwood-Bellis, Lindelof, Mings, Maatsen; Kamara, Goretzka; Mbaye, McGinn, Manzambi; Jackson. Subs: Bizot, Cash, Barkley, Buendia, Torr",
       "url": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
-      "publishedAt": "2026-12-13T15:37:37Z",
+      "publishedAt": "2026-12-13T15:50:19Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
@@ -88,16 +108,6 @@
       "publishedAt": "2026-12-13T14:46:12Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Gattuso: ‘Lazio showed courage against Roma, we have set the path now’",
-      "summary": "Gennaro Gattuso praises ‘courageous’ Lazio for beating Roma, but won’t be drawn on a Scudetto...",
-      "url": "https://football-italia.net/gattuso-lazio-showed-courage-against-roma/",
-      "publishedAt": "2026-12-13T14:44:40Z",
-      "time": "LATEST",
-      "source": "Football Italia"
     },
     {
       "mark": "NEWS",
@@ -192,16 +202,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Who am I? Guess WSL star No 15",
-      "summary": "Work out the identity of today's player in as few attempts as possible.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0j305wj3xzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T07:24:21Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante",
       "summary": "Toni Martínez completed his hat-trick from the spot deep in stoppage time, earning Alavés a 3-3 draw at Levante and cancelling out Petar Ratkov's treble. The result keeps Alavés unbeaten in seven games, while Levante have now gone seven league games without a win. The post Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/13/toni-martinez-hat-trick-cancels-out-ratkov-treble-as-levante-and-alaves-draw-3-3",
@@ -278,16 +278,6 @@
       "publishedAt": "2026-12-12T21:49:07Z",
       "time": "LATEST",
       "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "FC Porto vs Estrela da Amadora Prediction: Easy win for the Dragons - Telecom Asia Sport",
-      "summary": "FC Porto vs Estrela da Amadora Prediction: Easy win for the Dragons Telecom Asia Sport",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaTBFeGxiMTdVNWV4VEJ5RFQ0SWlCZ2dNOG5PaDQ3eVdNLW1lVDR3Qmp0bzVFTnRySmRYQXhnZnpVQ1M1eXRSMHNEUUFWU2RDa1dsbmRaUDVGanRiZWJYcS1qeko5Tm5GYWdQMGxYNy12NF8xU1JKdHh3NFdHdUdIREdCdjhEVlB1VWgzRzctWTZENGdQMUZXU0Vrdkl5VGxpUW9CM2pEYXhtWlpaZmc1eUxFV0k0ZURFYjFoWmw2NXY1M0E5dHVPQ1h6Uk1PM0VfeUJUUWZadGVVaE8zbnc?oc=5",
-      "publishedAt": "2026-12-12T21:20:24Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -432,12 +422,32 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Académico de Viseu - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 11/12/2026 - TNT Sports",
+      "summary": "Académico de Viseu - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 11/12/2026 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW5OSFF2RkctbnNrM3RrUVRDZllQamozTU5YTkpKSFVjMUVIcjlNaHFob0Ywb3hjdWJ0R2Qtcko1Y0xXSGM0QUNwR2xxQVNCd3MyQ3EyT2VKVERTVXdEcFpVMjZoM3RsY3VmY3c4c05EZHFXRFY3N3VqRm12VjQ5VlhWbkVXNTktLW5RaDlERDlrazBUdG9DNjRleU5zaGxTeVlGbGw5TEhlYW1McmVMMVV3?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Kubo leads Real Sociedad comeback from 2-0 down to beat Torreense 3-2 in Europa League",
       "summary": "Real Sociedad scored three times from the 73rd minute to beat Torreense 3-2 at Anoeta, with Takefusa Kubo scoring once and assisting another. The win ended a run of five straight defeats and moved Matarazzo's side up the league-phase table. The post Kubo leads Real Sociedad comeback from 2-0 down to beat Torreense 3-2 in Europa League appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/11/kubo-inspires-real-sociedad-to-come-from-two-down-and-beat-torreense-3-2",
       "publishedAt": "2026-12-11T07:13:35Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "FC Vizela - Portimonense Live - Primeira Liga: Football Scores & Highlights - 01/10/2022 - TNT Sports",
+      "summary": "FC Vizela - Portimonense Live - Primeira Liga: Football Scores & Highlights - 01/10/2022 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUGtadXhmMlY4SXJDMVQ0SmhTQ1lKbHFJNHhKcmJqQTR5WFNWdW44MXQ5ekJhSTJpSWZlZmxBSlJaN0dURWZ2ZDJtU2xRanM1RHR5MVV4UGp1WURNVjhsY1o5dzA5TEJPbkFBZWptWmJ4VHlOUXlDZU1NWklnREVmOHhFSjQ4VERyRzRKWFhPMzc4b2pETUZlbTFYUjVZaHlMUEVTZE5RQUc?oc=5",
+      "publishedAt": "2026-12-11T04:28:12Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -488,16 +498,6 @@
       "publishedAt": "2026-12-10T09:07:45Z",
       "time": "LATEST",
       "source": "BBC Sport Champions League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
-      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFk4SWdaSHhfQ1AwM3JpMWF0T0xiWHNHLWpwamJDMElKaFdnR0xxOGI2SGkwX09XSEZLblFJYjRycGlySEdzT0dGLVVSVk9JeTd5N2FTM0VRVEhnbkREbWV1akd5enp3THl2bEJ6bkN2WERzb2pZR0JhQnR6M0lPSlA3eHBGdkpMUFlpYjBmaTJtQnRnamJMcldpYjAwNEQ4bnplRGs4OVo3TW9jaWJF?oc=5",
-      "publishedAt": "2026-12-10T08:32:54Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -942,6 +942,9 @@
           "name": "Carolina Hurricanes",
           "abbrev": "CAR",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 1,
           "conferenceRank": 1,
           "gamesPlayed": 31,
           "wins": 24,
@@ -955,6 +958,9 @@
           "name": "New Jersey Devils",
           "abbrev": "NJD",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 2,
           "conferenceRank": 2,
           "gamesPlayed": 33,
           "wins": 25,
@@ -968,6 +974,9 @@
           "name": "Ottawa Senators",
           "abbrev": "OTT",
           "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 1,
           "conferenceRank": 3,
           "gamesPlayed": 35,
           "wins": 22,
@@ -981,6 +990,9 @@
           "name": "Florida Panthers",
           "abbrev": "FLA",
           "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 2,
           "conferenceRank": 4,
           "gamesPlayed": 33,
           "wins": 20,
@@ -994,6 +1006,9 @@
           "name": "Tampa Bay Lightning",
           "abbrev": "TBL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 3,
           "conferenceRank": 5,
           "gamesPlayed": 31,
           "wins": 17,
@@ -1007,6 +1022,9 @@
           "name": "Montréal Canadiens",
           "abbrev": "MTL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 4,
           "conferenceRank": 6,
           "gamesPlayed": 34,
           "wins": 16,
@@ -1020,6 +1038,9 @@
           "name": "Boston Bruins",
           "abbrev": "BOS",
           "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 5,
           "conferenceRank": 7,
           "gamesPlayed": 31,
           "wins": 18,
@@ -1033,6 +1054,9 @@
           "name": "New York Islanders",
           "abbrev": "NYI",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 3,
           "conferenceRank": 8,
           "gamesPlayed": 32,
           "wins": 14,
@@ -1046,6 +1070,9 @@
           "name": "Washington Capitals",
           "abbrev": "WSH",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 4,
           "conferenceRank": 9,
           "gamesPlayed": 30,
           "wins": 17,
@@ -1059,6 +1086,9 @@
           "name": "New York Rangers",
           "abbrev": "NYR",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 5,
           "conferenceRank": 10,
           "gamesPlayed": 32,
           "wins": 16,
@@ -1072,6 +1102,9 @@
           "name": "Buffalo Sabres",
           "abbrev": "BUF",
           "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 6,
           "conferenceRank": 11,
           "gamesPlayed": 32,
           "wins": 14,
@@ -1085,6 +1118,9 @@
           "name": "Columbus Blue Jackets",
           "abbrev": "CBJ",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 6,
           "conferenceRank": 12,
           "gamesPlayed": 30,
           "wins": 14,
@@ -1098,6 +1134,9 @@
           "name": "Toronto Maple Leafs",
           "abbrev": "TOR",
           "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 7,
           "conferenceRank": 13,
           "gamesPlayed": 33,
           "wins": 12,
@@ -1111,6 +1150,9 @@
           "name": "Pittsburgh Penguins",
           "abbrev": "PIT",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 7,
           "conferenceRank": 14,
           "gamesPlayed": 33,
           "wins": 13,
@@ -1124,6 +1166,9 @@
           "name": "Philadelphia Flyers",
           "abbrev": "PHI",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 8,
           "conferenceRank": 15,
           "gamesPlayed": 34,
           "wins": 11,
@@ -1137,6 +1182,9 @@
           "name": "Detroit Red Wings",
           "abbrev": "DET",
           "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 8,
           "conferenceRank": 16,
           "gamesPlayed": 32,
           "wins": 10,
@@ -1152,6 +1200,9 @@
           "name": "Edmonton Oilers",
           "abbrev": "EDM",
           "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 1,
           "conferenceRank": 1,
           "gamesPlayed": 35,
           "wins": 24,
@@ -1165,6 +1216,9 @@
           "name": "Minnesota Wild",
           "abbrev": "MIN",
           "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 1,
           "conferenceRank": 2,
           "gamesPlayed": 35,
           "wins": 22,
@@ -1178,6 +1232,9 @@
           "name": "Vegas Golden Knights",
           "abbrev": "VGK",
           "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 2,
           "conferenceRank": 3,
           "gamesPlayed": 34,
           "wins": 19,
@@ -1191,6 +1248,9 @@
           "name": "Colorado Avalanche",
           "abbrev": "COL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 2,
           "conferenceRank": 4,
           "gamesPlayed": 32,
           "wins": 20,
@@ -1204,6 +1264,9 @@
           "name": "Dallas Stars",
           "abbrev": "DAL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 3,
           "conferenceRank": 5,
           "gamesPlayed": 31,
           "wins": 20,
@@ -1217,6 +1280,9 @@
           "name": "Nashville Predators",
           "abbrev": "NSH",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 4,
           "conferenceRank": 6,
           "gamesPlayed": 33,
           "wins": 17,
@@ -1230,6 +1296,9 @@
           "name": "Utah Mammoth",
           "abbrev": "UTA",
           "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 5,
           "conferenceRank": 7,
           "gamesPlayed": 34,
           "wins": 18,
@@ -1243,6 +1312,9 @@
           "name": "St. Louis Blues",
           "abbrev": "STL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 6,
           "conferenceRank": 8,
           "gamesPlayed": 33,
           "wins": 17,
@@ -1256,6 +1328,9 @@
           "name": "Winnipeg Jets",
           "abbrev": "WPG",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 7,
           "conferenceRank": 9,
           "gamesPlayed": 35,
           "wins": 16,
@@ -1269,6 +1344,9 @@
           "name": "Anaheim Ducks",
           "abbrev": "ANA",
           "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 3,
           "conferenceRank": 10,
           "gamesPlayed": 34,
           "wins": 15,
@@ -1282,6 +1360,9 @@
           "name": "San Jose Sharks",
           "abbrev": "SJS",
           "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 4,
           "conferenceRank": 11,
           "gamesPlayed": 36,
           "wins": 15,
@@ -1295,6 +1376,9 @@
           "name": "Seattle Kraken",
           "abbrev": "SEA",
           "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 5,
           "conferenceRank": 12,
           "gamesPlayed": 31,
           "wins": 14,
@@ -1308,6 +1392,9 @@
           "name": "Calgary Flames",
           "abbrev": "CGY",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 6,
           "conferenceRank": 13,
           "gamesPlayed": 34,
           "wins": 14,
@@ -1321,6 +1408,9 @@
           "name": "Los Angeles Kings",
           "abbrev": "LAK",
           "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 7,
           "conferenceRank": 14,
           "gamesPlayed": 30,
           "wins": 13,
@@ -1334,6 +1424,9 @@
           "name": "Chicago Blackhawks",
           "abbrev": "CHI",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 8,
           "conferenceRank": 15,
           "gamesPlayed": 34,
           "wins": 12,
@@ -1347,6 +1440,9 @@
           "name": "Vancouver Canucks",
           "abbrev": "VAN",
           "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 8,
           "conferenceRank": 16,
           "gamesPlayed": 35,
           "wins": 7,
@@ -1358,7 +1454,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-13T15:46:14Z",
+    "updatedAt": "2026-12-13T16:01:17Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1423,7 +1519,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-13T15:46:19Z"
+    "newsUpdatedAt": "2026-12-13T16:01:23Z"
   },
   "leagues": {
     "champions": {
@@ -1438,37 +1534,37 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "SUN",
-          "Sunderland",
-          2,
-          "NOT",
-          "Nottingham",
-          2,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
-        ],
-        [
           "ARS",
           "Arsenal",
-          4,
+          null,
           "BOU",
           "Bournemouth",
-          1,
-          "LIVE",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
         ],
         [
+          "SUN",
+          "Sunderland",
+          null,
+          "NOT",
+          "Nottingham",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
+        ],
+        [
           "BHA",
           "Brighton Hove",
-          2,
+          null,
           "EVE",
           "Everton",
-          1,
-          "LIVE",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/397.png",
           "https://crests.football-data.org/62.png"
@@ -1778,17 +1874,29 @@
         [
           "LIN",
           "Lincoln City",
-          2,
+          null,
           "NOR",
           "Norwich",
-          2,
-          "LIVE",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1126.png",
           "https://crests.football-data.org/68.png"
         ]
       ],
       "recentResults": [
+        [
+          "SHE",
+          "Sheffield Utd",
+          3,
+          "BUR",
+          "Burnley",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/356.png",
+          "https://crests.football-data.org/328.png"
+        ],
         [
           "CHA",
           "Charlton",
@@ -1824,18 +1932,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/59.png",
           "https://crests.football-data.org/342.png"
-        ],
-        [
-          "SHE",
-          "Sheffield Utd",
-          3,
-          "BUR",
-          "Burnley",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/356.png",
-          "https://crests.football-data.org/328.png"
         ],
         [
           "WOL",
@@ -2184,11 +2280,11 @@
         [
           "CAS",
           "Casa Pia",
-          0,
+          null,
           "CDN",
           "CD Nacional",
-          0,
-          "LIVE",
+          null,
+          "KO 15:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/6618.png",
           "https://crests.football-data.org/5529.png"
@@ -2196,11 +2292,11 @@
         [
           "MOR",
           "Moreirense",
-          1,
+          null,
           "FAM",
           "Famalicão",
-          0,
-          "LIVE",
+          null,
+          "KO 15:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
@@ -2476,11 +2572,11 @@
         [
           "PSV",
           "PSV",
-          4,
+          null,
           "TEL",
           "Telstar",
-          1,
-          "FT",
+          null,
+          "KO 11:15",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/674.png",
           "https://crests.football-data.org/1912.png"
@@ -2488,11 +2584,11 @@
         [
           "WII",
           "Willem II",
-          0,
+          null,
           "ADO",
           "Den Haag",
-          0,
-          "FT",
+          null,
+          "KO 13:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
@@ -2500,11 +2596,11 @@
         [
           "GRO",
           "Groningen",
-          6,
+          null,
           "FEY",
           "Feyenoord",
-          5,
-          "FT",
+          null,
+          "KO 13:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/677.png",
           "https://crests.football-data.org/675.png"
@@ -2828,18 +2924,6 @@
           "https://crests.football-data.org/19.png"
         ],
         [
-          "BVB",
-          "Dortmund",
-          4,
-          "FCA",
-          "Augsburg",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/4.png",
-          "https://crests.football-data.org/16.png"
-        ],
-        [
           "KOE",
           "1. FC Köln",
           4,
@@ -2852,16 +2936,16 @@
           "https://crests.football-data.org/721.png"
         ],
         [
-          "VFB",
-          "Stuttgart",
+          "BVB",
+          "Dortmund",
+          4,
+          "FCA",
+          "Augsburg",
           2,
-          "UNB",
-          "Union Berlin",
-          1,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/10.png",
-          "https://crests.football-data.org/28.png"
+          "https://crests.football-data.org/4.png",
+          "https://crests.football-data.org/16.png"
         ],
         [
           "SCP",
@@ -2874,6 +2958,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/29.png",
           "https://crests.football-data.org/719.png"
+        ],
+        [
+          "VFB",
+          "Stuttgart",
+          2,
+          "UNB",
+          "Union Berlin",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/10.png",
+          "https://crests.football-data.org/28.png"
         ]
       ],
       "table": [
@@ -3084,11 +3180,11 @@
         [
           "FCL",
           "Lorient",
-          0,
+          null,
           "LIL",
           "Lille",
-          0,
-          "LIVE",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/525.png",
           "https://crests.football-data.org/521.png"
@@ -3132,6 +3228,18 @@
           "https://crests.football-data.org/531.png"
         ],
         [
+          "NIC",
+          "Nice",
+          1,
+          "RCL",
+          "RC Lens",
+          2,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/522.png",
+          "https://crests.football-data.org/546.png"
+        ],
+        [
           "ANG",
           "Angers SCO",
           1,
@@ -3154,18 +3262,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/533.png",
           "https://crests.football-data.org/535.png"
-        ],
-        [
-          "NIC",
-          "Nice",
-          1,
-          "RCL",
-          "RC Lens",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/522.png",
-          "https://crests.football-data.org/546.png"
         ],
         [
           "PSG",
@@ -3388,11 +3484,11 @@
         [
           "LAZ",
           "Lazio",
-          2,
+          null,
           "ROM",
           "Roma",
-          1,
-          "FT",
+          null,
+          "KO 11:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/110.png",
           "https://crests.football-data.org/100.png"
@@ -3400,11 +3496,11 @@
         [
           "INT",
           "Inter",
-          2,
+          null,
           "TOR",
           "Torino",
-          3,
-          "LIVE",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/108.png",
           "https://crests.football-data.org/586.png"
@@ -3702,11 +3798,11 @@
         [
           "ATL",
           "Atleti",
-          2,
+          null,
           "VAL",
           "Valencia",
-          2,
-          "FT",
+          null,
+          "KO 13:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/78.png",
           "https://crests.football-data.org/95.png"
@@ -3714,11 +3810,11 @@
         [
           "DEP",
           "Deportivo",
-          1,
+          null,
           "ATH",
           "Athletic",
-          0,
-          "LIVE",
+          null,
+          "KO 15:15",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/560.png",
           "https://crests.football-data.org/77.png"
@@ -4022,7 +4118,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T15:46:19Z",
+  "newsUpdatedAt": "2026-12-13T16:01:23Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -4189,8 +4285,8 @@
         "image": "https://www.wwe.com/f/styles/og_image/public/all/2024/06/NXTWomansNorthAmericanTitle_06042024ak_0246_cropped--b4444599d4992d72a2f5b9de4e4ecd7b.png"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T15:46:21Z",
-    "updatedAt": "2026-12-13T15:46:21Z",
+    "championsUpdatedAt": "2026-12-13T16:01:25Z",
+    "updatedAt": "2026-12-13T16:01:25Z",
     "news": [
       {
         "mark": "WWE",
@@ -4199,7 +4295,7 @@
         "summary": "John Cena reflects on his final pro wrestling match on the one year anniversary of his bout with Gunther last year. On December 13th 2025, Cena would partake in his final ever wrestling match, taking on Gunther in singles action after the Austrian won the 'Last Time Is Now' tournament to earn the bout. This…",
         "url": "https://www.fightful.com/wrestling-news/john-cena-reflects-on-one-year-anniversary-of-his-retirement-match-in-closing-a-door-a-greater-one-opened",
         "publishedAt": "2026-12-13T15:22:16Z",
-        "time": "24 MIN AGO",
+        "time": "39 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4209,7 +4305,7 @@
         "summary": "Charlotte Flair speaks on working with Nikki Bella in 2015 and how she had to grow into being Divas Champion during her run. In September of 2015, Charlotte would challenge for the WWE Divas Championship as Nikki Bella would be on the cusp of becoming the longest reigning Divas Champion of all time. She would…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like",
         "publishedAt": "2026-12-13T15:01:43Z",
-        "time": "44 MIN AGO",
+        "time": "59 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4239,7 +4335,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "1 HR AGO",
+        "time": "2 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -4259,7 +4355,7 @@
         "summary": "AEW's Swerve Strickland recalled meeting The Rock in WWE and expressed admiration for him while explaining why he didn't model his character after him.",
         "url": "https://www.wrestlinginc.com/2343071/aew-swerve-strickland-the-rock-wwe/",
         "publishedAt": "2026-12-13T04:59:00Z",
-        "time": "10 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4319,7 +4415,7 @@
         "summary": "Romeo Moreno and Noam Dar became NXT Tag Team Champions at \"WWE NXT\" TLC.",
         "url": "https://www.wrestlinginc.com/2344413/romeo-moreno-noam-dar-overcome-wwe-nxt-tag-team-champions-tlc-match/",
         "publishedAt": "2026-12-13T00:51:01Z",
-        "time": "14 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4329,7 +4425,7 @@
         "summary": "The dream match between The Rock and Roman Reigns in WWE seems unlikely to happen, a sentiment shared by a WWE Hall of Famer.",
         "url": "https://www.wrestlinginc.com/2343065/wwe-jbl-roman-reigns-the-rock-time-passed-hall-fame/",
         "publishedAt": "2026-12-12T22:00:00Z",
-        "time": "17 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4339,7 +4435,7 @@
         "summary": "This is Wrestling Inc.'s live blog for \"WWE NXT\" TLC 2026, with an NXT Championship match pitting titleholder Grayson Waller against Mason Rook!",
         "url": "https://www.wrestlinginc.com/2344250/wwe-nxt-tables-ladders-chairs-december-12-2026/",
         "publishedAt": "2026-12-12T21:00:00Z",
-        "time": "18 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4349,7 +4445,7 @@
         "summary": "Spike Dudley, who recently signed a Legends deal with WWE, has discussed what he hopes to gain from it.",
         "url": "https://www.wrestlinginc.com/2343127/spike-dudley-benefits-wwe-legends-deal/",
         "publishedAt": "2026-12-12T21:00:00Z",
-        "time": "18 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
