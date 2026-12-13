@@ -226,7 +226,8 @@ def main() -> int:
         "leagues": leagues,
     }
     DATA_FILE.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Updated scores for {len(COMPETITIONS)} competitions; tables refreshed: {refresh_tables}.")
+    total_fixtures = sum(len(rows) for rows in by_code.values())
+    print(f"API returned {len(matches_payload.get('matches', []))} matches; {total_fixtures} matched the 12 dashboard competitions. Tables refreshed: {refresh_tables}.")
     return 0
 
 
