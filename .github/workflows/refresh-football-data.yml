@@ -47,6 +47,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/live.json
           git commit -m "Refresh live football data"
+          git pull --rebase origin main
           git push
       - name: Configure Pages
         uses: actions/configure-pages@v5
