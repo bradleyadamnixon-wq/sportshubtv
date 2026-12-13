@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh English-language football headlines from UK and league-focused publishers."""
+"""Refresh English-language football and NHL headlines from publisher feeds."""
 from __future__ import annotations
 
 import html
@@ -20,6 +20,7 @@ NON_ENGLISH = re.compile(r"[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]")
 STREAM_PROMO = re.compile(r"\b(live[- ]stream(?:ing)?|streaming links|watch(?:ing)? (?:the )?(?:match|game) live|free streaming|watch live for free|sports stream)\b", re.I)
 FEEDS = (
     ("ESPN NHL", "https://www.espn.com/espn/rss/nhl/news"),
+    ("CBS Sports NHL", "https://www.cbssports.com/rss/headlines/nhl/"),
     ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
     ("BBC Sport Premier League", "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml"),
     ("BBC Sport Champions League", "https://feeds.bbci.co.uk/sport/football/champions-league/rss.xml"),
@@ -34,6 +35,7 @@ FEEDS = (
     ("Get French Football News", "https://www.getfootballnewsfrance.com/feed/"),
     ("Get Belgian & Dutch Football News", "https://getfootballnewsbene.com/feed/"),
 )
+NHL_SOURCES = {"ESPN NHL", "CBS Sports NHL"}
 
 
 def plain_text(value: str) -> str:
@@ -112,8 +114,8 @@ def main() -> int:
             if re.search(r"\.(?:cn|hk|tw)(?:/|$)", url, re.I):
                 continue
             items.append({
-                "mark": "NHL" if source == "ESPN NHL" else "NEWS",
-                "category": "NHL news" if source == "ESPN NHL" else "Football news",
+                "mark": "NHL" if source in NHL_SOURCES else "NEWS",
+                "category": "NHL news" if source in NHL_SOURCES else "Football news",
                 "title": title,
                 "summary": summary[:500],
                 "url": url,
@@ -128,7 +130,7 @@ def main() -> int:
     counts: dict[str, int] = {}
     for item in items:
         source = item["source"]
-        if counts.get(source, 0) >= (8 if source == "ESPN NHL" else 4):
+        if counts.get(source, 0) >= (6 if source in NHL_SOURCES else 4):
             continue
         counts[source] = counts.get(source, 0) + 1
         balanced.append(item)
@@ -140,9 +142,10 @@ def main() -> int:
     except (OSError, json.JSONDecodeError):
         payload = {"status": "pending", "leagues": {}}
 
-    football_sources = [source for source in available_sources if source != "ESPN NHL"]
-    football_items = [item for item in balanced if item["source"] != "ESPN NHL"]
-    nhl_items = [item for item in balanced if item["source"] == "ESPN NHL"]
+    football_sources = [source for source in available_sources if source not in NHL_SOURCES]
+    football_items = [item for item in balanced if item["source"] not in NHL_SOURCES]
+    nhl_sources = [source for source in available_sources if source in NHL_SOURCES]
+    nhl_items = [item for item in balanced if item["source"] in NHL_SOURCES]
     if football_sources:
         payload["newsSource"] = "English football: " + " · ".join(football_sources)
         payload["news"] = football_items
@@ -151,15 +154,15 @@ def main() -> int:
     else:
         print("No football news feeds responded; retaining the last available headlines.", file=sys.stderr)
 
-    if "ESPN NHL" in available_sources:
+    if nhl_sources:
         nhl_data = payload.get("nhl") or {}
         nhl_data["news"] = nhl_items
-        nhl_data["newsSource"] = "ESPN NHL"
+        nhl_data["newsSource"] = " · ".join(nhl_sources)
         nhl_data["newsUpdatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         payload["nhl"] = nhl_data
-        print(f"Saved {len(nhl_items)} English-language NHL headlines from ESPN.")
+        print(f"Saved {len(nhl_items)} English-language NHL headlines from {len(nhl_sources)} publisher feeds: {
     elif not isinstance(payload.get("nhl"), dict):
-        payload["nhl"] = {"scores": [], "recentResults": [], "standings": {"east": [], "west": []}, "news": [], "newsSource": "ESPN NHL"}
+        payload["nhl"] = {"scores": [], "recentResults": [], "standings": {"east": [], "west": []}, "news": [], "newsSource": "ESPN NHL · CBS Sports NHL"}
 
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
