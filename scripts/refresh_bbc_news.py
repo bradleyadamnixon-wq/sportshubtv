@@ -18,9 +18,14 @@ DATA_FILE = ROOT / "data" / "live.json"
 USER_AGENT = "SportsCentreTV/1.0 (personal football dashboard)"
 FEEDS = (
     ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
+    ("BBC Sport Premier League", "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml"),
+    ("BBC Sport Champions League", "https://feeds.bbci.co.uk/sport/football/champions-league/rss.xml"),
+    ("EFL", "https://www.efl.com/rss.xml"),
+    ("Primeira Liga English", "https://news.google.com/rss/search?q=%28%22Primeira+Liga%22+OR+%22Liga+Portugal%22%29+football&hl=en-GB&gl=GB&ceid=GB%3Aen"),
     ("Sky Sports", "https://www.skysports.com/rss/11095"),
     ("The Guardian", "https://www.theguardian.com/football/rss"),
     ("Bundesliga.com", "https://www.bundesliga.com/rss/en/rss-news.rss"),
+    ("Get German Football News", "https://www.getfootballnewsgermany.com/feed/"),
     ("Football Italia", "https://football-italia.net/feed/"),
     ("Football España", "https://www.football-espana.net/feed"),
     ("Get French Football News", "https://www.getfootballnewsfrance.com/feed/"),
@@ -121,7 +126,7 @@ def main() -> int:
         counts[source] = counts.get(source, 0) + 1
         balanced.append(item)
     balanced.sort(key=lambda item: item["publishedAt"], reverse=True)
-    balanced = balanced[:32]
+    balanced = balanced[:52]
 
     try:
         payload = json.loads(DATA_FILE.read_text(encoding="utf-8"))
