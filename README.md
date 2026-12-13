@@ -8,7 +8,7 @@ This first version is an interactive browser demo. It includes:
 
 - Matchday news panel on the left, with more screen space
 - Compact scoreboard panel on the right
-- Full-height results and fixtures view followed by a full-height league table view
+- Full-height results view sized for a 12-game matchday, followed by a full-height table with every club in each league
 - Automatic rotation across the Premier League, Championship, League One, League Two and National League, advancing every 12 seconds
 - A scrolling Matchday Newswire and live clock/date
 
