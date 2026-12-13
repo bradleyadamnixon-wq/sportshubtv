@@ -127,18 +127,17 @@ def refresh_nhl_data(now: datetime, previous: dict) -> dict:
     standings_payload = nhl_get("/standings/now")
     conferences = {"east": [], "west": []}
     for item in standings_payload.get("standings", []):
-        abbreviation = str(item.get("conferenceAbbrev") or "").upper()
-        key = "east" if abbreviation in {"E", "EAST"} else "west" if abbreviation in {"W", "WEST"} else ""
+        abbreviation = api_name(item.get("conferenceAbbrev") or item.get("conferenceName")).upper()
+        key = "east" if abbreviation in {"E", "EASTERN", "EAST"} else "west" if abbreviation in {"W", "WESTERN", "WEST"} else ""
         if not key:
             continue
-        place = api_name(item.get("placeName"))
-        nickname = api_name(item.get("teamName"))
-        name = (place + " " + nickname).strip() or str(item.get("teamAbbrev") or "")
+        name = api_name(item.get("teamName")) or str(api_name(item.get("teamAbbrev")) or "")
+        team_abbrev = api_name(item.get("teamAbbrev"))
         conferences[key].append({
             "name": name,
-            "abbrev": str(item.get("teamAbbrev") or ""),
+            "abbrev": team_abbrev,
             "logo": str(item.get("teamLogo") or ""),
-            "conferenceRank": int(item.get("conferenceRank") or 99),
+            "conferenceRank": int(item.get("conferenceSequence") or item.get("conferenceRank") or 99),
             "gamesPlayed": item.get("gamesPlayed", 0),
             "wins": item.get("wins", 0),
             "losses": item.get("losses", 0),
