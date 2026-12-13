@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:19:26Z",
+  "updatedAt": "2026-12-13T14:22:16Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -342,6 +342,18 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
+          "SUN",
+          "Sunderland",
+          1,
+          "NOT",
+          "Nottingham",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
+        ],
+        [
           "BHA",
           "Brighton Hove",
           0,
@@ -364,18 +376,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
-        ],
-        [
-          "SUN",
-          "Sunderland",
-          1,
-          "NOT",
-          "Nottingham",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
         ],
         [
           "COV",
@@ -914,18 +914,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "CAS",
-          "Casa Pia",
-          null,
-          "CDN",
-          "CD Nacional",
-          null,
-          "KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/6618.png",
-          "https://crests.football-data.org/5529.png"
-        ],
-        [
           "MOR",
           "Moreirense",
           null,
@@ -936,6 +924,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          null,
+          "CDN",
+          "CD Nacional",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
         ],
         [
           "GUI",
@@ -1180,18 +1180,6 @@
           "https://crests.football-data.org/1912.png"
         ],
         [
-          "GRO",
-          "Groningen",
-          3,
-          "FEY",
-          "Feyenoord",
-          1,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/677.png",
-          "https://crests.football-data.org/675.png"
-        ],
-        [
           "WII",
           "Willem II",
           0,
@@ -1202,6 +1190,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
+        ],
+        [
+          "GRO",
+          "Groningen",
+          3,
+          "FEY",
+          "Feyenoord",
+          1,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/677.png",
+          "https://crests.football-data.org/675.png"
         ],
         [
           "AZ",
@@ -1932,7 +1932,7 @@
         [
           "INT",
           "Inter",
-          0,
+          1,
           "TOR",
           "Torino",
           1,
@@ -2466,7 +2466,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:19:31Z",
+  "newsUpdatedAt": "2026-12-13T14:22:20Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2619,8 +2619,8 @@
         "url": "https://www.wwe.com/classics/titlehistory/nxt-womens-north-american-championship"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T14:19:32Z",
-    "updatedAt": "2026-12-13T14:19:32Z",
+    "championsUpdatedAt": "2026-12-13T14:22:22Z",
+    "updatedAt": "2026-12-13T14:22:22Z",
     "news": [
       {
         "mark": "WWE",
@@ -2629,7 +2629,7 @@
         "summary": "Charlotte Flair says that if she had to pick a team that represented Charlotte Flair, she would select The Dallas Cowboys. Flair is one of the more successful wrestlers of her era, men or women on the WWE roster. That being said, she has been less successful in recent years, last capturing a singles championship…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys",
         "publishedAt": "2026-12-13T14:09:02Z",
-        "time": "10 MIN AGO",
+        "time": "13 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2639,7 +2639,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "31 MIN AGO",
+        "time": "34 MIN AGO",
         "source": "Fightful"
       },
       {
