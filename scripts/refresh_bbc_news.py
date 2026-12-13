@@ -16,8 +16,8 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "live.json"
 USER_AGENT = "SportsCentreTV/1.0 (personal football dashboard)"
-NON_ENGLISH = re.compile(r"[\\u3400-\\u9fff\\u3040-\\u30ff\\uac00-\\ud7af]")
-STREAM_PROMO = re.compile(r"\\b(live[- ]stream(?:ing)?|streaming links|watch(?:ing)? (?:the )?(?:match|game) live|free streaming|watch live for free|sports stream)\\b", re.I)
+NON_ENGLISH = re.compile(r"[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]")
+STREAM_PROMO = re.compile(r"\b(live[- ]stream(?:ing)?|streaming links|watch(?:ing)? (?:the )?(?:match|game) live|free streaming|watch live for free|sports stream)\b", re.I)
 FEEDS = (
     ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
     ("BBC Sport Premier League", "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml"),
@@ -108,7 +108,7 @@ def main() -> int:
             summary = child_text(entry, "description", "summary", "content", "encoded")
             if NON_ENGLISH.search(title + " " + summary) or STREAM_PROMO.search(title + " " + summary):
                 continue
-            if re.search(r"\\.(?:cn|hk|tw)(?:/|$)", url, re.I):
+            if re.search(r"\.(?:cn|hk|tw)(?:/|$)", url, re.I):
                 continue
             items.append({
                 "mark": "NEWS",
