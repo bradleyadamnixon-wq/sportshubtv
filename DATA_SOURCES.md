@@ -21,13 +21,13 @@ The three cup competitions (Champions League, European Championship and World Cu
 
 ## Current state
 
-The page checks `data/live.json` every five minutes. Lead stories advance every 60 seconds. The ticker combines news headlines with matches marked live by the feed.
+The page checks `data/live.json` every five minutes. The GitHub Actions workflow refreshes football scores on the same schedule when the `FOOTBALL_DATA_TOKEN` repository secret is configured, and collects BBC Sport RSS headlines. Lead stories advance every 60 seconds. The ticker combines news headlines with matches marked live by the feed.
 
 The current JSON is an empty endpoint scaffold. The two English demo divisions still have sample data; the other competitions show waiting states until real data is connected. No match results or tables from football-data.org are in the app yet.
 
 ## API integration
 
-football-data.org uses a registered API token. Never put that token in `index.html`, `data/live.json` or any public file. A server-side collector should read it from a GitHub Actions secret and write a normalized public JSON file. The page should only fetch that JSON. Include the required visible attribution: “Football data provided by the Football-Data.org API”.
+football-data.org uses a registered API token. Never put that token in `index.html`, `data/live.json` or any public file. The collector in `scripts/refresh_live_data.py` reads it from the GitHub Actions secret named `FOOTBALL_DATA_TOKEN` and writes a normalized public JSON file. The score endpoint is refreshed every five minutes; tables are refreshed every three hours to stay within the free request rate. The page should only fetch that JSON. Include the required visible attribution: “Football data provided by the Football-Data.org API”.
 
 Map the API competition codes to dashboard keys:
 
@@ -58,7 +58,7 @@ football-data.org's API supplies competition emblems and team crest URLs, and th
 
 ## Football news
 
-BBC Sport has an official UK football RSS feed that is updated ad hoc, often by the minute. For personal use, BBC terms allow adding its News RSS feed to a site if the feed stays unchanged and prominent BBC credit with a nearby hyperlink is included. The terms say not to add the BBC logo or other branding unless it is already embedded in the feed. The app can show a textual “BBC Sport” credit linked to the source story, but it should not add a separate BBC logo. If the app restructures or rewrites RSS content into custom summary cards, confirm that treatment is permitted before connecting it.
+BBC Sport has an official UK football RSS feed that is updated ad hoc, often by the minute. The collector in `scripts/refresh_bbc_news.py` carries each item’s title, feed description and source link into the rotating story slot. The app displays a linked textual “BBC Sport” credit beside the lead story. BBC’s terms say not to add a BBC logo or other branding unless it is already embedded in the feed; a separate BBC logo therefore will not be added.
 
 A news item in the UI feed shape is:
 `{ "title": "...", "summary": "...", "url": "https://...", "publishedAt": "...", "source": "...", "category": "...", "time": "...", "mark": "NEWS" }`.
