@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:51:36Z",
+  "updatedAt": "2026-12-13T14:00:58Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -152,6 +152,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Lewis-Potter catches the eye in front of Tuchel",
+      "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 19:54:58 GMT",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Chelsea ensure London remains royal blue",
       "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
@@ -196,16 +206,6 @@
       "summary": "Conor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 12 Dec 2026 23:41:18 GMT",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Jesus scores double as Barcelona put six past Malaga",
-      "summary": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 20:42:26 GMT",
       "time": "LATEST",
       "source": "BBC Sport"
     }
@@ -2585,7 +2585,7 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:51:37Z",
+  "newsUpdatedAt": "2026-12-13T14:00:59Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2660,49 +2660,169 @@
         "url": "https://www.youtube.com/watch?v=VvZ_DxGsHzY"
       }
     ],
-    "updatedAt": "2026-12-13T13:51:37Z",
+    "updatedAt": "2026-12-13T14:01:00Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Main Event results: Dec. 9, 2026",
-        "summary": "Full Main Event resultsWWE Main Event streams on Wednesdays at 8 p.m. ET/5 p.m. PT, with each episode available at Rumble.com/WWE as part of Rumble Sports' lineup on Rumble.com and Rumble’s mobile and connected TV apps.WWE Main Event features matches that take place weekly ahead of Raw and SmackDown from venues around the world. Since its debut in October 2012, WWE Main Event has showcased several of the biggest WWE Superstars from Raw, SmackDown and NXT, including Roman Reigns, CM Punk, Charlotte Flair, Cody Rhodes, Randy Orton and more.",
-        "url": "https://www.wwe.com/article/shows/wwemainevent/2026-12-09",
-        "publishedAt": "",
-        "time": "LATEST",
-        "source": "WWE.com"
+        "title": "Charlotte Flair Lists Her Immediate Future Goals, Including Main Eventing WrestleMania Again",
+        "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
+        "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
+        "publishedAt": "2026-12-13T13:47:35Z",
+        "time": "13 MIN AGO",
+        "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE announces seven new dates as part of Road to WrestleMania tour",
-        "summary": "December 7, 2026 – WWE today announced seven new dates as part of its Road to WrestleMania",
-        "url": "https://www.wwe.com/article/wwe-announces-seven-new-dates-as-part-of-road-to-wrestlemania-tour",
-        "publishedAt": "",
-        "time": "LATEST",
-        "source": "WWE.com"
+        "title": "WWE NXT TLC: 3 Things We Hated & 3 Things We Loved",
+        "summary": "The best and the worst from the inaugural edition of WWE NXT TLC.",
+        "url": "https://www.wrestlinginc.com/2344447/wwe-nxt-tlc-3-things-hated-loved-opinion-review/",
+        "publishedAt": "2026-12-13T07:35:13Z",
+        "time": "6 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Visit The John Cena Classic & Worlds Collide Doomsday Store at WWE World Dec. 13-15",
-        "summary": "The John Cena Classic & Worlds Collide Doomsday Store is coming to the ESPN Wide World of Sports Complex in Kissimmee, Fla., from Dec. 13-15 as part of WWE World.It’s your chance to meet WWE Superstars and Legends, shop exclusive merchandise, create your very own Superstar Entrance, take a leap on ESPN Top Rope and be part of a one-of-a-kind weekend where the worlds of WWE and Disney come together!",
-        "url": "https://www.wwe.com/article/visit-the-john-cena-classic-worlds-collide-doomsday-store-at-wwe-world-dec-13-15",
-        "publishedAt": "",
-        "time": "LATEST",
-        "source": "WWE.com"
+        "title": "AEW's Swerve Strickland Recalls Meeting The Rock During WWE Run",
+        "summary": "AEW's Swerve Strickland recalled meeting The Rock in WWE and expressed admiration for him while explaining why he didn't model his character after him.",
+        "url": "https://www.wrestlinginc.com/2343071/aew-swerve-strickland-the-rock-wwe/",
+        "publishedAt": "2026-12-13T04:59:00Z",
+        "time": "9 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE announces newest class of Performance Center recruits",
-        "summary": "WWE has announced the newest class of recruits that will begin training at the WWE Performance Center. The class includes Joseph Chavis, the son of WWE Legend Tatanka, Hidetora Hanada, a nationally ranked Japanese sumo wrestler, Amy Barnett, a former cabaret performer, and more.The full training class includes:Hidetora Hanada (Wakayama, Japan) - Hanada was a nationally ranked Japanese sumo wrestler, became an Amateur Grand Champion, and won gold at the 2022 World Games.",
-        "url": "https://www.wwe.com/article/wwe-peformance-center-announces-newest-class-of-recruits",
-        "publishedAt": "",
-        "time": "LATEST",
-        "source": "WWE.com"
+        "title": "Omos To Undergo Surgery",
+        "summary": "Omos is set to undergo surgery. The conclusion of the December 12th episode of Lucha Libre AAA on FOX saw AAA General Manager Dorian Roldán on the phone. Throughout the night, he had been going around to members of the AAA roster to recruit them for the Lumberjack match between Dominik Mysterio and AAA Mega…",
+        "url": "https://www.fightful.com/wrestling-news/omos-to-undergo-surgery",
+        "publishedAt": "2026-12-13T04:12:05Z",
+        "time": "9 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Kendal Grey Dethrones Kelani Jordan At WWE NXT TLC",
+        "summary": "Kendal Grey became a two-time WWE NXT Women's Champion at WWE NXT TLC 2026 by defeating Kelani Jordan in a TLC Match.",
+        "url": "https://www.wrestlinginc.com/2344433/kendal-grey-dethrones-kelani-jordan-wwe-nxt-tlc/",
+        "publishedAt": "2026-12-13T03:18:54Z",
+        "time": "10 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Darkstate Comes Up Short Against AAA Trios Champs At WWE NXT TLC",
+        "summary": "DarkState came up short for the AAA Trios Championship at \"WWE NXT\" TLC.",
+        "url": "https://www.wrestlinginc.com/2344431/darkstate-comes-up-short-aaa-trios-champs-wwe-nxt-tlc/",
+        "publishedAt": "2026-12-13T03:13:42Z",
+        "time": "10 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Grayson Waller Retains WWE NXT Title At TLC",
+        "summary": "A steel chair proved to be the difference maker at WWE NXT TLC 2026 as Grayson Waller retained his WWE NXT Championship against Mason Rook.",
+        "url": "https://www.wrestlinginc.com/2344428/grayson-waller-retains-wwe-nxt-title-tlc/",
+        "publishedAt": "2026-12-13T02:29:51Z",
+        "time": "11 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Izzi Dame Escapes Five-Way Tables Match With WWE NXT Women's NA Title",
+        "summary": "Izzi Dame overcame four others to retain the Women's North American Championship at \"WWE NXT\" TLC.",
+        "url": "https://www.wrestlinginc.com/2344425/izzi-dame-escapes-five-way-tables-match-wwe-nxt-womens-na-title/",
+        "publishedAt": "2026-12-13T02:12:31Z",
+        "time": "11 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Jackson Drake Hangs On To WWE NXT North American Title At TLC",
+        "summary": "With a little help from the Vanity Project, Jackson Drake retained his WWE NXT North American Championship against Zilla Fatu at WWE NXT TLC 2026.",
+        "url": "https://www.wrestlinginc.com/2344423/jackson-drake-hangs-wwe-nxt-north-american-title-tlc/",
+        "publishedAt": "2026-12-13T01:30:14Z",
+        "time": "12 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Romeo Moreno & Noam Dar Overcome WWE NXT Tag Team Champions In TLC Match",
+        "summary": "Romeo Moreno and Noam Dar became NXT Tag Team Champions at \"WWE NXT\" TLC.",
+        "url": "https://www.wrestlinginc.com/2344413/romeo-moreno-noam-dar-overcome-wwe-nxt-tag-team-champions-tlc-match/",
+        "publishedAt": "2026-12-13T00:51:01Z",
+        "time": "13 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE Hall Of Famer Thinks The Time For Roman Reigns Vs. The Rock Has Passed",
+        "summary": "The dream match between The Rock and Roman Reigns in WWE seems unlikely to happen, a sentiment shared by a WWE Hall of Famer.",
+        "url": "https://www.wrestlinginc.com/2343065/wwe-jbl-roman-reigns-the-rock-time-passed-hall-fame/",
+        "publishedAt": "2026-12-12T22:00:00Z",
+        "time": "16 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE NXT TLC 12/12/26 W/ Live Updates: NXT Tag Titles Change Hands",
+        "summary": "This is Wrestling Inc.'s live blog for \"WWE NXT\" TLC 2026, with an NXT Championship match pitting titleholder Grayson Waller against Mason Rook!",
+        "url": "https://www.wrestlinginc.com/2344250/wwe-nxt-tables-ladders-chairs-december-12-2026/",
+        "publishedAt": "2026-12-12T21:00:00Z",
+        "time": "17 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Spike Dudley Talks Potential Benefits Of Signing WWE Legends Deal",
+        "summary": "Spike Dudley, who recently signed a Legends deal with WWE, has discussed what he hopes to gain from it.",
+        "url": "https://www.wrestlinginc.com/2343127/spike-dudley-benefits-wwe-legends-deal/",
+        "publishedAt": "2026-12-12T21:00:00Z",
+        "time": "17 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "AEW's Swerve Strickland Says Partnership With New Level (Fka New Day) Goes Back To WWE",
+        "summary": "The Dangerous New Day has found success in AEW. During a new interview, Swerve Strickland discussed how they met when they were all still in WWE.",
+        "url": "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods/",
+        "publishedAt": "2026-12-12T20:00:00Z",
+        "time": "18 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Triple H Recalls AEW's Bryan Danielson Trying To Fight Him In WWE After Match Stoppage",
+        "summary": "WWE CCO Triple H has recalled a backstage confrontation with Bryan Danielson over the former's decision to stop a match involving the latter.",
+        "url": "https://www.wrestlinginc.com/2343090/triple-h-aew-bryan-danielson-fight-wwe-match-stoppage-injury-randy-orton/",
+        "publishedAt": "2026-12-12T19:30:00Z",
+        "time": "18 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Je'Von Evans Reveals Specific Goal In Mind For WWE WrestleMania 43",
+        "summary": "Tag Champion Je'Von Evans reveals the very specific, and ambitious, goal he has in mind for himself coming out of WWE WrestleMania 43 next April",
+        "url": "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships/",
+        "publishedAt": "2026-12-12T18:00:00Z",
+        "time": "20 HRS AGO",
+        "source": "Wrestling Inc"
       }
     ],
-    "newsSource": "WWE.com"
+    "newsSource": "Fightful · Wrestling Inc · last 24 hours"
   }
 }
