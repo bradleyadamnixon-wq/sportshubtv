@@ -3,7 +3,7 @@ name: Refresh football data
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
@@ -26,6 +26,8 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: python scripts/refresh_live_data.py
+      - name: Refresh BBC Sport headlines
+        run: python scripts/refresh_bbc_news.py
       - name: Publish updated feed
         run: |
           if git diff --quiet -- data/live.json; then
