@@ -193,6 +193,7 @@ def main() -> int:
         recent_by_code[code] = [match_row(match) for match in yesterday_finished]
 
     # Keep one matchday per competition so a full Championship round fits on TV.
+    by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
     for code, matches in matches_by_code.items():
         today_matches = [match for match_day, match in matches if match_day == now.date()]
         if today_matches:
