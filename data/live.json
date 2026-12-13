@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:20:21Z",
+  "updatedAt": "2026-12-13T13:22:43Z",
   "tablesUpdatedAt": "2026-12-13T13:17:55Z",
   "formsSchemaVersion": 1,
   "scoreSource": "football-data.org",
@@ -221,18 +221,6 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "SUN",
-          "Sunderland",
-          null,
-          "NOT",
-          "Nottingham",
-          null,
-          "KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
-        ],
-        [
           "BHA",
           "Brighton Hove",
           null,
@@ -255,6 +243,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
+          "SUN",
+          "Sunderland",
+          null,
+          "NOT",
+          "Nottingham",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
         ],
         [
           "COV",
@@ -1049,11 +1049,11 @@
         [
           "PSV",
           "PSV",
-          null,
+          4,
           "TEL",
           "Telstar",
-          null,
-          "KO 11:15",
+          1,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/674.png",
           "https://crests.football-data.org/1912.png"
@@ -1799,11 +1799,11 @@
         [
           "LAZ",
           "Lazio",
-          null,
+          2,
           "ROM",
           "Roma",
-          null,
-          "KO 11:30",
+          1,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/110.png",
           "https://crests.football-data.org/100.png"
@@ -2075,11 +2075,11 @@
         [
           "ATL",
           "Atleti",
-          null,
+          0,
           "VAL",
           "Valencia",
-          null,
-          "KO 13:00",
+          1,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/78.png",
           "https://crests.football-data.org/95.png"
@@ -2584,5 +2584,5 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:20:22Z"
+  "newsUpdatedAt": "2026-12-13T13:22:44Z"
 }
