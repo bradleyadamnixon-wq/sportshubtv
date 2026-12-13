@@ -6,8 +6,10 @@ import html
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
+from email.utils import parsedate_to_datetime
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -84,25 +86,101 @@ def summarize_article(url: str) -> tuple[str, str]:
         return "", ""
 
 
-def get_news() -> list[dict]:
-    parser = ArticleLinks()
-    parser.feed(get(WWE_NEWS_URL, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
-    items: list[dict] = []
-    for title, url in parser.items[:8]:
-        summary, published = summarize_article(url)
-        title = re.sub(r"\s+WWE News$", "", title).strip()
-        items.append({
-            "mark": "WWE",
-            "category": "WWE news",
-            "title": title,
-            "summary": summary or "Open WWE.com for the full story.",
-            "url": url,
-            "publishedAt": published,
-            "time": "LATEST",
-            "source": "WWE.com",
-        })
-    return items
+WRESTLING_FEEDS = (
+    ("Fightful", "https://www.fightful.com/wrestling/rss"),
+    ("Wrestling Inc", "https://feeds.feedburner.com/wrestlinginc-news"),
+)
+WWE_TOPIC = re.compile(
+    r"\bWWE\b|\bNXT\b|\bSmackDown\b|\bRaw\b|WrestleMania|Wrestlepalooza|"
+    r"Royal Rumble|SummerSlam|Survivor Series|Worlds Collide|John Cena Classic|"
+    r"Triple H|Roman Reigns|Cody Rhodes|John Cena|Seth Rollins|CM Punk|Jey Uso|"
+    r"Becky Lynch|Rhea Ripley|Liv Morgan|Charlotte Flair|The Rock|Randy Orton|"
+    r"Gunther|LA Knight|Sami Zayn|Kevin Owens|Iyo Sky|Bianca Belair|Drew McIntyre|"
+    r"Dominik Mysterio|Rey Mysterio|Jade Cargill|Tiffany Stratton|Oba Femi",
+    re.I,
+)
 
+
+def child_text(element: ET.Element, *names: str) -> str:
+    for child in element:
+        if child.tag.rsplit("}", 1)[-1].casefold() in names:
+            return plain("".join(child.itertext()))
+    return ""
+
+
+def feed_entry_link(entry: ET.Element) -> str:
+    for child in entry:
+        if child.tag.rsplit("}", 1)[-1].casefold() == "link":
+            return child.attrib.get("href") or plain("".join(child.itertext()))
+    return ""
+
+
+def feed_entry_time(entry: ET.Element) -> datetime | None:
+    raw = child_text(entry, "pubdate", "published", "updated", "date")
+    if not raw:
+        return None
+    try:
+        parsed = parsedate_to_datetime(raw)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc)
+
+
+def relative_time(published: datetime, now: datetime) -> str:
+    minutes = max(1, int((now - published).total_seconds() // 60))
+    if minutes < 60:
+        return f"{minutes} MIN AGO"
+    hours = minutes // 60
+    if hours < 24:
+        return f"{hours} HR{'S' if hours != 1 else ''} AGO"
+    return "LATEST"
+
+
+def get_news() -> list[dict]:
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=24)
+    items: list[dict] = []
+    seen: set[str] = set()
+
+    for source, url in WRESTLING_FEEDS:
+        try:
+            root = ET.fromstring(get(url, "application/rss+xml,application/atom+xml,application/xml,text/xml"))
+        except (HTTPError, URLError, TimeoutError, ET.ParseError) as exc:
+            print(f"{source} feed unavailable: {exc}", file=sys.stderr)
+            continue
+
+        entries = [node for node in root.iter() if node.tag.rsplit("}", 1)[-1].casefold() in {"item", "entry"}]
+        for entry in entries:
+            title = child_text(entry, "title")
+            summary = child_text(entry, "description", "summary", "content", "encoded")
+            published = feed_entry_time(entry)
+            if not title or not published or published < cutoff or published > now + timedelta(minutes=5):
+                continue
+            if not WWE_TOPIC.search(f"{title} {summary}"):
+                continue
+            link = feed_entry_link(entry)
+            key = re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip()
+            if key in seen:
+                continue
+            seen.add(key)
+            items.append({
+                "mark": "WWE",
+                "category": "WWE news",
+                "title": title,
+                "summary": summary or "Open the source for the full story.",
+                "url": link,
+                "publishedAt": published.isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "time": relative_time(published, now),
+                "source": source,
+            })
+
+    items.sort(key=lambda item: item["publishedAt"], reverse=True)
+    return items[:16]
 
 def map_event(event: dict) -> dict:
     return {
@@ -249,16 +327,10 @@ def main() -> int:
     except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
         print(f"WWE event refresh failed; retaining last event data: {exc}", file=sys.stderr)
 
-    try:
-        headlines = get_news()
-        if headlines:
-            wrestling["news"] = headlines
-            wrestling["newsSource"] = "WWE.com"
-            print(f"Saved {len(headlines)} WWE headlines from WWE.com.")
-        else:
-            print("WWE news page had no parseable stories; retaining last headlines.")
-    except (HTTPError, URLError, TimeoutError, UnicodeError) as exc:
-        print(f"WWE news refresh failed; retaining last headlines.", file=sys.stderr)
+    headlines = get_news()
+    wrestling["news"] = headlines
+    wrestling["newsSource"] = "Fightful · Wrestling Inc · last 24 hours"
+    print(f"Saved {len(headlines)} WWE-related headlines from wrestling outlets in the last 24 hours.")
 
     payload["wwe"] = wrestling
     DATA_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
