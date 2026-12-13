@@ -75,6 +75,20 @@
     .league-table th:first-child{justify-content:flex-start}
     .league-table td:not(:first-child){justify-content:center}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+    .right-panel{position:relative}
+    .competition-transition{position:absolute;inset:0;z-index:8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;background:rgba(5,13,9,.94);opacity:0;pointer-events:none;transform:scale(.98);transition:opacity .22s ease,transform .28s ease}
+    .competition-transition.show{opacity:1;transform:scale(1)}
+    .competition-transition img{width:clamp(64px,9vw,116px);height:clamp(64px,9vw,116px);object-fit:contain;margin:0;flex:0 0 auto;filter:drop-shadow(0 8px 22px rgba(0,0,0,.45))}
+    .competition-transition strong{font-size:clamp(18px,2.5vw,32px);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+    .competition-transition-mark{width:86px;height:86px;display:grid;place-items:center;border-radius:22px;background:linear-gradient(145deg,#dfff78,#65d992);color:#102218;font-size:28px;font-weight:1000}
+    .right-content.wwe-full .wwe-show-banner{grid-template-columns:minmax(90px,22%) minmax(0,1fr);min-height:76px;padding:8px}
+    .right-content.wwe-full .wwe-show-image{max-height:96px}
+    .right-content.wwe-full .wwe-match-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(var(--wwe-match-rows,4),minmax(0,1fr));gap:6px;flex:1;min-height:0;overflow:hidden}
+    .right-content.wwe-full .wwe-match-row{min-height:0;overflow:hidden;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;gap:6px;padding:5px 7px;border:1px solid rgba(55,82,62,.38);border-radius:8px;background:rgba(12,24,17,.72)}
+    .right-content.wwe-full .wwe-match-result{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:clamp(8px,.92vw,11px);line-height:1.25}
+    .right-content.wwe-full .wwe-match-tag{max-width:56px;white-space:normal;text-align:center;font-size:7px;line-height:1.1}
+    @media(max-width:700px){.right-content.wwe-full .wwe-match-list{grid-template-columns:1fr;grid-template-rows:none;overflow:auto}.right-content.wwe-full .wwe-match-row{min-height:50px}.competition-transition img{width:68px;height:68px}}
   </style>
 </head>
 <body>
@@ -101,6 +115,7 @@
 
       <section class="column results-column">
         <div class="panel right-panel">
+          <div class="competition-transition" id="competition-transition" aria-hidden="true"></div>
           <div class="panel-head"><div class="heading-group"><span class="live-dot"></span><h2>Scores &amp; League Table</h2></div><span class="section-tag" id="league-tag">League One</span></div>
           <div class="right-content" id="right-content">
             <section class="score-section">
@@ -214,7 +229,7 @@
       const bannerImage=slide?.image||'';
       const banner='<div class="wwe-show-banner">'+(bannerImage?'<img class="wwe-show-image" src="'+esc(bannerImage)+'" alt="" loading="lazy">':'<div class="wwe-show-image blank">WWE</div>')+'<div><h3 class="wwe-show-title">'+esc(title)+'</h3><div class="wwe-show-subtitle">'+esc(wweDate(slide?.date||''))+(slide?.time?' · '+esc(slide.time):'')+(slide?.venue?' · '+esc(slide.venue):'')+(slide?.city?' · '+esc(slide.city):'')+' · '+(slide?slide._kind==='RESULT'?'FINAL RESULTS':'UPCOMING PREVIEW':'NO SHOWS SCHEDULED')+'</div></div></div>';
       const rows=parts.length?parts.map((p,i)=>'<div class="wwe-match-row"><span class="wwe-match-number">'+(i+1)+'</span><span class="wwe-match-result">'+esc(p)+'</span><span class="wwe-match-tag">'+(/TITLE CHANGE/i.test(p)?'TITLE CHANGE':'')+'</span></div>').join(''):slide?'<div class="empty-feed">'+(slide._kind==='RESULT'?'Match results are not available for this show.':'Match card details are not available yet.')+'</div>':'<div class="empty-feed">No WWE results in the last 24 hours or shows starting in the next 24 hours.</div>';
-      $('#score-list').style.setProperty('--wwe-match-count',Math.max(1,parts.length));$('#score-list').innerHTML='<div class="wwe-show-card">'+banner+'<div class="wwe-match-list">'+rows+'</div></div>';
+      $('#score-list').style.setProperty('--wwe-match-count',Math.max(1,parts.length));$('#score-list').style.setProperty('--wwe-match-rows',Math.ceil(Math.max(1,parts.length)/2));$('#score-list').innerHTML='<div class="wwe-show-card">'+banner+'<div class="wwe-match-list">'+rows+'</div></div>';
     }
     function render(){
       if(wweView){renderWwe();return}
@@ -232,7 +247,8 @@
       $('.table-section').classList.toggle('is-hidden',!showTable);
       if(showTable)renderTable();else renderScores()
     }
-    function rotateView(){const panel=$('.right-panel');clearTimeout(window.panelTransitionTimer);panel.classList.remove('view-in');panel.classList.add('view-out');window.panelTransitionTimer=setTimeout(()=>{if(wweView){if(wweModeIndex<wweSlides.length-1)wweModeIndex++;else{wweView=false;wweModeIndex=0;currentLeague='premier';showingTable=false}}else if(showingTable||data[currentLeague].scores.length===0){const index=leagues.findIndex(l=>l.id===currentLeague);if(index===leagues.length-1){wweView=true;wweModeIndex=0;showingTable=false}else{currentLeague=leagues[index+1].id;showingTable=false}}else showingTable=true;render();panel.classList.remove('view-out');panel.classList.add('view-in');requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.remove('view-in')))},260)}
+    function showCompetitionTransition(){const el=$('#competition-transition');let label,badge;if(wweView){label='WWE';badge=apiBadge(wweData.logo,'WWE')}else{const league=leagues.find(l=>l.id===currentLeague);label=league?.name||'Football';badge=crest(league?.emblem,label)}el.innerHTML='<div class="competition-transition-brand">'+(badge||'<span class="competition-transition-mark">SC</span>')+'</div><strong>'+esc(label)+'</strong>';el.classList.add('show');clearTimeout(window.competitionTransitionTimer);window.competitionTransitionTimer=setTimeout(()=>el.classList.remove('show'),850)}
+    function rotateView(){const panel=$('.right-panel'),previousKey=wweView?'wwe:'+wweModeIndex:currentLeague;clearTimeout(window.panelTransitionTimer);panel.classList.remove('view-in');panel.classList.add('view-out');window.panelTransitionTimer=setTimeout(()=>{if(wweView){if(wweModeIndex<wweSlides.length-1)wweModeIndex++;else{wweView=false;wweModeIndex=0;currentLeague='premier';showingTable=false}}else if(showingTable||data[currentLeague].scores.length===0){const index=leagues.findIndex(l=>l.id===currentLeague);if(index===leagues.length-1){wweView=true;wweModeIndex=0;showingTable=false}else{currentLeague=leagues[index+1].id;showingTable=false}}else showingTable=true;render();const nextKey=wweView?'wwe:'+wweModeIndex:currentLeague;if(nextKey!==previousKey)showCompetitionTransition();panel.classList.remove('view-out');panel.classList.add('view-in');requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.remove('view-in')))},260)}
     function openStory(story){if(!story?.url){showToast('This story has no source link yet.');return}$('#story-modal-title').textContent=story.title||'News story';$('#story-modal-source').textContent=story.source||'NEWS';$('#story-modal-summary').textContent=story.summary||'This publisher has not supplied a summary.';$('#story-frame').src=story.url;$('#story-new-tab').href=story.url;$('#story-modal').classList.add('open');$('#story-modal').setAttribute('aria-hidden','false')}
     function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-frame').src='about:blank'}
     $('#read-story').onclick=()=>openStory(headlines[currentHeadline]);$('#lead-source').onclick=()=>openStory(headlines[currentHeadline]);$('#close-story').onclick=closeStory;$('#story-modal').onclick=e=>{if(e.target.id==='story-modal')closeStory()};
