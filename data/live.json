@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:00:58Z",
+  "updatedAt": "2026-12-13T14:12:21Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -52,16 +52,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
-      "summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 19:34:49 GMT",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Liverpool's goalscoring problems prove costly for Iraola",
       "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
@@ -72,20 +62,20 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 18:51:30 GMT",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 07:10:23 GMT",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 07:10:23 GMT",
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 18:51:30 GMT",
       "time": "LATEST",
       "source": "BBC Sport"
     },
@@ -146,6 +136,16 @@
       "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 12 Dec 2026 20:33:13 GMT",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
+      "summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 19:34:49 GMT",
       "time": "LATEST",
       "source": "BBC Sport"
     },
@@ -222,40 +222,40 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "ARS",
-          "Arsenal",
-          null,
-          "BOU",
-          "Bournemouth",
-          null,
-          "KO 14:00",
+          "SUN",
+          "Sunderland",
+          1,
+          "NOT",
+          "Nottingham",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/57.png",
-          "https://crests.football-data.org/bournemouth.png"
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
         ],
         [
           "BHA",
           "Brighton Hove",
-          null,
+          0,
           "EVE",
           "Everton",
-          null,
-          "KO 14:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/397.png",
           "https://crests.football-data.org/62.png"
         ],
         [
-          "SUN",
-          "Sunderland",
-          null,
-          "NOT",
-          "Nottingham",
-          null,
-          "KO 14:00",
+          "ARS",
+          "Arsenal",
+          0,
+          "BOU",
+          "Bournemouth",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
+          "https://crests.football-data.org/57.png",
+          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "COV",
@@ -512,11 +512,11 @@
         [
           "LIN",
           "Lincoln City",
-          null,
+          0,
           "NOR",
           "Norwich",
-          null,
-          "KO 14:00",
+          1,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1126.png",
           "https://crests.football-data.org/68.png"
@@ -1062,7 +1062,7 @@
         [
           "GRO",
           "Groningen",
-          1,
+          3,
           "FEY",
           "Feyenoord",
           0,
@@ -1558,11 +1558,11 @@
         [
           "FCL",
           "Lorient",
-          null,
+          0,
           "LIL",
           "Lille",
-          null,
-          "KO 14:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/525.png",
           "https://crests.football-data.org/521.png"
@@ -1812,11 +1812,11 @@
         [
           "INT",
           "Inter",
-          null,
+          0,
           "TOR",
           "Torino",
-          null,
-          "KO 14:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/108.png",
           "https://crests.football-data.org/586.png"
@@ -2344,248 +2344,9 @@
           "https://crests.football-data.org/84.png"
         ]
       ]
-    },
-    "brazil": {
-      "name": "Brazilian Serie A",
-      "emblem": "https://crests.football-data.org/bsa.png",
-      "scores": [],
-      "table": [
-        [
-          "Flamengo",
-          38,
-          82,
-          "",
-          "W",
-          "D",
-          "D",
-          "D",
-          "https://crests.football-data.org/1783.png"
-        ],
-        [
-          "Palmeiras",
-          38,
-          75,
-          "",
-          "W",
-          "D",
-          "L",
-          "D",
-          "https://crests.football-data.org/1769.png"
-        ],
-        [
-          "Cruzeiro",
-          38,
-          72,
-          "",
-          "W",
-          "W",
-          "W",
-          "W",
-          "https://crests.football-data.org/1771.png"
-        ],
-        [
-          "Fluminense",
-          38,
-          63,
-          "W",
-          "W",
-          "W",
-          "L",
-          "L",
-          "https://crests.football-data.org/1765.png"
-        ],
-        [
-          "Bahia",
-          38,
-          60,
-          "L",
-          "D",
-          "L",
-          "W",
-          "W",
-          "https://crests.football-data.org/1777.png"
-        ],
-        [
-          "Paranaense",
-          38,
-          58,
-          "L",
-          "L",
-          "W",
-          "L",
-          "D",
-          "https://crests.football-data.org/1768.png"
-        ],
-        [
-          "Santos",
-          38,
-          56,
-          "",
-          "L",
-          "L",
-          "W",
-          "W",
-          "https://crests.football-data.org/6685.png"
-        ],
-        [
-          "Bragantino",
-          38,
-          53,
-          "W",
-          "L",
-          "W",
-          "L",
-          "W",
-          "https://crests.football-data.org/4286.png"
-        ],
-        [
-          "Vasco da Gama",
-          38,
-          53,
-          "W",
-          "W",
-          "L",
-          "W",
-          "W",
-          "https://crests.football-data.org/1780.png"
-        ],
-        [
-          "Mineiro",
-          38,
-          52,
-          "L",
-          "D",
-          "D",
-          "L",
-          "L",
-          "https://crests.football-data.org/1766.png"
-        ],
-        [
-          "São Paulo",
-          38,
-          49,
-          "D",
-          "L",
-          "D",
-          "W",
-          "D",
-          "https://crests.football-data.org/1776.png"
-        ],
-        [
-          "Corinthians",
-          38,
-          47,
-          "D",
-          "W",
-          "D",
-          "W",
-          "W",
-          "https://crests.football-data.org/1779.png"
-        ],
-        [
-          "Coritiba",
-          38,
-          47,
-          "W",
-          "L",
-          "W",
-          "D",
-          "D",
-          "https://crests.football-data.org/4241.png"
-        ],
-        [
-          "Vitória",
-          38,
-          44,
-          "L",
-          "W",
-          "W",
-          "L",
-          "L",
-          "https://crests.football-data.org/1782.png"
-        ],
-        [
-          "Mirassol",
-          38,
-          44,
-          "W",
-          "D",
-          "L",
-          "W",
-          "L",
-          "https://crests.football-data.org/4364.png"
-        ],
-        [
-          "Grêmio",
-          38,
-          44,
-          "L",
-          "D",
-          "W",
-          "L",
-          "W",
-          "https://crests.football-data.org/1767.png"
-        ],
-        [
-          "Botafogo",
-          38,
-          43,
-          "W",
-          "L",
-          "D",
-          "L",
-          "L",
-          "https://crests.football-data.org/1770.png"
-        ],
-        [
-          "Internacional",
-          38,
-          41,
-          "W",
-          "L",
-          "L",
-          "W",
-          "L",
-          "https://crests.football-data.org/6684.png"
-        ],
-        [
-          "Clube do Remo",
-          38,
-          32,
-          "",
-          "L",
-          "L",
-          "L",
-          "L",
-          "https://crests.football-data.org/4287.png"
-        ],
-        [
-          "Chapecoense",
-          38,
-          25,
-          "L",
-          "L",
-          "L",
-          "W",
-          "D",
-          "https://crests.football-data.org/1772_large.png"
-        ]
-      ]
-    },
-    "worldcup": {
-      "name": "World Cup",
-      "emblem": "https://crests.football-data.org/wm26.png",
-      "scores": [],
-      "table": []
-    },
-    "euro": {
-      "name": "European Championship",
-      "emblem": "https://crests.football-data.org/ec.png",
-      "scores": [],
-      "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:00:59Z",
+  "newsUpdatedAt": "2026-12-13T14:12:22Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2660,8 +2421,18 @@
         "url": "https://www.youtube.com/watch?v=VvZ_DxGsHzY"
       }
     ],
-    "updatedAt": "2026-12-13T14:01:00Z",
+    "updatedAt": "2026-12-13T14:12:23Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Charlotte Flair: If I Had To Pick A Team That Represented Charlotte Flair, I Definitely Think I Am The Dallas Cowboys",
+        "summary": "Charlotte Flair says that if she had to pick a team that represented Charlotte Flair, she would select The Dallas Cowboys. Flair is one of the more successful wrestlers of her era, men or women on the WWE roster. That being said, she has been less successful in recent years, last capturing a singles championship…",
+        "url": "https://www.fightful.com/wrestling-news/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys",
+        "publishedAt": "2026-12-13T14:09:02Z",
+        "time": "3 MIN AGO",
+        "source": "Fightful"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -2669,7 +2440,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "13 MIN AGO",
+        "time": "24 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2691,16 +2462,6 @@
         "publishedAt": "2026-12-13T04:59:00Z",
         "time": "9 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Omos To Undergo Surgery",
-        "summary": "Omos is set to undergo surgery. The conclusion of the December 12th episode of Lucha Libre AAA on FOX saw AAA General Manager Dorian Roldán on the phone. Throughout the night, he had been going around to members of the AAA roster to recruit them for the Lumberjack match between Dominik Mysterio and AAA Mega…",
-        "url": "https://www.fightful.com/wrestling-news/omos-to-undergo-surgery",
-        "publishedAt": "2026-12-13T04:12:05Z",
-        "time": "9 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
