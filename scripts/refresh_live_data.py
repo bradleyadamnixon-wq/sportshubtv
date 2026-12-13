@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Refresh public dashboard data from football-data.org using a private Actions secret."""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_FILE = ROOT / "data" / "live.json"
+BASE_URL = "https://api.football-data.org/v4"
+UK = ZoneInfo("Europe/London")
+COMPETITIONS = [
+    ("champions", "CL", "Champions League", True),
+    ("premier", "PL", "Premier League", False),
+    ("championship", "ELC", "Championship", False),
+    ("portugal", "PPL", "Primeira Liga", False),
+    ("netherlands", "DED", "Eredivisie", False),
+    ("germany", "BL1", "Bundesliga", False),
+    ("france", "FL1", "Ligue 1", False),
+    ("italy", "SA", "Serie A", False),
+    ("spain", "PD", "La Liga", False),
+    ("brazil", "BSA", "Brazilian Serie A", False),
+    ("worldcup", "WC", "World Cup", True),
+    ("euro", "EC", "European Championship", True),
+]
+MIN_GAP_SECONDS = 6.2
+_last_call = 0.0
+
+
+def api_get(path: str, token: str, params: dict | None = None) -> dict:
+    global _last_call
+    wait = MIN_GAP_SECONDS - (time.monotonic() - _last_call)
+    if _last_call and wait > 0:
+        time.sleep(wait)
+    url = BASE_URL + path
+    if params:
+        url += "?" + urlencode(params)
+    request = Request(url, headers={
+        "X-Auth-Token": token,
+        "User-Agent": "SportsHubTV/1.0 (personal football dashboard)",
+        "Accept": "application/json",
+    })
+    try:
+        with urlopen(request, timeout=25) as response:
+            payload = json.load(response)
+    except HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:500]
+        raise RuntimeError(f"football-data.org returned HTTP {exc.code}: {detail}") from exc
+    except URLError as exc:
+        raise RuntimeError(f"Could not reach football-data.org: {exc.reason}") from exc
+    _last_call = time.monotonic()
+    return payload
+
+
+def short_code(team: dict) -> str:
+    return (team.get("tla") or team.get("shortName") or team.get("name") or "???")[:3].upper()
+
+
+def match_status(match: dict) -> str:
+    status = match.get("status", "SCHEDULED")
+    if status in {"IN_PLAY", "PAUSED"}:
+        minute = match.get("minute")
+        return f"LIVE {minute}′" if minute is not None else "LIVE"
+    if status == "FINISHED":
+        return "FT"
+    if status in {"POSTPONED", "CANCELLED", "SUSPENDED", "AWARDED"}:
+        return status.replace("_", " ")
+    kickoff = match.get("utcDate")
+    if kickoff:
+        try:
+            return datetime.fromisoformat(kickoff.replace("Z", "+00:00")).astimezone(UK).strftime("KO %H:%M")
+        except ValueError:
+            pass
+    return status.replace("_", " ")
+
+
+def match_row(match: dict) -> list:
+    home = match.get("homeTeam") or {}
+    away = match.get("awayTeam") or {}
+    score = match.get("score") or {}
+    full_time = score.get("fullTime") or {}
+    return [
+        short_code(home), home.get("shortName") or home.get("name") or "Home",
+        full_time.get("home"),
+        short_code(away), away.get("shortName") or away.get("name") or "Away",
+        full_time.get("away"),
+        match_status(match),
+        "FOOTBALL-DATA.ORG · DELAYED",
+        home.get("crest") or "",
+        away.get("crest") or "",
+    ]
+
+
+def table_rows(payload: dict) -> list:
+    standings = payload.get("standings") or []
+    total = next((item for item in standings if item.get("type") == "TOTAL"), None)
+    if total is None and standings:
+        total = standings[0]
+    if total is None:
+        return []
+    rows = []
+    for item in total.get("table") or []:
+        team = item.get("team") or {}
+        form = (item.get("form") or "").split(",")
+        form = (form + ["", "", "", "", ""])[:5]
+        rows.append([
+            team.get("shortName") or team.get("name") or "Club",
+            item.get("playedGames", 0),
+            item.get("points", 0),
+            *form,
+            team.get("crest") or "",
+        ])
+    return rows
+
+
+def main() -> int:
+    token = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
+    if not token:
+        print("FOOTBALL_DATA_TOKEN is not set; leaving the demo data file unchanged.")
+        return 0
+
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        previous = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        previous = {"news": [], "leagues": {}}
+
+    now = datetime.now(UK)
+    day = now.date().isoformat()
+    # One date-range request supplies all accessible competition fixtures/scores.
+    matches_payload = api_get("/matches", token, {"dateFrom": day, "dateTo": day})
+    by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
+    for match in matches_payload.get("matches", []):
+        code = (match.get("competition") or {}).get("code")
+        if code in by_code:
+            by_code[code].append(match_row(match))
+
+    old_leagues = previous.get("leagues") or {}
+    leagues: dict[str, dict] = {}
+    for key, code, name, is_cup in COMPETITIONS:
+        old = old_leagues.get(key) or {}
+        comp_matches = [m for m in (matches_payload.get("matches") or [])
+                        if (m.get("competition") or {}).get("code") == code]
+        competition = (comp_matches[0].get("competition") if comp_matches else {}) or {}
+        entry = {
+            "name": name,
+            "emblem": competition.get("emblem") or old.get("emblem") or "",
+            "scores": by_code.get(code, []),
+        }
+        if is_cup:
+            entry["table"] = []
+        else:
+            leagues[key] = entry
+
+    # Refresh standings every three hours; fixture data refreshes on every run.
+    last_table = previous.get("tablesUpdatedAt")
+    try:
+        last_table_dt = datetime.fromisoformat(last_table.replace("Z", "+00:00")) if last_table else None
+    except (ValueError, AttributeError):
+        last_table_dt = None
+    refresh_tables = not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3)
+    if refresh_tables:
+        for key, code, name, is_cup in COMPETITIONS:
+            if is_cup:
+                continue
+            standings_payload = api_get(f"/competitions/{code}/standings", token)
+            leagues[key]["table"] = table_rows(standings_payload)
+        tables_updated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    else:
+        for key, code, name, is_cup in COMPETITIONS:
+            if is_cup:
+                continue
+            leagues[key]["table"] = (old_leagues.get(key) or {}).get("table", [])
+        tables_updated_at = last_table
+
+    result = {
+        "status": "live",
+        "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "tablesUpdatedAt": tables_updated_at,
+        "scoreSource": "football-data.org",
+        "scoreDelay": "delayed",
+        "logosLicensed": False,
+        "newsSource": previous.get("newsSource"),
+        "news": previous.get("news", []),
+        "leagues": leagues,
+    }
+    DATA_FILE.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Updated scores for {len(COMPETITIONS)} competitions; tables refreshed: {refresh_tables}.")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        print(f"Live data refresh failed: {exc}", file=sys.stderr)
+        sys.exit(1)
