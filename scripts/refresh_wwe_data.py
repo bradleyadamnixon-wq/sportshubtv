@@ -199,8 +199,8 @@ def map_event(event: dict) -> dict:
     }
 
 
-def fetch_events(path: str) -> list[dict]:
-    payload = json.loads(get(f"{SPORTSDB}/{path}?id=4444").decode("utf-8"))
+def fetch_events(path: str, league_id: str = "4444") -> list[dict]:
+    payload = json.loads(get(f"{SPORTSDB}/{path}?id={league_id}").decode("utf-8"))
     return [map_event(event) for event in payload.get("events") or []]
 
 
@@ -366,6 +366,69 @@ def refresh_champions() -> list[dict]:
         rows = list(pool.map(fetch_champion, CHAMPIONSHIP_PAGES))
     return [row for row in rows if row]
 
+
+AAA_CHAMPIONS_URL = "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide"
+
+
+class WikiChampionTables(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.in_table = False
+        self.in_cell = False
+        self.current_cell: list[str] = []
+        self.current_row: list[str] = []
+        self.rows: list[list[str]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = dict(attrs)
+        if tag == "table":
+            self.in_table = "wikitable" in (values.get("class") or "")
+        elif self.in_table and tag in {"td", "th"}:
+            self.in_cell = True
+            self.current_cell = []
+        elif self.in_cell and tag == "br":
+            self.current_cell.append(" / ")
+
+    def handle_data(self, data: str) -> None:
+        if self.in_cell:
+            self.current_cell.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if self.in_table and tag in {"td", "th"} and self.in_cell:
+            self.current_row.append(plain("".join(self.current_cell)))
+            self.current_cell = []
+            self.in_cell = False
+        elif self.in_table and tag == "tr":
+            if self.current_row:
+                self.rows.append(self.current_row)
+            self.current_row = []
+        elif tag == "table":
+            self.in_table = False
+
+
+def fetch_aaa_champions() -> list[dict]:
+    try:
+        parser = WikiChampionTables()
+        parser.feed(get(AAA_CHAMPIONS_URL, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
+    except (HTTPError, URLError, TimeoutError) as exc:
+        print(f"AAA title list unavailable: {exc}", file=sys.stderr)
+        return []
+    rows: list[dict] = []
+    for row in parser.rows:
+        if len(row) < 2:
+            continue
+        title, holder = row[0].strip(), row[1].strip()
+        if not title or not holder or title.casefold() in {"championship", "title"}:
+            continue
+        if not re.search(r"\b(AAA|Reina de Reinas|Mega|Latin American|Cruiserweight|Mixed Tag|Tag Team|Trios)\b", title, re.I):
+            continue
+        rows.append({"title": title, "name": holder, "url": AAA_CHAMPIONS_URL, "image": ""})
+    unique: dict[str, dict] = {}
+    for row in rows:
+        unique[row["title"].casefold()] = row
+    return list(unique.values())
+
+
 def main() -> int:
     try:
         payload = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -386,6 +449,37 @@ def main() -> int:
                 seen.add(key)
                 combined_events.append(event)
         champions = refresh_champions()
+        merged_champions = {item.get("title", "").casefold(): item for item in existing.get("champions", []) if item.get("title")}
+        merged_champions.update({item.get("title", "").casefold(): item for item in champions if item.get("title")})
+        guaranteed_holders = {
+            "Intercontinental Championship": ("Ethan Page", "https://www.wwe.com/titlehistory/intercontinental-championship"),
+            "NXT Women's Championship": ("Kendal Grey", "https://www.wwe.com/titlehistory/nxt-womens-championship"),
+        }
+        for title, (holder, url) in guaranteed_holders.items():
+            if title.casefold() not in merged_champions:
+                merged_champions[title.casefold()] = {"title": title, "name": holder, "url": url, "image": ""}
+        old_aaa = payload.get("aaa") or {}
+        try:
+            aaa_events = fetch_events("eventsnextleague.php", "4593")
+            aaa_results = fetch_events("eventspastleague.php", "4593")
+            aaa_champions = fetch_aaa_champions()
+        except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
+            print(f"AAA refresh failed; retaining last AAA data: {exc}", file=sys.stderr)
+            aaa_events = old_aaa.get("events") or []
+            aaa_results = old_aaa.get("results") or []
+            aaa_champions = old_aaa.get("champions") or []
+        if not aaa_champions:
+            aaa_champions = old_aaa.get("champions") or []
+        aaa = dict(old_aaa)
+        aaa.update({
+            "source": "TheSportsDB", "leagueId": "4593",
+            "logo": next((event["leagueBadge"] for event in aaa_events + aaa_results if event.get("leagueBadge")), old_aaa.get("logo", "")),
+            "events": aaa_events[:12], "results": aaa_results[:12],
+            "champions": aaa_champions,
+            "championsSource": "Wikipedia · current AAA title list",
+            "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        })
+        payload["aaa"] = aaa
         wrestling.update({
             "source": "TheSportsDB",
             "scheduleSource": "WWE.com",
@@ -394,11 +488,11 @@ def main() -> int:
             "logo": next((event["leagueBadge"] for event in next_events + past_events if event.get("leagueBadge")), ""),
             "events": combined_events[:12],
             "results": past_events[:12],
-            "champions": champions or existing.get("champions", []),
+            "champions": list(merged_champions.values()),
             "championsUpdatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z") if champions else existing.get("championsUpdatedAt", ""),
             "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         })
-        print(f"Saved {len(combined_events[:12])} upcoming events, {len(past_events[:12])} recent results and {len(champions)} WWE title holders.")
+        print(f"Saved {len(combined_events[:12])} WWE upcoming events, {len(past_events[:12])} WWE results and {len(merged_champions)} WWE title holders; {len(aaa_events[:12])} AAA upcoming events, {len(aaa_results[:12])} AAA results and {len(aaa_champions)} AAA title holders.")
     except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
         print(f"WWE event refresh failed; retaining last event data: {exc}", file=sys.stderr)
 
