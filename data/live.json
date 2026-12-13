@@ -1,13 +1,13 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:14:31Z",
+  "updatedAt": "2026-12-13T14:16:39Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · Sky Sports · The Guardian",
+  "newsSource": "English football: BBC Sport · Sky Sports · The Guardian · Bundesliga.com · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
     {
       "mark": "NEWS",
@@ -15,14 +15,44 @@
       "title": "Arsenal v Bournemouth: Premier League – live",
       "summary": "⚽ Updates on the 2pm (GMT) kick-off in north London ⚽ Tables | Live scores | Top scorers | Follow us on Instagram Noni Madueke talks to Sky Sports We can’t make excuses, we’ve just gotta go on the pitch and do better than we have been recently. Every game we play, we think we’ll win. Today’s no different. Continue reading...",
       "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
-      "publishedAt": "2026-12-13T13:57:13Z",
+      "publishedAt": "2026-12-13T14:10:03Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "European football: Leaders Lazio claim derby spoils after Zaccagni’s penalty",
+      "title": "The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
+      "summary": "Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI Park as Preston beat South Melbourne in the Australian Championship final. A few months earlier, 29,911 people watched South defeat Melbourne Victory to become the first-ever side from outside the A-League Men to win the Australia Cup. The latter was the largest ever sporting crowd at a venue that has previous",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential",
+      "publishedAt": "2026-12-13T14:00:08Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd held at home by Brighton in WSL",
+      "summary": "Highlights of Manchester United against Brighton in the Women's Super League.",
+      "url": "https://www.skysports.com/watch/video/13623329/manchester-united-1-1-brighton-wsl-highlights",
+      "publishedAt": "2026-12-13T13:58:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Serie A Liveblog: Lazio-Roma, Inter-Torino, Parma-Fiorentina and Napoli-Milan",
+      "summary": "{rsn-live-v2}",
+      "url": "https://football-italia.net/serie-a-liveblog-lazio-roma-napoli-milan/",
+      "publishedAt": "2026-12-13T13:57:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "European football: Lazio claim derby spoils after Zaccagni’s penalty",
       "summary": "Gennaro Gattuso’s side win 2-1 in Serie A Roma coach Gian Piero Gasperini sent off Mattia Zaccagni’s second-half penalty earned Lazio a 2-1 ⁠home victory over Roma on Sunday, sending them six points clear at the top of ⁠Serie A in ⁠a fiery ​Rome derby during which the visiting coach, Gian Piero Gasperini, was sent off. Gennaro Gattuso’s unbeaten Lazio moved to ⁠39 points from 15 matches, with second-placed Roma on 33, level with Inter and Milan, who face ⁠Torino and Napoli respectively later on ",
       "url": "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
       "publishedAt": "2026-12-13T13:52:49Z",
@@ -32,7 +62,17 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Lincoln vs Norwich LIVE!",
+      "title": "Serie A | Lazio 2-1 Roma: Zaccagni penalty wins feisty derby for leaders",
+      "summary": "Mattia Zaccagni’s penalty gave Lazio a 2-1 derby win over Roma and moved them six...",
+      "url": "https://football-italia.net/serie-a-lazio-2-1-roma-zaccagni-penalty-derby/",
+      "publishedAt": "2026-12-13T13:30:44Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Lincoln level quickly against Norwich in electric start LIVE!",
       "summary": "",
       "url": "https://www.skysports.com/football/lincoln-city-vs-norwich-city/live/560742",
       "publishedAt": "2026-12-13T13:30:00Z",
@@ -52,50 +92,30 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Serie A official line-ups: Inter vs. Torino",
+      "summary": "Inter are forced to reshuffle their defence with John Stones, while Lautaro Martinez and Pio...",
+      "url": "https://football-italia.net/serie-a-official-line-ups-inter-vs-torino-wk15/",
+      "publishedAt": "2026-12-13T13:04:30Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Juventus handed Yildiz boost before Monza clash",
+      "summary": "Kenan Yildiz could be back in the Juventus squad for tomorrow’s visit of Monza, almost...",
+      "url": "https://football-italia.net/juventus-handed-yildiz-boost-before-monza/",
+      "publishedAt": "2026-12-13T12:32:27Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Isidor slams Sunderland ahead vs Forest LIVE!",
       "summary": "",
       "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593",
       "publishedAt": "2026-12-13T12:32:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Brighton vs Everton LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/live/559585",
-      "publishedAt": "2026-12-13T12:30:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Arsenal lead through Havertz penalty against Bournemouth LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/live/559584",
-      "publishedAt": "2026-12-13T12:01:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Burnham criticised PL rules two days after meeting Man City officials",
-      "summary": "Andy Burnham wrote an open letter to the Premier League criticising their financial regulations 48 hours after meeting Manchester City's senior in-house lawyers.",
-      "url": "https://www.skysports.com/football/news/11095/13623290/andy-burnham-criticised-premier-league-rules-two-days-after-meeting-man-city-officials",
-      "publishedAt": "2026-12-13T11:22:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "WSL: Larkin stunner sees Palace hold Man City LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/crystal-palace-women-vs-manchester-city-women/live/575835",
-      "publishedAt": "2026-12-13T11:20:00Z",
       "time": "LATEST",
       "source": "Sky Sports"
     },
@@ -132,22 +152,32 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "All you need to know: Hibs and Rangers meet AGAIN in League Cup final",
-      "summary": "Six days on from their drama-filled Scottish Premiership clash, Rangers and Hibernian meet again. This time, silverware is on the line.",
-      "url": "https://www.skysports.com/football/news/11095/13621543/hibernian-vs-rangers-who-will-win-the-league-cup-final-at-hampden-park-as-first-silverware-of-season-up-for-grabs",
-      "publishedAt": "2026-12-13T07:33:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Who am I? Guess WSL star No 15",
       "summary": "Work out the identity of today's player in as few attempts as possible.",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck0j305wj3xzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-13T07:24:21Z",
       "time": "LATEST",
       "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante",
+      "summary": "Toni Martínez completed his hat-trick from the spot deep in stoppage time, earning Alavés a 3-3 draw at Levante and cancelling out Petar Ratkov's treble. The result keeps Alavés unbeaten in seven games, while Levante have now gone seven league games without a win. The post Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/13/toni-martinez-hat-trick-cancels-out-ratkov-treble-as-levante-and-alaves-draw-3-3",
+      "publishedAt": "2026-12-13T07:18:16Z",
+      "time": "LATEST",
+      "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "EXCLUSIVE | Panos Katseris: ‘When I arrived at Lorient and saw the training centre, I believed that I had come to the best club in the world; it was my dream.’",
+      "summary": "Panos Katseris (25) couldn’t work his way up from the amateur divisions in his native Greece, so he took a path less trodden… much less trodden. From the fifth tier…",
+      "url": "https://www.getfootballnewsfrance.com/2026/exclusive-panos-katseris-when-i-arrived-at-lorient-and-saw-the-training-centre-i-believed-that-i-had-come-to-the-best-club-in-the-world-it-was-my-dream/",
+      "publishedAt": "2026-12-13T07:15:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -162,92 +192,142 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Vancouver Whitecaps to host MLS Cup against New England as relocation rumors swirl",
-      "summary": "Jack Harrison’s two assists lead Revs over Charlotte FC Brian White scores twice for Vancouver v St Louis Both clubs are seeking their first-ever MLS Cup title The Vancouver Whitecaps will host the New England Revolution in MLS Cup, after a pair of 2-0 wins from the sides in their respective Conference Finals on Saturday night. The Whitecaps moved on after an imperious performances at a rowdy BC Place, with Brian White scoring twice to end St Louis City’s season. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
-      "publishedAt": "2026-12-13T04:20:08Z",
+      "title": "English football players in Germany: The 2026/27 edition",
+      "summary": "Over the years, English players have become an increasingly common fixture in the Bundesliga. This term, there are seven - led by Bayern Munich star Harry Kane. Here's how they're getting on...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/english-players-germany-2026-27-kane-bellingham-quansah-39084",
+      "publishedAt": "2026-12-12T21:54:30Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Should Liverpool be concerned about a lack of goals at home?",
-      "summary": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T00:08:02Z",
+      "title": "Mikey Moore and Saïd El Mala partnership flourishing at Cologne",
+      "summary": "After a rollercoaster few weeks, Cologne returned to winning ways in emphatic fashion on Saturday, putting four goals past RB Leipzig on a memorable afternoon at the RheinEnergieStadion.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/mikey-moore-said-el-mala-partnership-flourishing-cologne-leipzig-zieler-40400",
+      "publishedAt": "2026-12-12T21:51:57Z",
       "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
-      "summary": "Speaking on Match of the Day, former Premier League midfielder Thomas Hitzlsperger says Matias Fernandez-Pardo could be the answer to Newcastle's goal-scoring problems after the Belgium striker scored twice in their 3-0 win at Ipswich Town.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T23:47:35Z",
+      "title": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
+      "summary": "Ligue 1 McDonald’s, Round 14, 12/12/26 RC Lens capped an excellent week, which included a 4-0 win over Bodo/Glimt in the UEFA Champions League with a professional if unspectacular win…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-ogc-nice-1-2-lens-didier-digard-makes-winning-return-to-nice-to-cap-impressive-week/",
+      "publishedAt": "2026-12-12T21:49:07Z",
       "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Is Lewis-Potter forcing his way into England contention?",
-      "summary": "Conor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T23:41:18Z",
+      "title": "Bundesliga Matchday 13 video highlights",
+      "summary": "Borussia Dortmund won to stay top, and Mikey Moore grabbed a brace to seal Cologne's surprise thumping win over RB Leipzig on an absorbing Matchday 13 in the Bundesliga.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bundesliga-video-highlights-bayern-munich-borussia-dortmund-leverkusen-leipzig-937",
+      "publishedAt": "2026-12-12T21:36:20Z",
       "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Catch up on Saturday's Match of the Day",
-      "summary": "With Man City v Chelsea, Liverpool v Leeds, Ipswich v Newcastle and Fulham v Brentford",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T23:30:45Z",
+      "title": "Borussia Mönchengladbach and Eintracht Frankfurt play out entertaining draw as Foals remain bottom",
+      "summary": "Borussia Mönchengladbach dropped more points from a winning position as they took the lead twice against Eintracht Frankfurt, only to be held to a 2-2 draw. Florian Neuhaus and Wael Mohya scored on either side of Younes Ebnoutalib's strike, but Jeremiaha Maluze equalised late on to end the match level.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-eintracht-frankfurt-match-report-highlights-matchday-13-40398",
+      "publishedAt": "2026-12-12T19:33:20Z",
       "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "European football: López and Jesus star as Barcelona hit Málaga for six",
-      "summary": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi were also on target for Hansi Flick’s dominant side as they stretched their lead on second-placed Real Madrid, who host Osasuna on Sunday. Barça claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never",
-      "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
-      "publishedAt": "2026-12-12T22:31:06Z",
+      "title": "PLAYER RATINGS | PSG 2-0 Paris FC: Ligue 1 leaders claim city supremacy in one-sided Paris Derby",
+      "summary": "Ligue 1 McDonald’s, Matchday 14, 12/12/2026 Ligue 1 leaders PSG won the closest Derby in world football against their city rivals. The visitors committed two game-defining defensive mistakes in the…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-psg-2-0-paris-fc-ligue-1-leaders-claim-city-supremacy-in-one-sided-paris-derby/",
+      "publishedAt": "2026-12-12T18:17:22Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Manchester City’s Enzo Maresca will accept long VAR delays if decisions are correct",
-      "summary": "VAR reviews added nine minutes to 3-3 Chelsea draw Chelsea’s Alonso believes foul led to Colwill own goal Enzo Maresca has said he is happy to wait for video referee decisions, as long as they reach the correct outcome. Manchester City’s 3-3 draw with Chelsea included two reviews that took almost nine minutes to collectively find conclusions, causing much frustration among the supporters. The points were shared after a chaotic final half an hour at the Etihad. Levi Colwill bookended the game wit",
-      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-enzo-maresca-happy-lengthy-var-delays-if-decisions-correct-chelsea",
-      "publishedAt": "2026-12-12T21:15:24Z",
+      "title": "‘Elton John called me when I was at Watford’ – Valérien Ismaël on why he joined Le Havre despite the club’s situation",
+      "summary": "Le Havre have had a difficult start to the season, to say the least. Sitting bottom of the table and without a win after nine matchdays, the Normandy club’s management…",
+      "url": "https://www.getfootballnewsfrance.com/2026/elton-john-called-me-when-i-was-at-watford-valerien-ismael-on-why-he-joined-le-havre-despite-the-clubs-situation/",
+      "publishedAt": "2026-12-12T14:50:55Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
-      "summary": "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United were second-bottom and Palace bottom. “Palace were awful and they won 5-0,” said Denis Law, forced by injuries into a midfield role that afternoon. “What does that say about us?” Decline ha",
-      "url": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
-      "publishedAt": "2026-12-12T20:00:43Z",
+      "title": "Real Madrid first into Champions League last 16 after 4-2 win at Arsenal",
+      "summary": "Real Madrid scored four first-half goals at the Emirates Stadium to make it six wins from six in the league phase. The result ended Arsenal's long unbeaten run in the competition and put Madrid back above Barcelona. The post Real Madrid first into Champions League last 16 after 4-2 win at Arsenal appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/12/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal",
+      "publishedAt": "2026-12-12T07:18:20Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Football España"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
-      "summary": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but struggling Leeds manager. “I was so happy with our performance and the fans were asking for it [the fist-pumps] so I’ll put it down to the flu I’ve had this week and all the painkillers the medical department have given me,” said Farke of his post-match jubilance. “We wanted to win but this is a terrific result for us at Anfield, one ",
-      "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
-      "publishedAt": "2026-12-12T17:11:12Z",
+      "title": "Three defeats in a row for FC Twente after Aarhus loss",
+      "summary": "FC Twente lost 1-0 in the Conference League on Thursday evening away to Aarhus. The result means that John van Brom’s side have now lost three games in a row…",
+      "url": "https://getfootballnewsbene.com/three-defeats-in-a-row-for-fc-twente-after-aarhus-loss/",
+      "publishedAt": "2026-12-11T12:21:29Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Wasted talent? Former Watford midfielder once again mired in controversy as Lierse likely to move on in January",
+      "summary": "Former Watford midfielder Pierre Dwomoh is making headlines once again for the wrong reasons. Dwomoh, who has been highly rated for many years, has never quite managed to make things…",
+      "url": "https://getfootballnewsbene.com/wasted-talent-former-watford-midfielder-once-again-mired-in-controversy-as-lierse-likely-to-move-on-in-january/",
+      "publishedAt": "2026-12-11T09:34:22Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘I felt this was a lack of respect’: Ajax head coach Michel not happy with Sint Truiden players after Conference League defeat",
+      "summary": "Its fair to say that Michel was far from happy after his Ajax side lost 2-0 away to Sint Truiden. After the game, the Ajax head coach refused to shake…",
+      "url": "https://getfootballnewsbene.com/i-felt-this-was-a-lack-of-respect-ajax-head-coach-michel-not-happy-with-sint-truiden-players-after-conference-league-defeat/",
+      "publishedAt": "2026-12-11T09:10:57Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Kubo leads Real Sociedad comeback from 2-0 down to beat Torreense 3-2 in Europa League",
+      "summary": "Real Sociedad scored three times from the 73rd minute to beat Torreense 3-2 at Anoeta, with Takefusa Kubo scoring once and assisting another. The win ended a run of five straight defeats and moved Matarazzo's side up the league-phase table. The post Kubo leads Real Sociedad comeback from 2-0 down to beat Torreense 3-2 in Europa League appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/11/kubo-inspires-real-sociedad-to-come-from-two-down-and-beat-torreense-3-2",
+      "publishedAt": "2026-12-11T07:13:35Z",
+      "time": "LATEST",
+      "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘We hope to make history’: Sint Truiden eyeing victory over Ajax in Conference League",
+      "summary": "Sint Truiden have enjoyed a wonderful debut European campaign in the Conference League. This evening they welcome their toughest opponent of the competition so far, Ajax, to the Stayen. While…",
+      "url": "https://getfootballnewsbene.com/we-hope-to-make-history-sint-truiden-eyeing-victory-over-ajax-in-conference-league/",
+      "publishedAt": "2026-12-10T11:47:10Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Pepi strikes in the 85th minute again as PSV hold Atlético 1-1 in Eindhoven",
+      "summary": "Ricardo Pepi's late goal earned PSV a 1-1 draw against Atlético Madrid in Eindhoven on Wednesday. The result leaves Diego Simeone's side outside the top eight in the league phase. The post Pepi strikes in the 85th minute again as PSV hold Atlético 1-1 in Eindhoven appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/10/ricardo-pepis-late-equaliser-holds-atletico-to-a-draw-at-psv-in-the-champions-league",
+      "publishedAt": "2026-12-10T07:17:21Z",
+      "time": "LATEST",
+      "source": "Football España"
     }
   ],
   "leagues": {
@@ -262,18 +342,6 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "BHA",
-          "Brighton Hove",
-          0,
-          "EVE",
-          "Everton",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/397.png",
-          "https://crests.football-data.org/62.png"
-        ],
-        [
           "ARS",
           "Arsenal",
           1,
@@ -284,6 +352,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
+          "BHA",
+          "Brighton Hove",
+          0,
+          "EVE",
+          "Everton",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/397.png",
+          "https://crests.football-data.org/62.png"
         ],
         [
           "SUN",
@@ -552,7 +632,7 @@
         [
           "LIN",
           "Lincoln City",
-          0,
+          1,
           "NOR",
           "Norwich",
           1,
@@ -2386,7 +2466,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:14:32Z",
+  "newsUpdatedAt": "2026-12-13T14:16:43Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2509,8 +2589,8 @@
         "url": "https://www.wwe.com/titlehistory/nxt-north-american-championship"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T14:14:33Z",
-    "updatedAt": "2026-12-13T14:14:33Z",
+    "championsUpdatedAt": "2026-12-13T14:16:47Z",
+    "updatedAt": "2026-12-13T14:16:47Z",
     "news": [
       {
         "mark": "WWE",
@@ -2519,7 +2599,7 @@
         "summary": "Charlotte Flair says that if she had to pick a team that represented Charlotte Flair, she would select The Dallas Cowboys. Flair is one of the more successful wrestlers of her era, men or women on the WWE roster. That being said, she has been less successful in recent years, last capturing a singles championship…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys",
         "publishedAt": "2026-12-13T14:09:02Z",
-        "time": "5 MIN AGO",
+        "time": "7 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2529,7 +2609,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "26 MIN AGO",
+        "time": "29 MIN AGO",
         "source": "Fightful"
       },
       {
