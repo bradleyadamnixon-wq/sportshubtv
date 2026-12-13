@@ -216,12 +216,20 @@ def main() -> int:
         last_table_dt = datetime.fromisoformat(last_table.replace("Z", "+00:00")) if last_table else None
     except (ValueError, AttributeError):
         last_table_dt = None
-    refresh_tables = (not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3) or previous.get("formsSchemaVersion") != 1)
+    refresh_tables = (not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3) or previous.get("formsSchemaVersion") != 2)
     if refresh_tables:
-        # football-data.org limits one matches date range to ten days; use nine calendar days plus today.
-        form_from = (now - timedelta(days=9)).date().isoformat()
-        recent_payload = api_get("/matches", token, {"dateFrom": form_from, "dateTo": day})
-        recent_forms = recent_form_by_team(recent_payload)
+        # football-data.org limits each matches request to ten days; collect 45 days in safe chunks.
+        form_start = now.date() - timedelta(days=44)
+        form_matches: list[dict] = []
+        while form_start <= now.date():
+            form_end = min(form_start + timedelta(days=9), now.date())
+            chunk = api_get("/matches", token, {
+                "dateFrom": form_start.isoformat(),
+                "dateTo": form_end.isoformat(),
+            })
+            form_matches.extend(chunk.get("matches", []))
+            form_start = form_end + timedelta(days=1)
+        recent_forms = recent_form_by_team({"matches": form_matches})
         for key, code, name, is_cup in COMPETITIONS:
             if is_cup:
                 continue
@@ -239,7 +247,7 @@ def main() -> int:
         "status": "live",
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "tablesUpdatedAt": tables_updated_at,
-        "formsSchemaVersion": 1,
+        "formsSchemaVersion": 2,
         "scoreSource": "football-data.org",
         "scoreDelay": "delayed",
         "logosLicensed": False,
