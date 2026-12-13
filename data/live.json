@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:45:51Z",
+  "updatedAt": "2026-12-13T13:46:23Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -222,18 +222,6 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "SUN",
-          "Sunderland",
-          null,
-          "NOT",
-          "Nottingham",
-          null,
-          "KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
-        ],
-        [
           "BHA",
           "Brighton Hove",
           null,
@@ -256,6 +244,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
+          "SUN",
+          "Sunderland",
+          null,
+          "NOT",
+          "Nottingham",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
         ],
         [
           "COV",
@@ -2585,5 +2585,84 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:45:52Z"
+  "newsUpdatedAt": "2026-12-13T13:46:24Z",
+  "wwe": {
+    "source": "TheSportsDB",
+    "leagueId": "4444",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
+    "events": [
+      {
+        "id": "2624426",
+        "title": "RAW #1751",
+        "date": "2026-12-14",
+        "time": "20:00",
+        "venue": "RAC Arena",
+        "city": "Perth, Western Australia",
+        "status": "NS",
+        "summary": "Tag Team Match Kendal Grey & Wren Sinclair vs. Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) Non Title Tag Team Match Noam Dar & Romeo Moreno vs. Je'Von Evans & Penta Singles Match Charlotte Flair vs. Izzi Dame Singles Match Kevin Owens vs. Shiloh Hill Non Title Match Liv Morgan vs. Kelani Jordan Singles Match Cody Rhodes vs. Zilla Fatu",
+        "image": "",
+        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
+        "url": ""
+      }
+    ],
+    "results": [
+      {
+        "id": "2646977",
+        "title": "NXT TLC Tables Ladders and Chairs",
+        "date": "2026-12-12",
+        "time": "19:00",
+        "venue": "WWE Performance Center",
+        "city": "Orlando, Florida",
+        "status": "FT",
+        "summary": "WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match Ultranueva (Noam Dar & Romeo Moreno) defeat The Vanity Project (Brad Baylor & Ricky Smokes) (c) and Hank And Tank (Hank Walker & Tank Ledger) (16:03) - TITLE CHANGE !!! Singles Match Thea Hail defeats Chantel Monroe (11:01) WWE NXT North American Title Match Jackson Drake (w/Brad Baylor, Myka Lockwood & Ricky Smokes) (c) defeats Zilla Fatu (12:09) WWE NXT Women's North American Title Fatal Five Way Tables Elimination Match Izzi Dame (c) defeats Kali Armstrong and Lizzy Rain and Wren Sinclair and Zaria (22:38) WWE NXT Title Match Grayson Waller (c) defeats Mason Rook (13:08) AAA World Trios Title Match Los Perros del Mal (Angel, Berto & Daga) (w/Karmen Petrovic) (c) defeat DarkState (Cutler James, Dion Lennox & Osiris Griffin) (10:30) WWE NXT Women's Title Tables, Ladders & Chairs Match Kendal Grey defeats Kelani Jordan (c) (17:03) - TITLE CHANGE !!!",
+        "image": "https://r2.thesportsdb.com/images/media/event/thumb/qntl1k1797159721.jpg",
+        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
+        "url": "https://www.youtube.com/watch?v=VvZ_DxGsHzY"
+      }
+    ],
+    "updatedAt": "2026-12-13T13:46:24Z",
+    "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE Main Event results: Dec. 9, 2026",
+        "summary": "Full Main Event resultsWWE Main Event streams on Wednesdays at 8 p.m. ET/5 p.m. PT, with each episode available at Rumble.com/WWE as part of Rumble Sports' lineup on Rumble.com and Rumble’s mobile and connected TV apps.WWE Main Event features matches that take place weekly ahead of Raw and SmackDown from venues around the world. Since its debut in October 2012, WWE Main Event has showcased several of the biggest WWE Superstars from Raw, SmackDown and NXT, including Roman Reigns, CM Punk, Charlotte Flair, Cody Rhodes, Randy Orton and more.",
+        "url": "https://www.wwe.com/article/shows/wwemainevent/2026-12-09",
+        "publishedAt": "",
+        "time": "LATEST",
+        "source": "WWE.com"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE announces seven new dates as part of Road to WrestleMania tour",
+        "summary": "December 7, 2026 – WWE today announced seven new dates as part of its Road to WrestleMania",
+        "url": "https://www.wwe.com/article/wwe-announces-seven-new-dates-as-part-of-road-to-wrestlemania-tour",
+        "publishedAt": "",
+        "time": "LATEST",
+        "source": "WWE.com"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Visit The John Cena Classic & Worlds Collide Doomsday Store at WWE World Dec. 13-15",
+        "summary": "The John Cena Classic & Worlds Collide Doomsday Store is coming to the ESPN Wide World of Sports Complex in Kissimmee, Fla., from Dec. 13-15 as part of WWE World.It’s your chance to meet WWE Superstars and Legends, shop exclusive merchandise, create your very own Superstar Entrance, take a leap on ESPN Top Rope and be part of a one-of-a-kind weekend where the worlds of WWE and Disney come together!",
+        "url": "https://www.wwe.com/article/visit-the-john-cena-classic-worlds-collide-doomsday-store-at-wwe-world-dec-13-15",
+        "publishedAt": "",
+        "time": "LATEST",
+        "source": "WWE.com"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE announces newest class of Performance Center recruits",
+        "summary": "WWE has announced the newest class of recruits that will begin training at the WWE Performance Center. The class includes Joseph Chavis, the son of WWE Legend Tatanka, Hidetora Hanada, a nationally ranked Japanese sumo wrestler, Amy Barnett, a former cabaret performer, and more.The full training class includes:Hidetora Hanada (Wakayama, Japan) - Hanada was a nationally ranked Japanese sumo wrestler, became an Amateur Grand Champion, and won gold at the 2022 World Games.",
+        "url": "https://www.wwe.com/article/wwe-peformance-center-announces-newest-class-of-recruits",
+        "publishedAt": "",
+        "time": "LATEST",
+        "source": "WWE.com"
+      }
+    ],
+    "newsSource": "WWE.com"
+  }
 }
