@@ -316,7 +316,7 @@ CHAMPIONSHIP_PAGES = (
     ("NXT Women's Championship", "https://www.wwe.com/titlehistory/nxt-womens-championship"),
     ("NXT Tag Team Championship", "https://www.wwe.com/titlehistory/nxt-tag-team-championship"),
     ("NXT North American Championship", "https://www.wwe.com/titlehistory/nxt-north-american-championship"),
-    ("NXT Women's North American Championship", "https://www.wwe.com/titlehistory/nxt-womens-north-american-championship"),
+    ("NXT Women's North American Championship", "https://www.wwe.com/classics/titlehistory/nxt-womens-north-american-championship"),
 )
 
 
@@ -342,11 +342,13 @@ def fetch_champion(item: tuple[str, str]) -> dict | None:
     try:
         parser = PageText()
         parser.feed(get(url, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
-    except (HTTPError, URLError, TimeoutError):
+    except (HTTPError, URLError, TimeoutError) as exc:
+        print(f"WWE title page unavailable ({title}): {exc}", file=sys.stderr)
         return None
     text = plain(" ".join(parser.parts))
     match = re.search(r"Championship Holder\s+(.+?)(?=\s+(?:Time Held\b|Hall of\b|Championship Holders over time\b|Longest Reign\b))", text, re.I)
     if not match:
+        print(f"WWE title holder not parsed ({title}).", file=sys.stderr)
         return None
     name = plain(match.group(1)).strip(" :-")
     if not name or len(name) > 100:
