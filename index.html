@@ -177,7 +177,6 @@
     let wweData={events:[],results:[],champions:[],news:[],source:'TheSportsDB'};
     let currentHeadline=0;
     const ROTATION_MS=12000;
-    const rightContentMarkup=$('#right-content').innerHTML;
     const HEADLINE_ROTATION_MS=60000;
     const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function renderClock(){const now=new Date();$('#clock-time').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(now);$('#clock-date').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',day:'numeric',month:'long'}).format(now)}
@@ -217,9 +216,25 @@
       const rows=parts.length?parts.map((p,i)=>'<div class="wwe-match-row"><span class="wwe-match-number">'+(i+1)+'</span><span class="wwe-match-result">'+esc(p)+'</span><span class="wwe-match-tag">'+(/TITLE CHANGE/i.test(p)?'TITLE CHANGE':'')+'</span></div>').join(''):slide?'<div class="empty-feed">'+(slide._kind==='RESULT'?'Match results are not available for this show.':'Match card details are not available yet.')+'</div>':'<div class="empty-feed">No WWE results in the last 24 hours or shows starting in the next 24 hours.</div>';
       $('#score-list').style.setProperty('--wwe-match-count',Math.max(1,parts.length));$('#score-list').innerHTML='<div class="wwe-show-card">'+banner+'<div class="wwe-match-list">'+rows+'</div></div>';
     }
-    function render(){tion').classList.remove('is-hidden');$('.table-section').classList.remove('is-hidden');renderWwe();return}const league=leagues.find(l=>l.id===currentLeague),showTable=showingTable||data[currentLeague].scores.length===0;$('#league-tag').innerHTML=crest(league.emblem,league.name)+`<span>${esc(league.name)}</span>`;$('#table-heading').textContent=league.isCup?`${league.name} groups & stages`:`${league.name} table`;$('.score-title h3').textContent='Live results & fixtures';$('#score-note').textContent='Delayed feed';$('.table-topline span').textContent='FULL TABLE';$('#table-disclaimer').textContent='Standings · form uses the latest completed results';$('.score-section').classList.toggle('is-hidden',showTable);$('.table-section').classList.toggle('is-hidden',!showTable);if(showTable)renderTable();else renderScores()}
+    function render(){
+      if(wweView){renderWwe();return}
+      $('#right-content').classList.remove('wwe-full');
+      $('.right-panel .panel-head .heading-group h2').textContent='Scores & League Table';
+      $('.score-list').className='score-list';
+      const league=leagues.find(l=>l.id===currentLeague),showTable=showingTable||data[currentLeague].scores.length===0;
+      $('#league-tag').innerHTML=crest(league.emblem,league.name)+`<span>${esc(league.name)}</span>`;
+      $('#table-heading').textContent=league.isCup?`${league.name} groups & stages`:`${league.name} table`;
+      $('.score-title h3').textContent='Live results & fixtures';
+      $('#score-note').textContent='Delayed feed';
+      $('.table-topline span').textContent='FULL TABLE';
+      $('#table-disclaimer').textContent='Standings · form uses the latest completed results';
+      $('.score-section').classList.toggle('is-hidden',showTable);
+      $('.table-section').classList.toggle('is-hidden',!showTable);
+      if(showTable)renderTable();else renderScores()
+    }
     function rotateView(){const panel=$('.right-panel');clearTimeout(window.panelTransitionTimer);panel.classList.remove('view-in');panel.classList.add('view-out');window.panelTransitionTimer=setTimeout(()=>{if(wweView){if(wweModeIndex<wweSlides.length-1)wweModeIndex++;else{wweView=false;wweModeIndex=0;currentLeague='premier';showingTable=false}}else if(showingTable||data[currentLeague].scores.length===0){const index=leagues.findIndex(l=>l.id===currentLeague);if(index===leagues.length-1){wweView=true;wweModeIndex=0;showingTable=false}else{currentLeague=leagues[index+1].id;showingTable=false}}else showingTable=true;render();panel.classList.remove('view-out');panel.classList.add('view-in');requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.remove('view-in')))},260)}
-    function openStory(story){if(!story?.url){showToast('This story has no source link yet.');return}$('#story-modal-title').textContent=story.title||'News story';$('#story-modal-source').textContent=story.source||'NEWS';$('#story-modal-summary').textContent=story.summary||'This publisher has not supplied a summary.';$('#story-frame').src=story.url;$('#story-new-tab').href=story.url;$('#story-modal').classList.add('open');$('#story-modal').setAttribute('aria-hidden','false')}\n    function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-frame').src='about:blank')}\n    $('#read-story').onclick=()=>openStory(headlines[currentHeadline]);$('#lead-source').onclick=()=>openStory(headlines[currentHeadline]);$('#close-story').onclick=closeStory;$('#story-modal').onclick=e=>{if(e.target.id==='story-modal')closeStory()};
+    function openStory(story){if(!story?.url){showToast('This story has no source link yet.');return}$('#story-modal-title').textContent=story.title||'News story';$('#story-modal-source').textContent=story.source||'NEWS';$('#story-modal-summary').textContent=story.summary||'This publisher has not supplied a summary.';$('#story-frame').src=story.url;$('#story-new-tab').href=story.url;$('#story-modal').classList.add('open');$('#story-modal').setAttribute('aria-hidden','false')}
+    function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-frame').src='about:blank'}\n    $('#read-story').onclick=()=>openStory(headlines[currentHeadline]);$('#lead-source').onclick=()=>openStory(headlines[currentHeadline]);$('#close-story').onclick=closeStory;$('#story-modal').onclick=e=>{if(e.target.id==='story-modal')closeStory()};
     const backgroundMusic=$('#background-music'),musicToggle=$('#music-toggle');backgroundMusic.volume=.18;musicToggle.onclick=async()=>{if(backgroundMusic.paused){try{await backgroundMusic.play();musicToggle.classList.add('is-on');musicToggle.setAttribute('aria-pressed','true');musicToggle.textContent='♫ LO-FI ON'}catch{showToast('Music could not start. Try again with the TV remote.')}}else{backgroundMusic.pause();musicToggle.classList.remove('is-on');musicToggle.setAttribute('aria-pressed','false');musicToggle.textContent='♫ LO-FI OFF'}};
     renderClock();setInterval(renderClock,1000);renderHeadlines();render();renderTicker();loadLiveData();setInterval(loadLiveData,5*60*1000);setInterval(rotateView,ROTATION_MS);setInterval(rotateHeadline,HEADLINE_ROTATION_MS);
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#story-modal').classList.contains('open')){closeStory();return}if(e.key==='Escape'||e.key==='Backspace'){clearTimeout(window.panelTransitionTimer);$('.right-panel').classList.remove('view-out','view-in');currentLeague='premier';showingTable=false;wweView=false;render()}});
