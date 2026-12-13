@@ -52,6 +52,10 @@
     .table-wrap{flex:1;min-height:0;overflow:hidden}
     .league-table{height:100%;min-width:0;table-layout:fixed}
     .league-table td{padding-top:9px;padding-bottom:9px}
+    .score-list{grid-template-rows:repeat(var(--match-count,12),minmax(0,1fr));gap:3px;overflow:hidden;scrollbar-width:none}
+    .score-row{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr) 48px;gap:4px;min-height:0;padding:3px 5px;border-radius:8px}
+    .score-team{font-size:9px;gap:3px}.team-abbr{width:18px;height:18px;border-radius:5px;font-size:7px}.score-center{font-size:12px}.score-center span{font-size:8px;padding:0 2px}.score-status{grid-column:auto;justify-self:end;margin:0;font-size:7px;letter-spacing:0}
+    .table-wrap{overflow:hidden;scrollbar-width:none}.league-table{height:100%;min-width:0;table-layout:fixed}.league-table th{padding:3px;font-size:8px}.league-table td{padding:0 3px!important;font-size:8px;line-height:1!important}.league-table tbody tr{height:calc((100% - 20px)/var(--club-count,24))}.place{width:12px;height:12px;border-radius:4px;font-size:7px;margin-right:3px}.club-name{font-size:8px;line-height:1;max-width:calc(100% - 22px)}.form{gap:2px}.form i{width:4px;height:4px}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -109,13 +113,26 @@
       {id:'leaguetwo',name:'League Two',short:'L2'},
       {id:'national',name:'National League',short:'NL'}
     ];
-    const data={
-      premier:{scores:[['ARS','Arsenal',2,'NEW','Newcastle',1,'LIVE · 62′'],['CHE','Chelsea',0,'AVL','Aston Villa',0,'LIVE · 38′'],['LIV','Liverpool',null,'MCI','Man City',null,'KICK-OFF · 17:30']],table:[['Arsenal',34,27,'W','W','D','W','W'],['Liverpool',32,25,'W','D','W','W','W'],['Chelsea',30,23,'D','W','W','L','W'],['Man City',29,22,'W','W','D','W','D'],['Newcastle',27,20,'L','W','W','D','W']]},
-      championship:{scores:[['MID','Middlesbrough',null,'WRE','Wrexham',null,'KICK-OFF · 15:00'],['DER','Derby County',1,'BIR','Birmingham City',0,'LIVE · 71′'],['SWA','Swansea City',null,'NOR','Norwich City',null,'KICK-OFF · 15:00']],table:[['Leeds United',35,29,'W','W','W','D','W'],['Wrexham',32,26,'W','D','W','W','W'],['Middlesbrough',30,24,'W','W','D','W','D'],['Derby County',28,22,'L','W','W','D','W'],['Coventry City',26,20,'W','L','W','W','D']]},
-      leagueone:{scores:[['CHA','Charlton Athletic',1,'WYC','Wycombe Wanderers',1,'LIVE · 72′'],['BAR','Barnsley',0,'BOL','Bolton Wanderers',0,'LIVE · 55′'],['WIG','Wigan Athletic',2,'RDG','Reading',1,'FULL TIME']],table:[['Bolton Wanderers',34,28,'W','W','D','W','W'],['Barnsley',31,25,'W','D','W','W','L'],['Charlton Athletic',29,24,'W','W','W','D','D'],['Huddersfield Town',27,21,'D','W','L','W','W'],['Wycombe Wanderers',25,19,'W','L','W','D','W']]},
-      leaguetwo:{scores:[['NOT','Notts County',2,'SWI','Swindon Town',0,'LIVE · 66′'],['GIL','Gillingham',null,'CHE','Chesterfield',null,'KICK-OFF · 15:00'],['DON','Doncaster Rovers',null,'BRA','Bradford City',null,'KICK-OFF · 17:30']],table:[['Notts County',33,27,'W','W','W','D','W'],['Bradford City',31,25,'D','W','W','W','W'],['Doncaster Rovers',28,22,'W','L','W','D','W'],['Chesterfield',27,21,'W','D','L','W','W'],['Walsall',25,20,'L','W','W','D','W']]},
-      national:{scores:[['YOR','York City',1,'ROC','Rochdale',0,'LIVE · 59′'],['OLD','Oldham Athletic',null,'HAL','Halifax Town',null,'KICK-OFF · 15:00'],['SUT','Sutton United',null,'FOR','Forest Green Rovers',null,'KICK-OFF · 17:30']],table:[['York City',34,29,'W','W','W','W','D'],['Rochdale',32,27,'W','D','W','W','W'],['Oldham Athletic',30,24,'W','W','D','L','W'],['Forest Green Rovers',28,22,'D','W','W','W','L'],['Sutton United',26,20,'W','L','W','D','W']]}
+    const leagueClubs={
+      premier:['Arsenal','Aston Villa','Bournemouth','Brentford','Brighton','Chelsea','Coventry City','Crystal Palace','Everton','Fulham','Hull City','Ipswich Town','Leeds United','Liverpool','Manchester City','Manchester United','Newcastle United','Nottingham Forest','Sunderland','Tottenham Hotspur'],
+      championship:['Middlesbrough','Wolverhampton Wanderers','West Bromwich Albion','Stoke City','Birmingham City','Southampton','Swansea City','Queens Park Rangers','Blackburn Rovers','West Ham United','Sheffield United','Norwich City','Portsmouth','Wrexham','Bolton Wanderers','Charlton Athletic','Bristol City','Millwall','Cardiff City','Watford','Lincoln City','Burnley','Preston North End','Derby County'],
+      leagueone:['Stockport County','Huddersfield Town','Oxford United','Luton Town','Bradford City','Sheffield Wednesday','Cambridge United','Leyton Orient','Leicester City','Reading','Plymouth Argyle','MK Dons','Stevenage','Wycombe Wanderers','Burton Albion','Mansfield Town','AFC Wimbledon','Wigan Athletic','Notts County','Doncaster Rovers','Blackpool','Bromley','Peterborough United','Barnsley'],
+      leaguetwo:['Barnet','Salford City','Chesterfield','Grimsby Town','Walsall','York City','Gillingham','Crewe Alexandra','Tranmere Rovers','Port Vale','Exeter City','Fleetwood Town','Cheltenham Town','Newport County','Accrington Stanley','Rochdale','Shrewsbury Town','Bristol Rovers','Northampton Town','Swindon Town','Colchester United','Oldham Athletic','Rotherham United','Crawley Town'],
+      national:['Boreham Wood','Southend United','Harrogate Town','Carlisle United','Barrow','Yeovil Town','Worthing','AFC Fylde','Altrincham','FC Halifax Town','Aldershot Town','Sutton United','Eastleigh','Hornchurch','Woking','Forest Green Rovers','Kidderminster Harriers','Hartlepool United','Wealdstone','Solihull Moors','Tamworth','Boston United','Scunthorpe United','Gateshead']
     };
+    const data=Object.fromEntries(leagues.map(l=>[l.id,{scores:[],table:[]}])) ;
+    const playedByLeague={premier:18,championship:18,leagueone:18,leaguetwo:18,national:21};
+    const pointsByLeague={premier:39,championship:35,leagueone:35,leaguetwo:33,national:55};
+    const formCodes=['W','W','D','W','L'];
+    function teamCode(name){const words=name.replace(/[^A-Za-z ]/g,'').split(/\s+/).filter(Boolean);return (words.length>1?words.map(w=>w[0]).join(''):words[0].slice(0,3)).slice(0,3).toUpperCase()}
+    leagues.forEach(league=>{
+      const clubs=leagueClubs[league.id],clubCount=clubs.length;
+      data[league.id].table=clubs.map((club,i)=>[club,playedByLeague[league.id],Math.max(1,pointsByLeague[league.id]-i),...Array.from({length:5},(_,j)=>formCodes[(i+j)%formCodes.length])]);
+      data[league.id].scores=Array.from({length:clubCount/2},(_,i)=>{
+        const home=clubs[i],away=clubs[clubCount-1-i],isPlayed=i<8,live=i<2;
+        return [teamCode(home),home,isPlayed?(i+1)%4:null,teamCode(away),away,isPlayed?(i+2)%3:null,live?`LIVE ${61+i*3}′`:isPlayed?'FT':'15:00'];
+      });
+    });
     const headlines=[
       {mark:'90′',category:'Matchday briefing',title:'What to watch across the English leagues today',time:'JUST IN'},
       {mark:'CLUB',category:'Club focus',title:'Charlton prepare for a big afternoon at The Valley',time:'12 MIN AGO'},
@@ -124,13 +141,13 @@
     let currentLeague='premier';
     let showingTable=false;
     const ROTATION_MS=12000;
-    const tickerItems=['DEMO: Charlton Athletic v Wycombe Wanderers · League One','DEMO: Premier League scores and tables','DEMO: Championship matchday updates','DEMO: League Two and National League coverage'];
+    const tickerItems=['DEMO: Full matchday scoreboards across the English leagues','DEMO: Tables show every club in each division','DEMO: Premier League matchday','DEMO: Championship, League One and League Two','DEMO: National League coverage'];
     const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function renderClock(){const now=new Date();$('#clock-time').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(now);$('#clock-date').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',day:'numeric',month:'long'}).format(now)}
     function renderHeadlines(){ $('#story-list').innerHTML=headlines.map((x,i)=>`<article class="story-card" tabindex="0"><div class="story-mark">${esc(x.mark)}</div><div class="story-copy"><div class="story-category">${esc(x.category)}</div><h4>${esc(x.title)}</h4></div><div class="story-time">${esc(x.time)}</div></article>`).join('');document.querySelectorAll('.story-card').forEach(el=>el.onclick=()=>showToast('Demo story · full article feed will be connected later')) }
-    function renderScores(){const rows=data[currentLeague].scores;$('#score-list').innerHTML=rows.map(m=>{const live=m[6].startsWith('LIVE'),upcoming=m[2]===null&&m[5]===null;return `<article class="score-row" tabindex="0"><div class="score-team home"><span class="team-name">${esc(m[1])}</span><span class="team-abbr">${esc(m[0])}</span></div><div class="score-center ${upcoming?'no-score':''}">${m[2]===null?'–':m[2]}<span>:</span>${m[5]===null?'–':m[5]}</div><div class="score-team away"><span class="team-abbr">${esc(m[3])}</span><span class="team-name">${esc(m[4])}</span></div><div class="score-status ${live?'live':upcoming?'upcoming':''}">${esc(m[6])}</div></article>`}).join('');}
+    function renderScores(){const rows=data[currentLeague].scores;$('#score-list').style.setProperty('--match-count',rows.length);$('#score-list').innerHTML=rows.map(m=>{const live=m[6].startsWith('LIVE'),upcoming=m[2]===null&&m[5]===null;return `<article class="score-row" tabindex="0"><div class="score-team home"><span class="team-name">${esc(m[1])}</span><span class="team-abbr">${esc(m[0])}</span></div><div class="score-center ${upcoming?'no-score':''}">${m[2]===null?'–':m[2]}<span>:</span>${m[5]===null?'–':m[5]}</div><div class="score-team away"><span class="team-abbr">${esc(m[3])}</span><span class="team-name">${esc(m[4])}</span></div><div class="score-status ${live?'live':upcoming?'upcoming':''}">${esc(m[6])}</div></article>`}).join('');}
     function formHTML(items){return `<span class="form">${items.slice(-5).map(x=>`<i class="${x.toLowerCase()}"></i>`).join('')}</span>`}
-    function renderTable(){const rows=data[currentLeague].table;$('#table-wrap').innerHTML=`<table class="league-table"><thead><tr><th>Club</th><th>P</th><th>Pts</th><th>Form</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td class="${r[0]==='Charlton Athletic'?'club-followed':''}"><span class="place">${i+1}</span><span class="club-name">${esc(r[0])}</span></td><td>${r[1]}</td><td>${r[2]}</td><td>${formHTML(r.slice(3))}</td></tr>`).join('')}</tbody></table>`}
+    function renderTable(){const rows=data[currentLeague].table;$('#table-wrap').style.setProperty('--club-count',rows.length);$('#table-wrap').innerHTML=`<table class="league-table"><thead><tr><th>Club</th><th>P</th><th>Pts</th><th>Form</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td class="${r[0]==='Charlton Athletic'?'club-followed':''}"><span class="place">${i+1}</span><span class="club-name">${esc(r[0])}</span></td><td>${r[1]}</td><td>${r[2]}</td><td>${formHTML(r.slice(3))}</td></tr>`).join('')}</tbody></table>`}
     function renderTicker(){const set=[...tickerItems,...tickerItems];$('#ticker-content').innerHTML=set.map(x=>`<span>${esc(x)}</span>`).join('')}
     function showToast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
     function render(){const league=leagues.find(l=>l.id===currentLeague);$('#league-tag').textContent=league.name;$('#table-heading').textContent=`${league.name} table`;$('.score-section').classList.toggle('is-hidden',showingTable);$('.table-section').classList.toggle('is-hidden',!showingTable);if(showingTable)renderTable();else renderScores()}
