@@ -131,7 +131,9 @@ def refresh_nhl_data(now: datetime, previous: dict) -> dict:
         key = "east" if abbreviation in {"E", "EAST"} else "west" if abbreviation in {"W", "WEST"} else ""
         if not key:
             continue
-        name = api_name(item.get("teamName")) or str(item.get("teamAbbrev") or "")
+        place = api_name(item.get("placeName"))
+        nickname = api_name(item.get("teamName"))
+        name = (place + " " + nickname).strip() or str(item.get("teamAbbrev") or "")
         conferences[key].append({
             "name": name,
             "abbrev": str(item.get("teamAbbrev") or ""),
