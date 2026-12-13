@@ -37,6 +37,8 @@ jobs:
         run: python scripts/refresh_live_data.py
       - name: Refresh BBC Sport headlines
         run: python scripts/refresh_bbc_news.py
+      - name: Refresh WWE schedule and news
+        run: python scripts/refresh_wwe_data.py
       - name: Publish updated feed
         run: |
           if git diff --quiet -- data/live.json; then
