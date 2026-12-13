@@ -1,13 +1,13 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T15:35:25Z",
+  "updatedAt": "2026-12-13T15:40:29Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
     {
       "mark": "NEWS",
@@ -192,6 +192,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "EXCLUSIVE | Panos Katseris: ‘When I arrived at Lorient and saw the training centre, I believed that I had come to the best club in the world; it was my dream.’",
+      "summary": "Panos Katseris (25) couldn’t work his way up from the amateur divisions in his native Greece, so he took a path less trodden… much less trodden. From the fifth tier…",
+      "url": "https://www.getfootballnewsfrance.com/2026/exclusive-panos-katseris-when-i-arrived-at-lorient-and-saw-the-training-centre-i-believed-that-i-had-come-to-the-best-club-in-the-world-it-was-my-dream/",
+      "publishedAt": "2026-12-13T07:15:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
@@ -238,6 +248,16 @@
       "publishedAt": "2026-12-12T21:51:57Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
+      "summary": "Ligue 1 McDonald’s, Round 14, 12/12/26 RC Lens capped an excellent week, which included a 4-0 win over Bodo/Glimt in the UEFA Champions League with a professional if unspectacular win…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-ogc-nice-1-2-lens-didier-digard-makes-winning-return-to-nice-to-cap-impressive-week/",
+      "publishedAt": "2026-12-12T21:49:07Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -322,6 +342,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "PLAYER RATINGS | PSG 2-0 Paris FC: Ligue 1 leaders claim city supremacy in one-sided Paris Derby",
+      "summary": "Ligue 1 McDonald’s, Matchday 14, 12/12/2026 Ligue 1 leaders PSG won the closest Derby in world football against their city rivals. The visitors committed two game-defining defensive mistakes in the…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-psg-2-0-paris-fc-ligue-1-leaders-claim-city-supremacy-in-one-sided-paris-derby/",
+      "publishedAt": "2026-12-12T18:17:22Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Gary O'Neil post-match interview - Ipswich v Newcastle",
       "summary": "Ipswich Town manger Gary O'Neil post match reaction to his side loosing at home against Newcastle United putting his team in the Premier League drop zone.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmlydxg9kvx4o?at_medium=RSS&at_campaign=rss",
@@ -342,12 +372,62 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "‘Elton John called me when I was at Watford’ – Valérien Ismaël on why he joined Le Havre despite the club’s situation",
+      "summary": "Le Havre have had a difficult start to the season, to say the least. Sitting bottom of the table and without a win after nine matchdays, the Normandy club’s management…",
+      "url": "https://www.getfootballnewsfrance.com/2026/elton-john-called-me-when-i-was-at-watford-valerien-ismael-on-why-he-joined-le-havre-despite-the-clubs-situation/",
+      "publishedAt": "2026-12-12T14:50:55Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Real Madrid first into Champions League last 16 after 4-2 win at Arsenal",
       "summary": "Real Madrid scored four first-half goals at the Emirates Stadium to make it six wins from six in the league phase. The result ended Arsenal's long unbeaten run in the competition and put Madrid back above Barcelona. The post Real Madrid first into Champions League last 16 after 4-2 win at Arsenal appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/12/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal",
       "publishedAt": "2026-12-12T07:18:20Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Three defeats in a row for FC Twente after Aarhus loss",
+      "summary": "FC Twente lost 1-0 in the Conference League on Thursday evening away to Aarhus. The result means that John van Brom’s side have now lost three games in a row…",
+      "url": "https://getfootballnewsbene.com/three-defeats-in-a-row-for-fc-twente-after-aarhus-loss/",
+      "publishedAt": "2026-12-11T12:21:29Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Wasted talent? Former Watford midfielder once again mired in controversy as Lierse likely to move on in January",
+      "summary": "Former Watford midfielder Pierre Dwomoh is making headlines once again for the wrong reasons. Dwomoh, who has been highly rated for many years, has never quite managed to make things…",
+      "url": "https://getfootballnewsbene.com/wasted-talent-former-watford-midfielder-once-again-mired-in-controversy-as-lierse-likely-to-move-on-in-january/",
+      "publishedAt": "2026-12-11T09:34:22Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘I felt this was a lack of respect’: Ajax head coach Michel not happy with Sint Truiden players after Conference League defeat",
+      "summary": "Its fair to say that Michel was far from happy after his Ajax side lost 2-0 away to Sint Truiden. After the game, the Ajax head coach refused to shake…",
+      "url": "https://getfootballnewsbene.com/i-felt-this-was-a-lack-of-respect-ajax-head-coach-michel-not-happy-with-sint-truiden-players-after-conference-league-defeat/",
+      "publishedAt": "2026-12-11T09:10:57Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Académico de Viseu - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 11/12/2026 - TNT Sports",
+      "summary": "Académico de Viseu - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 11/12/2026 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW5OSFF2RkctbnNrM3RrUVRDZllQamozTU5YTkpKSFVjMUVIcjlNaHFob0Ywb3hjdWJ0R2Qtcko1Y0xXSGM0QUNwR2xxQVNCd3MyQ3EyT2VKVERTVXdEcFpVMjZoM3RsY3VmY3c4c05EZHFXRFY3N3VqRm12VjQ5VlhWbkVXNTktLW5RaDlERDlrazBUdG9DNjRleU5zaGxTeVlGbGw5TEhlYW1McmVMMVV3?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -362,12 +442,52 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "FC Vizela - Portimonense Live - Primeira Liga: Football Scores & Highlights - 01/10/2022 - TNT Sports",
+      "summary": "FC Vizela - Portimonense Live - Primeira Liga: Football Scores & Highlights - 01/10/2022 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUGtadXhmMlY4SXJDMVQ0SmhTQ1lKbHFJNHhKcmJqQTR5WFNWdW44MXQ5ekJhSTJpSWZlZmxBSlJaN0dURWZ2ZDJtU2xRanM1RHR5MVV4UGp1WURNVjhsY1o5dzA5TEJPbkFBZWptWmJ4VHlOUXlDZU1NWklnREVmOHhFSjQ4VERyRzRKWFhPMzc4b2pETUZlbTFYUjVZaHlMUEVTZE5RQUc?oc=5",
+      "publishedAt": "2026-12-11T04:28:12Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Benfica take Liga Portugal to court over plan to centralise TV sales - Inside World Football",
+      "summary": "Benfica take Liga Portugal to court over plan to centralise TV sales Inside World Football",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkpFUDVKam1TWHFrYlRtXzY2OHFLQzhCNURORVMtYWd1S2ZBclJUQjNRQ2pyd0FYNG8tUjZlblNDSC1tZi1pbkFPZjVBaE55NHowdE5ibVZzRG1DQ1JfbEd4ZGZnZXVicUdyLWFNd0s2c1RBd2k4a1pTSHY2bW1pY3ZrLWRheVViOF9OTTByRDRZdklJak5zZl9fSTdsNnRESl9JNVFpNUlzbi15ZDVWb2pWYWE3alk?oc=5",
+      "publishedAt": "2026-12-11T04:22:21Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Sporting CP - CS Marítimo Live - Primeira Liga: Football Scores & Highlights - 24/09/2021 - TNT Sports",
+      "summary": "Sporting CP - CS Marítimo Live - Primeira Liga: Football Scores & Highlights - 24/09/2021 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTlFYUE45UG1DTjZwT3RtTTF1Zm1LYzIzYmtpM2JSM2J4c1ZKelZNRUphTTE0QmhfMl9OWGNIakhVYWJFRGNrQ2xmVHpFY3d5QmtNUHI5ekhzNFVHdHRLYWt1cWFBQ2h1VmRMRmZtMlItVDYxc1hkMG9TclJGdUJZWDlzbG41Ujl4a09LTG1SMFhuM3p3dGpHeE5xNk9UTDFUOWxhRQ?oc=5",
+      "publishedAt": "2026-12-10T13:45:59Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Mbappe proves he is still 'king of Europe' with 'magic' display",
       "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-10T12:12:03Z",
       "time": "LATEST",
       "source": "BBC Sport Champions League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘We hope to make history’: Sint Truiden eyeing victory over Ajax in Conference League",
+      "summary": "Sint Truiden have enjoyed a wonderful debut European campaign in the Conference League. This evening they welcome their toughest opponent of the competition so far, Ajax, to the Stayen. While…",
+      "url": "https://getfootballnewsbene.com/we-hope-to-make-history-sint-truiden-eyeing-victory-over-ajax-in-conference-league/",
+      "publishedAt": "2026-12-10T11:47:10Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -819,7 +939,7 @@
     "standings": {
       "east": [
         {
-          "name": "Boston Bruins",
+          "name": "Boston Boston Bruins",
           "abbrev": "{'default': 'BOS'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
           "conferenceRank": 99,
@@ -832,7 +952,7 @@
           "streakCount": 1
         },
         {
-          "name": "Buffalo Sabres",
+          "name": "Buffalo Buffalo Sabres",
           "abbrev": "{'default': 'BUF'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
           "conferenceRank": 99,
@@ -845,7 +965,7 @@
           "streakCount": 1
         },
         {
-          "name": "Carolina Hurricanes",
+          "name": "Carolina Carolina Hurricanes",
           "abbrev": "{'default': 'CAR'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
           "conferenceRank": 99,
@@ -858,7 +978,7 @@
           "streakCount": 3
         },
         {
-          "name": "Columbus Blue Jackets",
+          "name": "Columbus Columbus Blue Jackets",
           "abbrev": "{'default': 'CBJ'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
           "conferenceRank": 99,
@@ -871,7 +991,7 @@
           "streakCount": 1
         },
         {
-          "name": "Detroit Red Wings",
+          "name": "Detroit Detroit Red Wings",
           "abbrev": "{'default': 'DET'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
           "conferenceRank": 99,
@@ -884,7 +1004,7 @@
           "streakCount": 2
         },
         {
-          "name": "Florida Panthers",
+          "name": "Florida Florida Panthers",
           "abbrev": "{'default': 'FLA'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
           "conferenceRank": 99,
@@ -897,7 +1017,7 @@
           "streakCount": 3
         },
         {
-          "name": "Montréal Canadiens",
+          "name": "Montréal Montréal Canadiens",
           "abbrev": "{'default': 'MTL'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
           "conferenceRank": 99,
@@ -910,20 +1030,7 @@
           "streakCount": 1
         },
         {
-          "name": "New Jersey Devils",
-          "abbrev": "{'default': 'NJD'}",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-          "conferenceRank": 99,
-          "gamesPlayed": 33,
-          "wins": 25,
-          "losses": 8,
-          "otLosses": 0,
-          "points": 50,
-          "streakCode": "W",
-          "streakCount": 10
-        },
-        {
-          "name": "New York Islanders",
+          "name": "NY Islanders New York Islanders",
           "abbrev": "{'default': 'NYI'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
           "conferenceRank": 99,
@@ -936,7 +1043,7 @@
           "streakCount": 1
         },
         {
-          "name": "New York Rangers",
+          "name": "NY Rangers New York Rangers",
           "abbrev": "{'default': 'NYR'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
           "conferenceRank": 99,
@@ -949,7 +1056,20 @@
           "streakCount": 1
         },
         {
-          "name": "Ottawa Senators",
+          "name": "New Jersey New Jersey Devils",
+          "abbrev": "{'default': 'NJD'}",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+          "conferenceRank": 99,
+          "gamesPlayed": 33,
+          "wins": 25,
+          "losses": 8,
+          "otLosses": 0,
+          "points": 50,
+          "streakCode": "W",
+          "streakCount": 10
+        },
+        {
+          "name": "Ottawa Ottawa Senators",
           "abbrev": "{'default': 'OTT'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
           "conferenceRank": 99,
@@ -962,7 +1082,7 @@
           "streakCount": 1
         },
         {
-          "name": "Philadelphia Flyers",
+          "name": "Philadelphia Philadelphia Flyers",
           "abbrev": "{'default': 'PHI'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
           "conferenceRank": 99,
@@ -975,7 +1095,7 @@
           "streakCount": 1
         },
         {
-          "name": "Pittsburgh Penguins",
+          "name": "Pittsburgh Pittsburgh Penguins",
           "abbrev": "{'default': 'PIT'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
           "conferenceRank": 99,
@@ -988,7 +1108,7 @@
           "streakCount": 1
         },
         {
-          "name": "Tampa Bay Lightning",
+          "name": "Tampa Bay Tampa Bay Lightning",
           "abbrev": "{'default': 'TBL'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
           "conferenceRank": 99,
@@ -1001,7 +1121,7 @@
           "streakCount": 1
         },
         {
-          "name": "Toronto Maple Leafs",
+          "name": "Toronto Toronto Maple Leafs",
           "abbrev": "{'default': 'TOR'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
           "conferenceRank": 99,
@@ -1014,7 +1134,7 @@
           "streakCount": 1
         },
         {
-          "name": "Washington Capitals",
+          "name": "Washington Washington Capitals",
           "abbrev": "{'default': 'WSH'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
           "conferenceRank": 99,
@@ -1029,7 +1149,7 @@
       ],
       "west": [
         {
-          "name": "Anaheim Ducks",
+          "name": "Anaheim Anaheim Ducks",
           "abbrev": "{'default': 'ANA'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
           "conferenceRank": 99,
@@ -1042,7 +1162,7 @@
           "streakCount": 1
         },
         {
-          "name": "Calgary Flames",
+          "name": "Calgary Calgary Flames",
           "abbrev": "{'default': 'CGY'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
           "conferenceRank": 99,
@@ -1055,7 +1175,7 @@
           "streakCount": 1
         },
         {
-          "name": "Chicago Blackhawks",
+          "name": "Chicago Chicago Blackhawks",
           "abbrev": "{'default': 'CHI'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
           "conferenceRank": 99,
@@ -1068,7 +1188,7 @@
           "streakCount": 6
         },
         {
-          "name": "Colorado Avalanche",
+          "name": "Colorado Colorado Avalanche",
           "abbrev": "{'default': 'COL'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
           "conferenceRank": 99,
@@ -1081,7 +1201,7 @@
           "streakCount": 2
         },
         {
-          "name": "Dallas Stars",
+          "name": "Dallas Dallas Stars",
           "abbrev": "{'default': 'DAL'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
           "conferenceRank": 99,
@@ -1094,7 +1214,7 @@
           "streakCount": 3
         },
         {
-          "name": "Edmonton Oilers",
+          "name": "Edmonton Edmonton Oilers",
           "abbrev": "{'default': 'EDM'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
           "conferenceRank": 99,
@@ -1107,7 +1227,7 @@
           "streakCount": 7
         },
         {
-          "name": "Los Angeles Kings",
+          "name": "Los Angeles Los Angeles Kings",
           "abbrev": "{'default': 'LAK'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
           "conferenceRank": 99,
@@ -1120,7 +1240,7 @@
           "streakCount": 2
         },
         {
-          "name": "Minnesota Wild",
+          "name": "Minnesota Minnesota Wild",
           "abbrev": "{'default': 'MIN'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
           "conferenceRank": 99,
@@ -1133,7 +1253,7 @@
           "streakCount": 1
         },
         {
-          "name": "Nashville Predators",
+          "name": "Nashville Nashville Predators",
           "abbrev": "{'default': 'NSH'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
           "conferenceRank": 99,
@@ -1146,7 +1266,7 @@
           "streakCount": 2
         },
         {
-          "name": "San Jose Sharks",
+          "name": "San Jose San Jose Sharks",
           "abbrev": "{'default': 'SJS'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
           "conferenceRank": 99,
@@ -1159,7 +1279,7 @@
           "streakCount": 1
         },
         {
-          "name": "Seattle Kraken",
+          "name": "Seattle Seattle Kraken",
           "abbrev": "{'default': 'SEA'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
           "conferenceRank": 99,
@@ -1172,7 +1292,7 @@
           "streakCount": 1
         },
         {
-          "name": "St. Louis Blues",
+          "name": "St. Louis St. Louis Blues",
           "abbrev": "{'default': 'STL'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
           "conferenceRank": 99,
@@ -1185,7 +1305,7 @@
           "streakCount": 2
         },
         {
-          "name": "Utah Mammoth",
+          "name": "Utah Utah Mammoth",
           "abbrev": "{'default': 'UTA'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
           "conferenceRank": 99,
@@ -1198,7 +1318,7 @@
           "streakCount": 2
         },
         {
-          "name": "Vancouver Canucks",
+          "name": "Vancouver Vancouver Canucks",
           "abbrev": "{'default': 'VAN'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
           "conferenceRank": 99,
@@ -1211,7 +1331,7 @@
           "streakCount": 1
         },
         {
-          "name": "Vegas Golden Knights",
+          "name": "Vegas Vegas Golden Knights",
           "abbrev": "{'default': 'VGK'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
           "conferenceRank": 99,
@@ -1224,7 +1344,7 @@
           "streakCount": 1
         },
         {
-          "name": "Winnipeg Jets",
+          "name": "Winnipeg Winnipeg Jets",
           "abbrev": "{'default': 'WPG'}",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
           "conferenceRank": 99,
@@ -1238,7 +1358,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-13T15:35:25Z",
+    "updatedAt": "2026-12-13T15:40:29Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1690,6 +1810,18 @@
       ],
       "recentResults": [
         [
+          "POR",
+          "Portsmouth",
+          0,
+          "BIR",
+          "Birmingham",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/325.png",
+          "https://crests.football-data.org/332.png"
+        ],
+        [
           "WOL",
           "Wolverhampton",
           1,
@@ -1714,16 +1846,16 @@
           "https://crests.football-data.org/387.png"
         ],
         [
-          "POR",
-          "Portsmouth",
+          "SHE",
+          "Sheffield Utd",
+          3,
+          "BUR",
+          "Burnley",
           0,
-          "BIR",
-          "Birmingham",
-          1,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/325.png",
-          "https://crests.football-data.org/332.png"
+          "https://crests.football-data.org/356.png",
+          "https://crests.football-data.org/328.png"
         ],
         [
           "CHA",
@@ -1762,18 +1894,6 @@
           "https://crests.football-data.org/342.png"
         ],
         [
-          "SHE",
-          "Sheffield Utd",
-          3,
-          "BUR",
-          "Burnley",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/356.png",
-          "https://crests.football-data.org/328.png"
-        ],
-        [
           "QPR",
           "QPR",
           3,
@@ -1786,18 +1906,6 @@
           "https://crests.football-data.org/346.png"
         ],
         [
-          "STK",
-          "Stoke",
-          1,
-          "WBA",
-          "West Brom",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/70.png",
-          "https://crests.football-data.org/74.png"
-        ],
-        [
           "PNE",
           "Preston NE",
           1,
@@ -1808,6 +1916,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1081.png",
           "https://crests.football-data.org/343.png"
+        ],
+        [
+          "STK",
+          "Stoke",
+          1,
+          "WBA",
+          "West Brom",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/70.png",
+          "https://crests.football-data.org/74.png"
         ]
       ],
       "table": [
@@ -2082,18 +2202,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "CAS",
-          "Casa Pia",
-          null,
-          "CDN",
-          "CD Nacional",
-          null,
-          "KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/6618.png",
-          "https://crests.football-data.org/5529.png"
-        ],
-        [
           "MOR",
           "Moreirense",
           null,
@@ -2104,6 +2212,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          null,
+          "CDN",
+          "CD Nacional",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
         ],
         [
           "GUI",
@@ -2728,18 +2848,6 @@
           "https://crests.football-data.org/19.png"
         ],
         [
-          "VFB",
-          "Stuttgart",
-          2,
-          "UNB",
-          "Union Berlin",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/10.png",
-          "https://crests.football-data.org/28.png"
-        ],
-        [
           "SCP",
           "SC Paderborn",
           1,
@@ -2752,16 +2860,16 @@
           "https://crests.football-data.org/719.png"
         ],
         [
-          "BVB",
-          "Dortmund",
-          4,
-          "FCA",
-          "Augsburg",
+          "VFB",
+          "Stuttgart",
           2,
+          "UNB",
+          "Union Berlin",
+          1,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/4.png",
-          "https://crests.football-data.org/16.png"
+          "https://crests.football-data.org/10.png",
+          "https://crests.football-data.org/28.png"
         ],
         [
           "KOE",
@@ -2774,6 +2882,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1.png",
           "https://crests.football-data.org/721.png"
+        ],
+        [
+          "BVB",
+          "Dortmund",
+          4,
+          "FCA",
+          "Augsburg",
+          2,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/4.png",
+          "https://crests.football-data.org/16.png"
         ]
       ],
       "table": [
@@ -3020,18 +3140,6 @@
       ],
       "recentResults": [
         [
-          "ANG",
-          "Angers SCO",
-          1,
-          "RC ",
-          "Strasbourg",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/532.png",
-          "https://crests.football-data.org/576.png"
-        ],
-        [
           "HAC",
           "Le Havre",
           2,
@@ -3054,6 +3162,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/522.png",
           "https://crests.football-data.org/546.png"
+        ],
+        [
+          "ANG",
+          "Angers SCO",
+          1,
+          "RC ",
+          "Strasbourg",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/532.png",
+          "https://crests.football-data.org/576.png"
         ],
         [
           "BRE",
@@ -3922,7 +4042,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T15:35:35Z",
+  "newsUpdatedAt": "2026-12-13T15:40:33Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -4089,8 +4209,8 @@
         "image": "https://www.wwe.com/f/styles/og_image/public/all/2024/06/NXTWomansNorthAmericanTitle_06042024ak_0246_cropped--b4444599d4992d72a2f5b9de4e4ecd7b.png"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T15:35:36Z",
-    "updatedAt": "2026-12-13T15:35:36Z",
+    "championsUpdatedAt": "2026-12-13T15:40:35Z",
+    "updatedAt": "2026-12-13T15:40:35Z",
     "news": [
       {
         "mark": "WWE",
@@ -4099,7 +4219,7 @@
         "summary": "John Cena reflects on his final pro wrestling match on the one year anniversary of his bout with Gunther last year. On December 13th 2025, Cena would partake in his final ever wrestling match, taking on Gunther in singles action after the Austrian won the 'Last Time Is Now' tournament to earn the bout. This…",
         "url": "https://www.fightful.com/wrestling-news/john-cena-reflects-on-one-year-anniversary-of-his-retirement-match-in-closing-a-door-a-greater-one-opened",
         "publishedAt": "2026-12-13T15:22:16Z",
-        "time": "13 MIN AGO",
+        "time": "18 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4109,7 +4229,7 @@
         "summary": "Charlotte Flair speaks on working with Nikki Bella in 2015 and how she had to grow into being Divas Champion during her run. In September of 2015, Charlotte would challenge for the WWE Divas Championship as Nikki Bella would be on the cusp of becoming the longest reigning Divas Champion of all time. She would…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like",
         "publishedAt": "2026-12-13T15:01:43Z",
-        "time": "33 MIN AGO",
+        "time": "38 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4119,7 +4239,7 @@
         "summary": "Charlotte Flair speaks about Izzi Dame in the lead up to her John Cena Classic match with the NXT star on Monday's RAW. On Monday the 14th of December, WWE will host two editions of WWE Monday Night RAW in Australia and in the US, with the US based episode taking place at Disneyland, where…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-on-the-john-cena-classic-im-not-just-going-to-just-pass-the-torch-to-izzi-dame-shes-going-to-have-to-take-it",
         "publishedAt": "2026-12-13T14:41:11Z",
-        "time": "54 MIN AGO",
+        "time": "59 MIN AGO",
         "source": "Fightful"
       },
       {
