@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:17:27Z",
+  "updatedAt": "2026-12-13T14:19:26Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -18,6 +18,16 @@
       "publishedAt": "2026-12-13T14:10:03Z",
       "time": "LATEST",
       "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man City miss chance to close gap on leaders Chelsea after Palace draw",
+      "summary": "Highlights of Crystal Palace against Manchester City in the Women's Super League.",
+      "url": "https://www.skysports.com/watch/video/13623330/crystal-palace-2-2-manchester-city-wsl-highlights",
+      "publishedAt": "2026-12-13T14:03:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -108,16 +118,6 @@
       "publishedAt": "2026-12-13T12:32:27Z",
       "time": "LATEST",
       "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Isidor slams Sunderland ahead vs Forest LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593",
-      "publishedAt": "2026-12-13T12:32:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -342,18 +342,6 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "ARS",
-          "Arsenal",
-          1,
-          "BOU",
-          "Bournemouth",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/57.png",
-          "https://crests.football-data.org/bournemouth.png"
-        ],
-        [
           "BHA",
           "Brighton Hove",
           0,
@@ -364,6 +352,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/397.png",
           "https://crests.football-data.org/62.png"
+        ],
+        [
+          "ARS",
+          "Arsenal",
+          1,
+          "BOU",
+          "Bournemouth",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/57.png",
+          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "SUN",
@@ -636,7 +636,7 @@
           "NOR",
           "Norwich",
           1,
-          "KO 14:00",
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1126.png",
           "https://crests.football-data.org/68.png"
@@ -2466,7 +2466,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:17:30Z",
+  "newsUpdatedAt": "2026-12-13T14:19:31Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2612,10 +2612,15 @@
         "title": "NXT North American Championship",
         "name": "Jackson Drake",
         "url": "https://www.wwe.com/titlehistory/nxt-north-american-championship"
+      },
+      {
+        "title": "NXT Women's North American Championship",
+        "name": "Izzi Dame",
+        "url": "https://www.wwe.com/classics/titlehistory/nxt-womens-north-american-championship"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T14:17:32Z",
-    "updatedAt": "2026-12-13T14:17:32Z",
+    "championsUpdatedAt": "2026-12-13T14:19:32Z",
+    "updatedAt": "2026-12-13T14:19:32Z",
     "news": [
       {
         "mark": "WWE",
@@ -2624,7 +2629,7 @@
         "summary": "Charlotte Flair says that if she had to pick a team that represented Charlotte Flair, she would select The Dallas Cowboys. Flair is one of the more successful wrestlers of her era, men or women on the WWE roster. That being said, she has been less successful in recent years, last capturing a singles championship…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys",
         "publishedAt": "2026-12-13T14:09:02Z",
-        "time": "8 MIN AGO",
+        "time": "10 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2634,7 +2639,7 @@
         "summary": "Charlotte Flair has listed her immediate future goals in the world of pro wrestling, including main eventing WrestleMania a second time. Charlotte is one of the most decorated women's wrestlers in WWE's history, having won 14 world championships during her run with the company so far. Additionally, she is a multi time Royal Rumble winner…",
         "url": "https://www.fightful.com/wrestling-news/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again",
         "publishedAt": "2026-12-13T13:47:35Z",
-        "time": "29 MIN AGO",
+        "time": "31 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -2664,7 +2669,7 @@
         "summary": "Kendal Grey became a two-time WWE NXT Women's Champion at WWE NXT TLC 2026 by defeating Kelani Jordan in a TLC Match.",
         "url": "https://www.wrestlinginc.com/2344433/kendal-grey-dethrones-kelani-jordan-wwe-nxt-tlc/",
         "publishedAt": "2026-12-13T03:18:54Z",
-        "time": "10 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
