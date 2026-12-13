@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:17:55Z",
+  "updatedAt": "2026-12-13T13:20:21Z",
   "tablesUpdatedAt": "2026-12-13T13:17:55Z",
   "formsSchemaVersion": 1,
   "scoreSource": "football-data.org",
@@ -219,7 +219,68 @@
     "premier": {
       "name": "Premier League",
       "emblem": "https://crests.football-data.org/PL.png",
-      "scores": [],
+      "scores": [
+        [
+          "SUN",
+          "Sunderland",
+          null,
+          "NOT",
+          "Nottingham",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
+        ],
+        [
+          "BHA",
+          "Brighton Hove",
+          null,
+          "EVE",
+          "Everton",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/397.png",
+          "https://crests.football-data.org/62.png"
+        ],
+        [
+          "ARS",
+          "Arsenal",
+          null,
+          "BOU",
+          "Bournemouth",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/57.png",
+          "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
+          "COV",
+          "Coventry City",
+          null,
+          "AVL",
+          "Aston Villa",
+          null,
+          "KO 16:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1076.png",
+          "https://crests.football-data.org/58.png"
+        ],
+        [
+          "CRY",
+          "Crystal Palace",
+          null,
+          "MUN",
+          "Man United",
+          null,
+          "KO 19:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/354.png",
+          "https://crests.football-data.org/66.png"
+        ]
+      ],
       "table": [
         [
           "Arsenal",
@@ -446,7 +507,20 @@
     "championship": {
       "name": "Championship",
       "emblem": "https://crests.football-data.org/ELC.png",
-      "scores": [],
+      "scores": [
+        [
+          "LIN",
+          "Lincoln City",
+          null,
+          "NOR",
+          "Norwich",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/68.png"
+        ]
+      ],
       "table": [
         [
           "Middlesbrough",
@@ -717,7 +791,56 @@
     "portugal": {
       "name": "Primeira Liga",
       "emblem": "https://crests.football-data.org/PPL.png",
-      "scores": [],
+      "scores": [
+        [
+          "MOR",
+          "Moreirense",
+          null,
+          "FAM",
+          "Famalicão",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/583.png",
+          "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          null,
+          "CDN",
+          "CD Nacional",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
+        ],
+        [
+          "GUI",
+          "Vitória SC",
+          null,
+          "ALV",
+          "Alverca",
+          null,
+          "KO 18:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/5543.png",
+          "https://crests.football-data.org/7822.png"
+        ],
+        [
+          "FCP",
+          "Porto",
+          null,
+          "AMA",
+          "Amadora",
+          null,
+          "KO 20:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/503.png",
+          "https://crests.football-data.org/9136.png"
+        ]
+      ],
       "table": [
         [
           "Porto",
@@ -922,7 +1045,68 @@
     "netherlands": {
       "name": "Eredivisie",
       "emblem": "https://crests.football-data.org/ED.png",
-      "scores": [],
+      "scores": [
+        [
+          "PSV",
+          "PSV",
+          null,
+          "TEL",
+          "Telstar",
+          null,
+          "KO 11:15",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/674.png",
+          "https://crests.football-data.org/1912.png"
+        ],
+        [
+          "WII",
+          "Willem II",
+          null,
+          "ADO",
+          "Den Haag",
+          null,
+          "KO 13:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/672.png",
+          "https://crests.football-data.org/680.png"
+        ],
+        [
+          "GRO",
+          "Groningen",
+          null,
+          "FEY",
+          "Feyenoord",
+          null,
+          "KO 13:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/677.png",
+          "https://crests.football-data.org/675.png"
+        ],
+        [
+          "AZ",
+          "AZ",
+          null,
+          "NEC",
+          "NEC",
+          null,
+          "KO 15:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/682.png",
+          "https://crests.football-data.org/1915.png"
+        ],
+        [
+          "AJA",
+          "Ajax",
+          null,
+          "CAM",
+          "Cambuur",
+          null,
+          "KO 19:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/678.png",
+          "https://crests.football-data.org/1909.png"
+        ]
+      ],
       "table": [
         [
           "PSV",
@@ -1127,7 +1311,44 @@
     "germany": {
       "name": "Bundesliga",
       "emblem": "https://crests.football-data.org/BL1.png",
-      "scores": [],
+      "scores": [
+        [
+          "M05",
+          "Mainz",
+          null,
+          "SCF",
+          "Freiburg",
+          null,
+          "KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/15.png",
+          "https://crests.football-data.org/17.png"
+        ],
+        [
+          "TSG",
+          "Hoffenheim",
+          null,
+          "FCB",
+          "Bayern",
+          null,
+          "KO 16:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/2.png",
+          "https://crests.football-data.org/5.png"
+        ],
+        [
+          "SVW",
+          "Bremen",
+          null,
+          "B04",
+          "Leverkusen",
+          null,
+          "KO 18:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/12.png",
+          "https://crests.football-data.org/3.png"
+        ]
+      ],
       "table": [
         [
           "Dortmund",
@@ -1332,7 +1553,44 @@
     "france": {
       "name": "Ligue 1",
       "emblem": "https://crests.football-data.org/FL1.png",
-      "scores": [],
+      "scores": [
+        [
+          "FCL",
+          "Lorient",
+          null,
+          "LIL",
+          "Lille",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/525.png",
+          "https://crests.football-data.org/521.png"
+        ],
+        [
+          "REN",
+          "Stade Rennais",
+          null,
+          "ASM",
+          "Monaco",
+          null,
+          "KO 16:15",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/529.png",
+          "https://crests.football-data.org/548.png"
+        ],
+        [
+          "LYO",
+          "Olympique Lyon",
+          null,
+          "MAR",
+          "Marseille",
+          null,
+          "KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/523.png",
+          "https://crests.football-data.org/516.png"
+        ]
+      ],
       "table": [
         [
           "PSG",
@@ -1537,7 +1795,56 @@
     "italy": {
       "name": "Serie A",
       "emblem": "https://crests.football-data.org/c111.png",
-      "scores": [],
+      "scores": [
+        [
+          "LAZ",
+          "Lazio",
+          null,
+          "ROM",
+          "Roma",
+          null,
+          "KO 11:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/110.png",
+          "https://crests.football-data.org/100.png"
+        ],
+        [
+          "INT",
+          "Inter",
+          null,
+          "TOR",
+          "Torino",
+          null,
+          "KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/108.png",
+          "https://crests.football-data.org/586.png"
+        ],
+        [
+          "PAR",
+          "Parma",
+          null,
+          "FIO",
+          "Fiorentina",
+          null,
+          "KO 17:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/112.png",
+          "https://crests.football-data.org/99.png"
+        ],
+        [
+          "NAP",
+          "Napoli",
+          null,
+          "MIL",
+          "Milan",
+          null,
+          "KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/113.png",
+          "https://crests.football-data.org/98.png"
+        ]
+      ],
       "table": [
         [
           "Lazio",
@@ -1764,7 +2071,56 @@
     "spain": {
       "name": "La Liga",
       "emblem": "https://crests.football-data.org/laliga.png",
-      "scores": [],
+      "scores": [
+        [
+          "ATL",
+          "Atleti",
+          null,
+          "VAL",
+          "Valencia",
+          null,
+          "KO 13:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/78.png",
+          "https://crests.football-data.org/95.png"
+        ],
+        [
+          "DEP",
+          "Deportivo",
+          null,
+          "ATH",
+          "Athletic",
+          null,
+          "KO 15:15",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/560.png",
+          "https://crests.football-data.org/77.png"
+        ],
+        [
+          "RSO",
+          "Real Sociedad",
+          null,
+          "GET",
+          "Getafe",
+          null,
+          "KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/92.png",
+          "https://crests.football-data.org/82.png"
+        ],
+        [
+          "RMA",
+          "Real Madrid",
+          null,
+          "OSA",
+          "Osasuna",
+          null,
+          "KO 20:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/86.png",
+          "https://crests.football-data.org/79.png"
+        ]
+      ],
       "table": [
         [
           "Barça",
@@ -2228,5 +2584,5 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:17:56Z"
+  "newsUpdatedAt": "2026-12-13T13:20:22Z"
 }
