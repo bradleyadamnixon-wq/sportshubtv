@@ -137,6 +137,8 @@ def main() -> int:
     day = now.date().isoformat()
     # One date-range request supplies all accessible competition fixtures/scores.
     matches_payload = api_get("/matches", token, {"dateFrom": day, "dateTo": day})
+    competitions_payload = api_get("/competitions", token)
+    competition_meta = {item.get("code"): item for item in competitions_payload.get("competitions", [])}
     by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
     for match in matches_payload.get("matches", []):
         code = (match.get("competition") or {}).get("code")
@@ -147,9 +149,7 @@ def main() -> int:
     leagues: dict[str, dict] = {}
     for key, code, name, is_cup in COMPETITIONS:
         old = old_leagues.get(key) or {}
-        comp_matches = [m for m in (matches_payload.get("matches") or [])
-                        if (m.get("competition") or {}).get("code") == code]
-        competition = (comp_matches[0].get("competition") if comp_matches else {}) or {}
+        competition = competition_meta.get(code) or {}
         entry = {
             "name": name,
             "emblem": competition.get("emblem") or old.get("emblem") or "",
@@ -157,8 +157,7 @@ def main() -> int:
         }
         if is_cup:
             entry["table"] = []
-        else:
-            leagues[key] = entry
+        leagues[key] = entry
 
     # Refresh standings every three hours; fixture data refreshes on every run.
     last_table = previous.get("tablesUpdatedAt")
