@@ -99,7 +99,37 @@ def match_row(match: dict) -> list:
     ]
 
 
-def table_rows(payload: dict) -> list:
+def recent_form_by_team(payload: dict) -> dict:
+    results: dict[int, list[tuple[str, str]]] = {}
+    for match in payload.get("matches", []):
+        if match.get("status") != "FINISHED":
+            continue
+        competition = (match.get("competition") or {}).get("code")
+        if competition not in {code for _, code, _, is_cup in COMPETITIONS if not is_cup}:
+            continue
+        home = match.get("homeTeam") or {}
+        away = match.get("awayTeam") or {}
+        home_id, away_id = home.get("id"), away.get("id")
+        score = ((match.get("score") or {}).get("fullTime") or {})
+        home_goals, away_goals = score.get("home"), score.get("away")
+        if home_id is None or away_id is None or home_goals is None or away_goals is None:
+            continue
+        if home_goals > away_goals:
+            home_result, away_result = "W", "L"
+        elif home_goals < away_goals:
+            home_result, away_result = "L", "W"
+        else:
+            home_result = away_result = "D"
+        played = match.get("utcDate") or ""
+        results.setdefault(home_id, []).append((played, home_result))
+        results.setdefault(away_id, []).append((played, away_result))
+    return {
+        team_id: [result for _, result in sorted(matches)[-5:]]
+        for team_id, matches in results.items()
+    }
+
+
+def table_rows(payload: dict, recent_forms: dict) -> list:
     standings = payload.get("standings") or []
     total = next((item for item in standings if item.get("type") == "TOTAL"), None)
     if total is None and standings:
@@ -109,8 +139,8 @@ def table_rows(payload: dict) -> list:
     rows = []
     for item in total.get("table") or []:
         team = item.get("team") or {}
-        form = (item.get("form") or "").split(",")
-        form = (form + ["", "", "", "", ""])[:5]
+        form = (recent_forms.get(team.get("id")) or [])[-5:]
+        form = [""] * (5 - len(form)) + form
         rows.append([
             team.get("shortName") or team.get("name") or "Club",
             item.get("playedGames", 0),
@@ -167,11 +197,14 @@ def main() -> int:
         last_table_dt = None
     refresh_tables = not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3)
     if refresh_tables:
+        form_from = (now - timedelta(days=45)).date().isoformat()
+        recent_payload = api_get("/matches", token, {"dateFrom": form_from, "dateTo": day})
+        recent_forms = recent_form_by_team(recent_payload)
         for key, code, name, is_cup in COMPETITIONS:
             if is_cup:
                 continue
             standings_payload = api_get(f"/competitions/{code}/standings", token)
-            leagues[key]["table"] = table_rows(standings_payload)
+            leagues[key]["table"] = table_rows(standings_payload, recent_forms)
         tables_updated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     else:
         for key, code, name, is_cup in COMPETITIONS:
