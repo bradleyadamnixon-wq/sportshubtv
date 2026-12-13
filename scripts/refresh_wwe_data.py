@@ -340,12 +340,16 @@ class PageText(HTMLParser):
 def fetch_champion(item: tuple[str, str]) -> dict | None:
     title, url = item
     try:
+        document = get(url, "text/html,application/xhtml+xml").decode("utf-8", errors="replace")
         parser = PageText()
-        parser.feed(get(url, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
+        parser.feed(document)
+        metadata = MetaTags()
+        metadata.feed(document)
     except (HTTPError, URLError, TimeoutError) as exc:
         print(f"WWE title page unavailable ({title}): {exc}", file=sys.stderr)
         return None
     text = plain(" ".join(parser.parts))
+    image = metadata.values.get("og:image") or metadata.values.get("twitter:image") or ""
     match = re.search(r"Championship Holder\s+(.+?)(?=\s+(?:Time Held\b|Hall of\b|Championship Holders over time\b|Longest Reign\b))", text, re.I)
     if not match:
         print(f"WWE title holder not parsed ({title}).", file=sys.stderr)
@@ -353,7 +357,7 @@ def fetch_champion(item: tuple[str, str]) -> dict | None:
     name = plain(match.group(1)).strip(" :-")
     if not name or len(name) > 100:
         return None
-    return {"title": title, "name": name, "url": url}
+    return {"title": title, "name": name, "url": url, "image": image}
 
 
 def refresh_champions() -> list[dict]:
