@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:38:20Z",
+  "updatedAt": "2026-12-13T13:45:51Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -222,16 +222,16 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "ARS",
-          "Arsenal",
+          "SUN",
+          "Sunderland",
           null,
-          "BOU",
-          "Bournemouth",
+          "NOT",
+          "Nottingham",
           null,
           "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/57.png",
-          "https://crests.football-data.org/bournemouth.png"
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
         ],
         [
           "BHA",
@@ -246,16 +246,16 @@
           "https://crests.football-data.org/62.png"
         ],
         [
-          "SUN",
-          "Sunderland",
+          "ARS",
+          "Arsenal",
           null,
-          "NOT",
-          "Nottingham",
+          "BOU",
+          "Bournemouth",
           null,
           "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
+          "https://crests.football-data.org/57.png",
+          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "COV",
@@ -794,18 +794,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "CAS",
-          "Casa Pia",
-          null,
-          "CDN",
-          "CD Nacional",
-          null,
-          "KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/6618.png",
-          "https://crests.football-data.org/5529.png"
-        ],
-        [
           "MOR",
           "Moreirense",
           null,
@@ -816,6 +804,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          null,
+          "CDN",
+          "CD Nacional",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
         ],
         [
           "GUI",
@@ -1060,18 +1060,6 @@
           "https://crests.football-data.org/1912.png"
         ],
         [
-          "GRO",
-          "Groningen",
-          0,
-          "FEY",
-          "Feyenoord",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/677.png",
-          "https://crests.football-data.org/675.png"
-        ],
-        [
           "WII",
           "Willem II",
           0,
@@ -1082,6 +1070,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
+        ],
+        [
+          "GRO",
+          "Groningen",
+          1,
+          "FEY",
+          "Feyenoord",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/677.png",
+          "https://crests.football-data.org/675.png"
         ],
         [
           "AZ",
@@ -2076,7 +2076,7 @@
         [
           "ATL",
           "Atleti",
-          1,
+          2,
           "VAL",
           "Valencia",
           1,
@@ -2585,5 +2585,5 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:38:21Z"
+  "newsUpdatedAt": "2026-12-13T13:45:52Z"
 }
