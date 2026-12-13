@@ -197,7 +197,8 @@ def main() -> int:
         last_table_dt = None
     refresh_tables = (not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3) or previous.get("formsSchemaVersion") != 1)
     if refresh_tables:
-        form_from = (now - timedelta(days=45)).date().isoformat()
+        # football-data.org limits one matches date range to ten days; use nine calendar days plus today.
+        form_from = (now - timedelta(days=9)).date().isoformat()
         recent_payload = api_get("/matches", token, {"dateFrom": form_from, "dateTo": day})
         recent_forms = recent_form_by_team(recent_payload)
         for key, code, name, is_cup in COMPETITIONS:
