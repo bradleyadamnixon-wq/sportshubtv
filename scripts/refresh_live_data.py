@@ -33,6 +33,14 @@ _last_call = 0.0
 NHL_API = "https://api-web.nhle.com/v1"
 NHL_LOGO = "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Hockey_League_shield_%282%29.svg"
 
+NHL_DIVISION_NAMES = {"A": "Atlantic", "M": "Metropolitan", "C": "Central", "P": "Pacific"}
+NHL_TEAM_DIVISIONS = {
+    "A": {"BOS", "BUF", "DET", "FLA", "MTL", "OTT", "TBL", "TOR"},
+    "M": {"CAR", "CBJ", "NJD", "NYI", "NYR", "PHI", "PIT", "WSH"},
+    "C": {"CHI", "COL", "DAL", "MIN", "NSH", "STL", "UTA", "WPG"},
+    "P": {"ANA", "CGY", "EDM", "LAK", "SEA", "SJS", "VAN", "VGK"},
+}
+
 
 def nhl_get(path: str) -> dict:
     request = Request(NHL_API + path, headers={
@@ -132,11 +140,18 @@ def refresh_nhl_data(now: datetime, previous: dict) -> dict:
         if not key:
             continue
         name = api_name(item.get("teamName")) or str(api_name(item.get("teamAbbrev")) or "")
-        team_abbrev = api_name(item.get("teamAbbrev"))
+        team_abbrev = api_name(item.get("teamAbbrev")).upper()
+        division_abbrev = api_name(item.get("divisionAbbrev")).upper()
+        if division_abbrev not in NHL_DIVISION_NAMES:
+            division_abbrev = next((code for code, teams in NHL_TEAM_DIVISIONS.items() if team_abbrev in teams), "")
+        division_name = api_name(item.get("divisionName")) or NHL_DIVISION_NAMES.get(division_abbrev, "")
         conferences[key].append({
             "name": name,
             "abbrev": team_abbrev,
             "logo": str(item.get("teamLogo") or ""),
+            "divisionAbbrev": division_abbrev,
+            "divisionName": division_name,
+            "divisionRank": int(item.get("divisionSequence") or 99),
             "conferenceRank": int(item.get("conferenceSequence") or item.get("conferenceRank") or 99),
             "gamesPlayed": item.get("gamesPlayed", 0),
             "wins": item.get("wins", 0),
