@@ -1,14 +1,24 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T16:51:15Z",
+  "updatedAt": "2026-12-13T16:54:14Z",
   "tablesUpdatedAt": "2026-12-13T16:51:14Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get Belgian & Dutch Football News",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Fabian Hurzeler post match interview - Brighton v Everton",
+      "summary": "Brighton & Hove Albion head coach Fabian Hurzeler reacts after his side beat Everton 2-1 to move up to third in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8y5x12y4nq0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T16:53:16Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -42,22 +52,22 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Coventry v Aston Villa: Premier League – live",
-      "summary": "⚽ Updates from 4.30pm (GMT) kick-off at the CBS Arena ⚽ Tables | Top scorers | Follow on Instagram | Mail Michael And we’re off in the West Midlands. The teams are out! The CBS Arena is bouncing, the home fans belting out ‘We’ll Live And Die In These Towns’. Let’s have it. Continue reading...",
-      "url": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
-      "publishedAt": "2026-12-13T16:42:32Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Everton latest: We don't get many penalties - Tarkowski and Moyes",
       "summary": "",
       "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "publishedAt": "2026-12-13T16:40:00Z",
       "time": "LATEST",
       "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Coventry v Aston Villa: Premier League – live",
+      "summary": "⚽ Updates from 4.30pm (GMT) kick-off at the CBS Arena ⚽ Tables | Top scorers | Follow on Instagram | Mail Michael And we’re off in the West Midlands. The teams are out! The CBS Arena is bouncing, the home fans belting out ‘We’ll Live And Die In These Towns’. Let’s have it. Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
+      "publishedAt": "2026-12-13T16:39:08Z",
+      "time": "LATEST",
+      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -146,6 +156,16 @@
       "summary": "How do Bayern Munich line up with Michael Olise ruled out to face against Hoffenheim?",
       "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
       "publishedAt": "2026-12-13T16:00:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "2026/27 DFB Cup overview: Fixtures, results and draws",
+      "summary": "Bayern Munich lifted the DFB Cup for the 21st time last season. Who will challenge them for Germany's domestic cup competition in 2026/27? See all the results and the quarter-final fixtures after the draw was made on 13 December.",
+      "url": "https://www.bundesliga.com/en/2bundesliga/news/2026-27-dfb-cup-live-fixtures-results-draws-bayern-munich-dortmund-37709",
+      "publishedAt": "2026-12-13T15:59:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
     },
@@ -262,6 +282,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "EXCLUSIVE | Panos Katseris: ‘When I arrived at Lorient and saw the training centre, I believed that I had come to the best club in the world; it was my dream.’",
+      "summary": "Panos Katseris (25) couldn’t work his way up from the amateur divisions in his native Greece, so he took a path less trodden… much less trodden. From the fifth tier…",
+      "url": "https://www.getfootballnewsfrance.com/2026/exclusive-panos-katseris-when-i-arrived-at-lorient-and-saw-the-training-centre-i-believed-that-i-had-come-to-the-best-club-in-the-world-it-was-my-dream/",
+      "publishedAt": "2026-12-13T07:15:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
@@ -282,12 +312,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "English football players in Germany: The 2026/27 edition",
-      "summary": "Over the years, English players have become an increasingly common fixture in the Bundesliga. This term, there are seven - led by Bayern Munich star Harry Kane. Here's how they're getting on...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/english-players-germany-2026-27-kane-bellingham-quansah-39084",
-      "publishedAt": "2026-12-12T21:54:30Z",
+      "title": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
+      "summary": "Ligue 1 McDonald’s, Round 14, 12/12/26 RC Lens capped an excellent week, which included a 4-0 win over Bodo/Glimt in the UEFA Champions League with a professional if unspectacular win…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-ogc-nice-1-2-lens-didier-digard-makes-winning-return-to-nice-to-cap-impressive-week/",
+      "publishedAt": "2026-12-12T21:49:07Z",
       "time": "LATEST",
-      "source": "Bundesliga.com"
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -322,22 +352,32 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Xabi Alonso - post-match interview - Manchester City v Chelsea",
-      "summary": "Chelsea manager Xabi Alonso reacts following his side's eventful 3-3 draw at Manchester City in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqj6l0dwy8ego?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T20:38:12Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Sky Bet Championship results, table & stats",
       "summary": "Middlesbrough, QPR and Stoke City each claimed three points in the early kick-offs, with QPR's last miunte winner in their derby against Watford being a standout highlight. Elsewhere, Cardiff City emphatically dispatched of 10-man Southampton in a resounding 4-1 victory. Birmingham City and Derby County held on to vital 1-0 away wins, with Blues scoring late and Derby's oppononents, Blackburn Rovers, missing a last-minute penalty. Sheffield United convincingly beat Burnley 3-0, while West Ham ea",
       "url": "https://www.efl.com/news/2026/december/12/sky-bet-championship-results--table---stats/",
       "publishedAt": "2026-12-12T20:31:29Z",
       "time": "LATEST",
       "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PLAYER RATINGS | PSG 2-0 Paris FC: Ligue 1 leaders claim city supremacy in one-sided Paris Derby",
+      "summary": "Ligue 1 McDonald’s, Matchday 14, 12/12/2026 Ligue 1 leaders PSG won the closest Derby in world football against their city rivals. The visitors committed two game-defining defensive mistakes in the…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-psg-2-0-paris-fc-ligue-1-leaders-claim-city-supremacy-in-one-sided-paris-derby/",
+      "publishedAt": "2026-12-12T18:17:22Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘Elton John called me when I was at Watford’ – Valérien Ismaël on why he joined Le Havre despite the club’s situation",
+      "summary": "Le Havre have had a difficult start to the season, to say the least. Sitting bottom of the table and without a win after nine matchdays, the Normandy club’s management…",
+      "url": "https://www.getfootballnewsfrance.com/2026/elton-john-called-me-when-i-was-at-watford-valerien-ismael-on-why-he-joined-le-havre-despite-the-clubs-situation/",
+      "publishedAt": "2026-12-12T14:50:55Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -1464,7 +1504,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-13T16:51:15Z",
+    "updatedAt": "2026-12-13T16:54:14Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1529,7 +1569,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-13T16:51:45Z"
+    "newsUpdatedAt": "2026-12-13T16:54:18Z"
   },
   "leagues": {
     "champions": {
@@ -1585,7 +1625,7 @@
           0,
           "AVL",
           "Aston Villa",
-          0,
+          1,
           "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1076.png",
@@ -1604,56 +1644,7 @@
           "https://crests.football-data.org/66.png"
         ]
       ],
-      "recentResults": [
-        [
-          "MCI",
-          "Man City",
-          3,
-          "CHE",
-          "Chelsea",
-          3,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/65.png",
-          "https://crests.football-data.org/61.png"
-        ],
-        [
-          "LIV",
-          "Liverpool",
-          0,
-          "LEE",
-          "Leeds United",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/64.png",
-          "https://crests.football-data.org/341.png"
-        ],
-        [
-          "IPS",
-          "Ipswich Town",
-          0,
-          "NEW",
-          "Newcastle",
-          3,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/349.png",
-          "https://crests.football-data.org/67.png"
-        ],
-        [
-          "FUL",
-          "Fulham",
-          0,
-          "BRE",
-          "Brentford",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/63.png",
-          "https://crests.football-data.org/402.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Arsenal",
@@ -1894,128 +1885,7 @@
           "https://crests.football-data.org/68.png"
         ]
       ],
-      "recentResults": [
-        [
-          "WHU",
-          "West Ham",
-          2,
-          "BRI",
-          "Bristol City",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/387.png"
-        ],
-        [
-          "POR",
-          "Portsmouth",
-          0,
-          "BIR",
-          "Birmingham",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/325.png",
-          "https://crests.football-data.org/332.png"
-        ],
-        [
-          "WOL",
-          "Wolverhampton",
-          1,
-          "MIL",
-          "Millwall",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/76.png",
-          "https://crests.football-data.org/384.png"
-        ],
-        [
-          "BLA",
-          "Blackburn",
-          0,
-          "DER",
-          "Derby County",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/342.png"
-        ],
-        [
-          "SHE",
-          "Sheffield Utd",
-          3,
-          "BUR",
-          "Burnley",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/356.png",
-          "https://crests.football-data.org/328.png"
-        ],
-        [
-          "CHA",
-          "Charlton",
-          1,
-          "SWA",
-          "Swansea",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/348.png",
-          "https://crests.football-data.org/72.png"
-        ],
-        [
-          "CAR",
-          "Cardiff",
-          4,
-          "SOU",
-          "Southampton",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/715.png",
-          "https://crests.football-data.org/340.png"
-        ],
-        [
-          "QPR",
-          "QPR",
-          3,
-          "WAT",
-          "Watford",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/69.png",
-          "https://crests.football-data.org/346.png"
-        ],
-        [
-          "PNE",
-          "Preston NE",
-          1,
-          "MID",
-          "Middlesbrough",
-          3,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1081.png",
-          "https://crests.football-data.org/343.png"
-        ],
-        [
-          "STK",
-          "Stoke",
-          1,
-          "WBA",
-          "West Brom",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/70.png",
-          "https://crests.football-data.org/74.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Middlesbrough",
@@ -2288,18 +2158,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "CAS",
-          "Casa Pia",
-          0,
-          "CDN",
-          "CD Nacional",
-          1,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/6618.png",
-          "https://crests.football-data.org/5529.png"
-        ],
-        [
           "MOR",
           "Moreirense",
           2,
@@ -2310,6 +2168,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/583.png",
           "https://crests.football-data.org/5531.png"
+        ],
+        [
+          "CAS",
+          "Casa Pia",
+          0,
+          "CDN",
+          "CD Nacional",
+          1,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/6618.png",
+          "https://crests.football-data.org/5529.png"
         ],
         [
           "GUI",
@@ -2336,44 +2206,7 @@
           "https://crests.football-data.org/9136.png"
         ]
       ],
-      "recentResults": [
-        [
-          "GIL",
-          "Gil Vicente",
-          0,
-          "SPO",
-          "Sporting CP",
-          4,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5533.png",
-          "https://crests.football-data.org/498.png"
-        ],
-        [
-          "CSM",
-          "Marítimo",
-          1,
-          "RIO",
-          "Rio Ave",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5575.png",
-          "https://crests.football-data.org/496.png"
-        ],
-        [
-          "EST",
-          "Estoril Praia",
-          2,
-          "CD ",
-          "Santa Clara",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/582.png",
-          "https://crests.football-data.org/5530.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Porto",
@@ -2592,18 +2425,6 @@
           "https://crests.football-data.org/1912.png"
         ],
         [
-          "GRO",
-          "Groningen",
-          6,
-          "FEY",
-          "Feyenoord",
-          5,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/677.png",
-          "https://crests.football-data.org/675.png"
-        ],
-        [
           "WII",
           "Willem II",
           0,
@@ -2614,6 +2435,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
+        ],
+        [
+          "GRO",
+          "Groningen",
+          6,
+          "FEY",
+          "Feyenoord",
+          5,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/677.png",
+          "https://crests.football-data.org/675.png"
         ],
         [
           "AZ",
@@ -2640,44 +2473,7 @@
           "https://crests.football-data.org/1909.png"
         ]
       ],
-      "recentResults": [
-        [
-          "ZWO",
-          "Zwolle",
-          0,
-          "EXC",
-          "Excelsior",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/684.png",
-          "https://crests.football-data.org/670.png"
-        ],
-        [
-          "HEE",
-          "Heerenveen",
-          3,
-          "GOA",
-          "Go Ahead",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/673.png",
-          "https://crests.football-data.org/718.png"
-        ],
-        [
-          "UTR",
-          "Utrecht",
-          1,
-          "SIT",
-          "Sittard",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/676.png",
-          "https://crests.football-data.org/1920.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "PSV",
@@ -2920,68 +2716,7 @@
           "https://crests.football-data.org/3.png"
         ]
       ],
-      "recentResults": [
-        [
-          "BMG",
-          "M'gladbach",
-          2,
-          "SGE",
-          "Frankfurt",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/18.png",
-          "https://crests.football-data.org/19.png"
-        ],
-        [
-          "SCP",
-          "SC Paderborn",
-          1,
-          "ELV",
-          "Elversberg",
-          4,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/29.png",
-          "https://crests.football-data.org/719.png"
-        ],
-        [
-          "VFB",
-          "Stuttgart",
-          2,
-          "UNB",
-          "Union Berlin",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/10.png",
-          "https://crests.football-data.org/28.png"
-        ],
-        [
-          "BVB",
-          "Dortmund",
-          4,
-          "FCA",
-          "Augsburg",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/4.png",
-          "https://crests.football-data.org/16.png"
-        ],
-        [
-          "KOE",
-          "1. FC Köln",
-          4,
-          "RBL",
-          "RB Leipzig",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1.png",
-          "https://crests.football-data.org/721.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Dortmund",
@@ -3224,68 +2959,7 @@
           "https://crests.football-data.org/516.png"
         ]
       ],
-      "recentResults": [
-        [
-          "HAC",
-          "Le Havre",
-          2,
-          "LMF",
-          "Le Mans",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/533.png",
-          "https://crests.football-data.org/535.png"
-        ],
-        [
-          "NIC",
-          "Nice",
-          1,
-          "RCL",
-          "RC Lens",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/522.png",
-          "https://crests.football-data.org/546.png"
-        ],
-        [
-          "ANG",
-          "Angers SCO",
-          1,
-          "RC ",
-          "Strasbourg",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/532.png",
-          "https://crests.football-data.org/576.png"
-        ],
-        [
-          "BRE",
-          "Brest",
-          0,
-          "ETR",
-          "Troyes",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/512.png",
-          "https://crests.football-data.org/531.png"
-        ],
-        [
-          "PSG",
-          "PSG",
-          2,
-          "PFC",
-          "Paris FC",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/524.png",
-          "https://crests.football-data.org/1045.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "PSG",
@@ -3540,44 +3214,7 @@
           "https://crests.football-data.org/98.png"
         ]
       ],
-      "recentResults": [
-        [
-          "COM",
-          "Como 1907",
-          2,
-          "BOL",
-          "Bologna",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/7397.png",
-          "https://crests.football-data.org/103.png"
-        ],
-        [
-          "USL",
-          "Lecce",
-          0,
-          "SAS",
-          "Sassuolo",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5890.png",
-          "https://crests.football-data.org/471.png"
-        ],
-        [
-          "CAG",
-          "Cagliari",
-          0,
-          "VEN",
-          "Venezia FC",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/104.png",
-          "https://crests.football-data.org/454.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Lazio",
@@ -3854,56 +3491,7 @@
           "https://crests.football-data.org/79.png"
         ]
       ],
-      "recentResults": [
-        [
-          "BET",
-          "Real Betis",
-          1,
-          "SAN",
-          "Santander",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/90.png",
-          "https://crests.football-data.org/5335.png"
-        ],
-        [
-          "MAL",
-          "Málaga",
-          0,
-          "FCB",
-          "Barça",
-          6,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/84.png",
-          "https://crests.football-data.org/81.png"
-        ],
-        [
-          "VIL",
-          "Villarreal",
-          2,
-          "RAY",
-          "Rayo Vallecano",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/94.png",
-          "https://crests.football-data.org/87.png"
-        ],
-        [
-          "LEV",
-          "Levante",
-          3,
-          "ALA",
-          "Alavés",
-          3,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/88.png",
-          "https://crests.football-data.org/263.png"
-        ]
-      ],
+      "recentResults": [],
       "table": [
         [
           "Barça",
@@ -4128,7 +3716,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T16:51:45Z",
+  "newsUpdatedAt": "2026-12-13T16:54:18Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4167,20 +3755,50 @@
     ],
     "champions": [
       {
+        "title": "AAA Mega Championship",
+        "name": "El Grande Americano",
+        "url": "https://en.wikipedia.org/wiki/AAA_Mega_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/b/b4/AAA_Mega_Championship.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+      },
+      {
+        "title": "AAA Reina de Reinas Championship",
+        "name": "La Catalina",
+        "url": "https://en.wikipedia.org/wiki/AAA_Reina_de_Reinas_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/7/77/AAA_Reina.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+      },
+      {
+        "title": "AAA Latin American Championship",
+        "name": "La Parka",
+        "url": "https://en.wikipedia.org/wiki/AAA_Latin_American_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/d/df/AAA_Latin_American_Championship_belt_2026.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+      },
+      {
+        "title": "AAA World Cruiserweight Championship",
+        "name": "Rey Fénix",
+        "url": "https://en.wikipedia.org/wiki/AAA_World_Cruiserweight_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/e/e8/AAA_World_Cruiserweight_Championship.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+      },
+      {
         "title": "AAA World Tag Team Championship",
-        "name": "/",
-        "url": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide",
-        "image": ""
+        "name": "The Wagner Brothers / (El Hijo de Dr. Wagner Jr. and Galeno)",
+        "url": "https://en.wikipedia.org/wiki/AAA_World_Tag_Team_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/1/1d/AAA_World_Tag_Team_Championship.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+      },
+      {
+        "title": "AAA World Mixed Tag Team Championship",
+        "name": "Big Mami and Niño Hamburguesa",
+        "url": "https://en.wikipedia.org/wiki/AAA_World_Mixed_Tag_Team_Championship",
+        "image": "https://upload.wikimedia.org/wikipedia/en/4/45/AAA_World_Mixed_Tag_Team_Championship_%28Red%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
       },
       {
         "title": "AAA World Trios Championship",
-        "name": "/ /",
-        "url": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide",
+        "name": "Los Perros del Mal / (Daga, Angel, and Berto)",
+        "url": "https://en.wikipedia.org/wiki/AAA_World_Trios_Championship",
         "image": ""
       }
     ],
-    "championsSource": "Wikipedia · current AAA title list",
-    "updatedAt": "2026-12-13T16:51:49Z"
+    "championsSource": "Wikipedia current title pages",
+    "updatedAt": "2026-12-13T16:54:21Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4360,8 +3978,8 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-13T16:51:49Z",
-    "updatedAt": "2026-12-13T16:51:49Z",
+    "championsUpdatedAt": "2026-12-13T16:54:21Z",
+    "updatedAt": "2026-12-13T16:54:21Z",
     "news": [
       {
         "mark": "WWE",
@@ -4370,7 +3988,7 @@
         "summary": "Chad Gable lists several potential future opponents as he hopes to become a world champion in 2027 in WWE. Gable has had a busy and successful 2026, but he is looking to have an even more successful one in 2027, as he looks to become a world champion for the first time in WWE. While…",
         "url": "https://www.fightful.com/wrestling-news/chad-gable-lists-roman-reigns-cm-punk-and-cody-rhodes-as-potential-future-opponents-aims-to-win-a-world-title-in-2027",
         "publishedAt": "2026-12-13T16:38:25Z",
-        "time": "13 MIN AGO",
+        "time": "15 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4380,7 +3998,7 @@
         "summary": "Two new additions added to Monday's WWE Raw. Raw General Manager Adam Pearce announced that fans will hear from new Intercontinental Champion Chad Gable on the December 14 episode of Raw. Gable won the title from Ethan Page at WWE Wrestlepalooza. Plus, LA Knight will take on JD McDonagh. https://x.com/ScrapDaddyAP/status/2132148849854849304?a=MRc0LGizNa_0qiFblng&s=20 Here is the current lineup…",
         "url": "https://www.fightful.com/wrestling-news/chad-gable-segment-la-knight-bout-added-to-12-14-wwe-raw",
         "publishedAt": "2026-12-13T16:26:22Z",
-        "time": "25 MIN AGO",
+        "time": "27 MIN AGO",
         "source": "Fightful"
       },
       {
@@ -4390,7 +4008,7 @@
         "summary": "Chad Gable says that his current presentation in WWE is '100 percent the real him' and that he believes it is the best version of himself. It has been a hectic year for Gable in WWE and AAA, having one of the matches of the year in his final match as El Grande Americano, before…",
         "url": "https://www.fightful.com/wrestling-news/chad-gable-says-his-current-presentation-in-wwe-is-100-percent-the-real-him",
         "publishedAt": "2026-12-13T16:15:58Z",
-        "time": "35 MIN AGO",
+        "time": "38 MIN AGO",
         "source": "Fightful"
       },
       {
