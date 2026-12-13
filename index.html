@@ -455,6 +455,7 @@
       el.innerHTML='<div class="competition-transition-brand">'+(badge||'<span class="competition-transition-mark">SC</span>')+'</div><strong>'+esc(label)+'</strong>';el.classList.add('show');clearTimeout(window.competitionTransitionTimer);window.competitionTransitionTimer=setTimeout(()=>el.classList.remove('show'),2100)
     }
     function rotateView(){
+      if(document.querySelector('.interaction-modal.open,.story-modal.open'))return;
       const old=currentCompetition();let change=false;
       if(nhlView){const pages=Math.max(1,Math.ceil((nhlData.scores||[]).length/8));if(nhlModeIndex===0)nhlModeIndex=1;else if(nhlPage+1<pages){nhlPage++;nhlModeIndex=0}else{nhlView=false;nhlModeIndex=0;nhlPage=0;currentLeague='premier';footballPage=0;change=true}}
       else if(wweView){const slides=showCards(wweData),slide=slides[wweModeIndex];if(slide&&wwePage+1<Math.max(1,Math.ceil(resultParts(slide.summary).length/6)))wwePage++;else{wwePage=0;if(wweModeIndex+1<slides.length)wweModeIndex++;else{wweView=false;aaaView=true;change=true}}}
@@ -464,7 +465,7 @@
     }
     function aaaCards(){return showCards(aaaData)}
     function openStory(story){if(!story?.url){showToast('This story has no source link yet.');return}$('#story-modal-title').textContent=story.title||'News story';$('#story-modal-source').textContent=story.source||'NEWS';$('#story-modal-summary').textContent=story.summary||'This publisher has not supplied a summary.';$('#story-new-tab').href=story.url;$('#story-qr').src='https://api.qrserver.com/v1/create-qr-code/?size=140x140&margin=4&data='+encodeURIComponent(story.url);$('#story-modal').classList.add('open');$('#story-modal').setAttribute('aria-hidden','false')}
-    function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-qr').removeAttribute('src')}
+    function closeStory(){const modal=$('#story-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');$('#story-qr').removeAttribute('src');if(typeof startConfiguredTimers==='function')startConfiguredTimers()}
     const SETTINGS_KEY='sportsCentreTvSettings';
     const settings={autoRotate:true,rotationSeconds:20,refreshMinutes:5,musicVolume:18};
     let rotationTimer=null,refreshTimer=null,returnFocus=null;
@@ -473,12 +474,12 @@
     function startConfiguredTimers(){clearInterval(rotationTimer);clearInterval(refreshTimer);if(settings.autoRotate)rotationTimer=setInterval(rotateView,settings.rotationSeconds*1000);refreshTimer=setInterval(loadLiveData,settings.refreshMinutes*60*1000)}
     function paintSettings(){for(const key of ['autoRotate','rotationSeconds','refreshMinutes','musicVolume']){const el=$('#setting-'+key);if(!el)continue;el.textContent=key==='autoRotate'?(settings.autoRotate?'ON':'OFF'):key==='rotationSeconds'?settings.rotationSeconds+' sec':key==='refreshMinutes'?settings.refreshMinutes+' min':settings.musicVolume+'%'};backgroundMusic.volume=settings.musicVolume/100}
     function openSettings(){returnFocus=document.activeElement;paintSettings();const modal=$('#settings-modal');modal.classList.add('open');modal.setAttribute('aria-hidden','false');$('#close-settings').focus()}
-    function closeSettings(){const modal=$('#settings-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');if(returnFocus?.isConnected)returnFocus.focus()}
+    function closeSettings(){const modal=$('#settings-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');if(returnFocus?.isConnected)returnFocus.focus();startConfiguredTimers()}
     $('#open-settings').onclick=openSettings;$('#close-settings').onclick=closeSettings;$('#settings-modal').onclick=e=>{if(e.target.id==='settings-modal')closeSettings()};
     $('#settings-modal').addEventListener('click',e=>{const button=e.target.closest('[data-setting]');if(!button)return;const key=button.dataset.setting,step=Number(button.dataset.step);if(key==='autoRotate')settings.autoRotate=!settings.autoRotate;else{const choices=key==='rotationSeconds'?[12,20,30]:key==='refreshMinutes'?[5,10,15]:[10,18,25],current=choices.indexOf(settings[key]);settings[key]=choices[(current+step+choices.length)%choices.length]}saveSettings();paintSettings();startConfiguredTimers()});
     $('#reset-settings').onclick=()=>{settings.autoRotate=true;settings.rotationSeconds=20;settings.refreshMinutes=5;settings.musicVolume=18;saveSettings();paintSettings();startConfiguredTimers()};
     function openInteractionModal(id){const modal=$('#'+id);modal.classList.add('open');modal.setAttribute('aria-hidden','false')}
-    function closeMatchDetail(){const modal=$('#match-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');if(returnFocus?.isConnected)returnFocus.focus()}
+    function closeMatchDetail(){const modal=$('#match-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');if(returnFocus?.isConnected)returnFocus.focus();startConfiguredTimers()}
     $('#close-match').onclick=closeMatchDetail;$('#match-modal').onclick=e=>{if(e.target.id==='match-modal')closeMatchDetail()};
     function safeDate(value){if(!value)return '';const d=new Date(value);return Number.isNaN(d.getTime())?String(value):new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d)}
     function detailFact(label,value){return '<div class="detail-fact"><span>'+esc(label)+'</span><strong>'+esc(value||'Not supplied')+'</strong></div>'}
