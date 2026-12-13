@@ -27,9 +27,6 @@ COMPETITIONS = [
     ("france", "FL1", "Ligue 1", False),
     ("italy", "SA", "Serie A", False),
     ("spain", "PD", "La Liga", False),
-    ("brazil", "BSA", "Brazilian Serie A", False),
-    ("worldcup", "WC", "World Cup", True),
-    ("euro", "EC", "European Championship", True),
 ]
 MIN_GAP_SECONDS = 6.2
 _last_call = 0.0
@@ -185,7 +182,7 @@ def main() -> int:
             continue
         matches_by_code[code].append((match_day, match))
 
-    # Keep one matchday per competition so a full 12-game Championship round fits on TV.
+    # Keep one matchday per competition so a full Championship round fits on TV.
     by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
     for code, matches in matches_by_code.items():
         today_matches = [match for match_day, match in matches if match_day == now.date()]
@@ -258,7 +255,7 @@ def main() -> int:
     }
     DATA_FILE.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     total_fixtures = sum(len(rows) for rows in by_code.values())
-    print(f"API returned {len(matches_payload.get('matches', []))} matches; {total_fixtures} matched the 12 dashboard competitions. Tables refreshed: {refresh_tables}.")
+    print(f"API returned {len(matches_payload.get('matches', []))} matches; {total_fixtures} matched the {len(COMPETITIONS)} dashboard competitions. Tables refreshed: {refresh_tables}.")
     return 0
 
 
