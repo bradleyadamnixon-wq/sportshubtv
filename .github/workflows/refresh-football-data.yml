@@ -11,6 +11,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: sports-hub-live-data
@@ -18,6 +20,9 @@ concurrency:
 
 jobs:
   refresh:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out site
@@ -43,3 +48,12 @@ jobs:
           git add data/live.json
           git commit -m "Refresh live football data"
           git push
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload updated site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy updated dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
