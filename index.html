@@ -56,6 +56,11 @@
     .score-row{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr) 48px;gap:4px;min-height:0;padding:3px 5px;border-radius:8px}
     .score-team{font-size:9px;gap:3px}.team-abbr{width:18px;height:18px;border-radius:5px;font-size:7px}.score-center{font-size:12px}.score-center span{font-size:8px;padding:0 2px}.score-status{grid-column:auto;justify-self:end;margin:0;font-size:7px;letter-spacing:0}
     .table-wrap{overflow:hidden;scrollbar-width:none}.league-table{display:flex;flex-direction:column;width:100%;height:100%;min-width:0;border-collapse:separate;table-layout:fixed}.league-table thead{display:block;flex:0 0 22px}.league-table tbody{display:flex;flex:1;flex-direction:column;min-height:0}.league-table tr{display:grid;grid-template-columns:56% 12% 13% 19%;width:100%;flex:1;min-height:0;height:auto}.league-table th,.league-table td{display:flex;align-items:center;justify-content:flex-end;overflow:hidden}.league-table th{padding:3px;font-size:8px}.league-table th:first-child,.league-table td:first-child{justify-content:flex-start}.league-table td{padding:0 3px!important;font-size:8px;line-height:1!important}.league-table td:first-child{white-space:nowrap}.place{flex:0 0 12px;width:12px;height:12px;border-radius:4px;font-size:7px;margin-right:3px}.club-name{font-size:8px;line-height:1;max-width:calc(100% - 22px)}.form{gap:2px}.form i{width:4px;height:4px}
+    /* Keep the compact standings headings intact and aligned with values. */
+    .league-table thead tr,.league-table tbody tr{grid-template-columns:minmax(0,1fr) 42px 50px 60px}
+    .league-table th{justify-content:center;font-size:9px;letter-spacing:0;white-space:nowrap;overflow:visible}
+    .league-table th:first-child{justify-content:flex-start}
+    .league-table td:not(:first-child){justify-content:center}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
