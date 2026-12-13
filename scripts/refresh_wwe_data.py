@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh WWE event cards from TheSportsDB and headlines from WWE.com."""
+"""Refresh WWE events and title holders from WWE.com, with results from TheSportsDB."""
 from __future__ import annotations
 
 import html
@@ -188,6 +188,7 @@ def map_event(event: dict) -> dict:
         "title": event.get("strEvent") or "WWE event",
         "date": event.get("dateEventLocal") or event.get("dateEvent") or "",
         "time": (event.get("strTimeLocal") or event.get("strTime") or "")[:5],
+        "timestamp": event.get("strTimestamp") or "",
         "venue": event.get("strVenue") or "",
         "city": event.get("strCity") or "",
         "status": event.get("strStatus") or "",
@@ -260,6 +261,7 @@ def official_upcoming_events() -> list[dict]:
                 continue
 
         time = ""
+        timestamp = ""
         clock = time_pattern.search(line)
         event_date = parsed.date()
         if clock:
@@ -271,6 +273,7 @@ def official_upcoming_events() -> list[dict]:
             uk_time = eastern.astimezone(ZoneInfo("Europe/London"))
             event_date = uk_time.date()
             time = uk_time.strftime("%H:%M")
+            timestamp = uk_time.isoformat(timespec="seconds")
 
         if event_date < datetime.now(ZoneInfo("Europe/London")).date():
             continue
@@ -281,6 +284,7 @@ def official_upcoming_events() -> list[dict]:
             "title": title,
             "date": event_date.isoformat(),
             "time": time,
+            "timestamp": timestamp,
             "venue": "",
             "city": "",
             "status": "UPCOMING",
@@ -294,6 +298,67 @@ def official_upcoming_events() -> list[dict]:
         unique[(event["date"], event["title"])] = event
     return sorted(unique.values(), key=lambda item: (item["date"], item["time"], item["title"]))
 
+
+
+CHAMPIONSHIP_PAGES = (
+    ("Undisputed WWE Championship", "https://www.wwe.com/titlehistory/wwe-championship"),
+    ("World Heavyweight Championship", "https://www.wwe.com/classics/titlehistory/world-heavyweight-championship"),
+    ("WWE Women's Championship", "https://www.wwe.com/classics/titlehistory/wwe-womens-championship"),
+    ("Women's World Championship", "https://www.wwe.com/titlehistory/smackdown-womens-championship"),
+    ("Intercontinental Championship", "https://www.wwe.com/classics/titlehistory/intercontinental"),
+    ("United States Championship", "https://www.wwe.com/titlehistory/united-states-championship"),
+    ("Women's Intercontinental Championship", "https://www.wwe.com/titlehistory/womens-intercontinental-championship"),
+    ("Women's United States Championship", "https://www.wwe.com/titlehistory/womens-united-states-championship"),
+    ("World Tag Team Championship", "https://www.wwe.com/titlehistory/world-tag-team-championship"),
+    ("WWE Tag Team Championship", "https://www.wwe.com/titlehistory/wwe-tag-team-championship"),
+    ("WWE Women's Tag Team Championship", "https://www.wwe.com/titlehistory/womens-tag-team-championship"),
+    ("NXT Championship", "https://www.wwe.com/titlehistory/nxt-championship"),
+    ("NXT Women's Championship", "https://www.wwe.com/titlehistory/nxt-womens-championship"),
+    ("NXT Tag Team Championship", "https://www.wwe.com/titlehistory/nxt-tag-team-championship"),
+    ("NXT North American Championship", "https://www.wwe.com/titlehistory/nxt-north-american-championship"),
+    ("NXT Women's North American Championship", "https://www.wwe.com/titlehistory/nxt-womens-north-american-championship"),
+)
+
+
+class PageText(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in {"br", "p", "div", "li", "h1", "h2", "h3", "h4", "section"}:
+            self.parts.append(" ")
+
+    def handle_data(self, data: str) -> None:
+        self.parts.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in {"p", "div", "li", "h1", "h2", "h3", "h4", "section"}:
+            self.parts.append(" ")
+
+
+def fetch_champion(item: tuple[str, str]) -> dict | None:
+    title, url = item
+    try:
+        parser = PageText()
+        parser.feed(get(url, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
+    except (HTTPError, URLError, TimeoutError):
+        return None
+    text = plain(" ".join(parser.parts))
+    match = re.search(r"Championship Holder\s+(.+?)(?:\s+Time Held\b|\s+Championship Holders over time\b)", text, re.I)
+    if not match:
+        return None
+    name = plain(match.group(1)).strip(" :-")
+    if not name or len(name) > 100:
+        return None
+    return {"title": title, "name": name, "url": url}
+
+
+def refresh_champions() -> list[dict]:
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        rows = list(pool.map(fetch_champion, CHAMPIONSHIP_PAGES))
+    return [row for row in rows if row]
 
 def main() -> int:
     try:
@@ -314,16 +379,20 @@ def main() -> int:
             if key not in seen:
                 seen.add(key)
                 combined_events.append(event)
+        champions = refresh_champions()
         wrestling.update({
             "source": "TheSportsDB",
             "scheduleSource": "WWE.com",
+            "championsSource": "WWE.com title history",
             "leagueId": "4444",
             "logo": next((event["leagueBadge"] for event in next_events + past_events if event.get("leagueBadge")), ""),
-            "events": combined_events[:6],
-            "results": past_events[:6],
+            "events": combined_events[:12],
+            "results": past_events[:12],
+            "champions": champions or existing.get("champions", []),
+            "championsUpdatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z") if champions else existing.get("championsUpdatedAt", ""),
             "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         })
-        print(f"Saved {len(combined_events[:6])} upcoming WWE events ({len(official_events)} from WWE.com) and {len(past_events[:6])} recent results.")
+        print(f"Saved {len(combined_events[:12])} upcoming events, {len(past_events[:12])} recent results and {len(champions)} WWE title holders.")
     except (HTTPError, URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
         print(f"WWE event refresh failed; retaining last event data: {exc}", file=sys.stderr)
 
