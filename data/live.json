@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T14:13:59Z",
+  "updatedAt": "2026-12-13T14:14:31Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -262,18 +262,6 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "SUN",
-          "Sunderland",
-          1,
-          "NOT",
-          "Nottingham",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/351.png"
-        ],
-        [
           "BHA",
           "Brighton Hove",
           0,
@@ -288,7 +276,7 @@
         [
           "ARS",
           "Arsenal",
-          0,
+          1,
           "BOU",
           "Bournemouth",
           0,
@@ -296,6 +284,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/57.png",
           "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
+          "SUN",
+          "Sunderland",
+          1,
+          "NOT",
+          "Nottingham",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/71.png",
+          "https://crests.football-data.org/351.png"
         ],
         [
           "COV",
@@ -834,18 +834,6 @@
       "emblem": "https://crests.football-data.org/PPL.png",
       "scores": [
         [
-          "MOR",
-          "Moreirense",
-          null,
-          "FAM",
-          "Famalicão",
-          null,
-          "KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/583.png",
-          "https://crests.football-data.org/5531.png"
-        ],
-        [
           "CAS",
           "Casa Pia",
           null,
@@ -856,6 +844,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/6618.png",
           "https://crests.football-data.org/5529.png"
+        ],
+        [
+          "MOR",
+          "Moreirense",
+          null,
+          "FAM",
+          "Famalicão",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/583.png",
+          "https://crests.football-data.org/5531.png"
         ],
         [
           "GUI",
@@ -1100,18 +1100,6 @@
           "https://crests.football-data.org/1912.png"
         ],
         [
-          "WII",
-          "Willem II",
-          0,
-          "ADO",
-          "Den Haag",
-          0,
-          "LIVE",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/672.png",
-          "https://crests.football-data.org/680.png"
-        ],
-        [
           "GRO",
           "Groningen",
           3,
@@ -1122,6 +1110,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/677.png",
           "https://crests.football-data.org/675.png"
+        ],
+        [
+          "WII",
+          "Willem II",
+          0,
+          "ADO",
+          "Den Haag",
+          0,
+          "LIVE",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/672.png",
+          "https://crests.football-data.org/680.png"
         ],
         [
           "AZ",
@@ -1855,7 +1855,7 @@
           0,
           "TOR",
           "Torino",
-          0,
+          1,
           "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/108.png",
@@ -2386,7 +2386,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-13T14:13:59Z",
+  "newsUpdatedAt": "2026-12-13T14:14:32Z",
   "wwe": {
     "source": "TheSportsDB",
     "scheduleSource": "WWE.com",
@@ -2509,8 +2509,8 @@
         "url": "https://www.wwe.com/titlehistory/nxt-north-american-championship"
       }
     ],
-    "championsUpdatedAt": "2026-12-13T14:14:02Z",
-    "updatedAt": "2026-12-13T14:14:02Z",
+    "championsUpdatedAt": "2026-12-13T14:14:33Z",
+    "updatedAt": "2026-12-13T14:14:33Z",
     "news": [
       {
         "mark": "WWE",
