@@ -1,7 +1,8 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:00:42Z",
-  "tablesUpdatedAt": "2026-12-13T13:00:42Z",
+  "updatedAt": "2026-12-13T13:17:55Z",
+  "tablesUpdatedAt": "2026-12-13T13:17:55Z",
+  "formsSchemaVersion": 1,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosLicensed": false,
@@ -228,7 +229,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/57.png"
         ],
         [
@@ -238,8 +239,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "D",
           "https://crests.football-data.org/65.png"
         ],
         [
@@ -249,8 +250,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/64.png"
         ],
         [
@@ -260,8 +261,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "W",
           "https://crests.football-data.org/402.png"
         ],
         [
@@ -272,7 +273,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/397.png"
         ],
         [
@@ -282,8 +283,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/341.png"
         ],
         [
@@ -293,8 +294,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/61.png"
         ],
         [
@@ -305,7 +306,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/bournemouth.png"
         ],
         [
@@ -315,8 +316,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/67.png"
         ],
         [
@@ -327,7 +328,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/322.png"
         ],
         [
@@ -338,7 +339,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/73.png"
         ],
         [
@@ -349,7 +350,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/58.png"
         ],
         [
@@ -360,7 +361,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/62.png"
         ],
         [
@@ -371,7 +372,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/1076.png"
         ],
         [
@@ -382,7 +383,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/351.png"
         ],
         [
@@ -392,8 +393,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/63.png"
         ],
         [
@@ -404,7 +405,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/71.png"
         ],
         [
@@ -414,8 +415,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/349.png"
         ],
         [
@@ -426,7 +427,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/66.png"
         ],
         [
@@ -437,7 +438,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/354.png"
         ]
       ]
@@ -453,9 +454,9 @@
           42,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "W",
+          "W",
           "https://crests.football-data.org/343.png"
         ],
         [
@@ -464,9 +465,9 @@
           42,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "W",
+          "D",
           "https://crests.football-data.org/76.png"
         ],
         [
@@ -475,9 +476,9 @@
           41,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "L",
+          "W",
           "https://crests.football-data.org/70.png"
         ],
         [
@@ -486,9 +487,9 @@
           39,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "D",
+          "L",
           "https://crests.football-data.org/74.png"
         ],
         [
@@ -497,9 +498,9 @@
           36,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "D",
+          "W",
           "https://crests.football-data.org/332.png"
         ],
         [
@@ -508,9 +509,9 @@
           34,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "L",
+          "D",
           "https://crests.football-data.org/72.png"
         ],
         [
@@ -519,9 +520,9 @@
           32,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "D",
+          "L",
           "https://crests.football-data.org/340.png"
         ],
         [
@@ -530,9 +531,9 @@
           32,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "D",
+          "W",
           "https://crests.football-data.org/356.png"
         ],
         [
@@ -541,9 +542,9 @@
           32,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "L",
+          "W",
           "https://crests.football-data.org/69.png"
         ],
         [
@@ -552,9 +553,9 @@
           31,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "L",
+          "W",
           "https://crests.football-data.org/563.png"
         ],
         [
@@ -563,9 +564,9 @@
           30,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "W",
+          "W",
           "https://crests.football-data.org/60.png"
         ],
         [
@@ -574,9 +575,9 @@
           29,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "W",
+          "L",
           "https://crests.football-data.org/404.png"
         ],
         [
@@ -585,9 +586,9 @@
           29,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "W",
+          "L",
           "https://crests.football-data.org/325.png"
         ],
         [
@@ -596,9 +597,9 @@
           29,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "D",
+          "L",
           "https://crests.football-data.org/59.png"
         ],
         [
@@ -608,8 +609,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "D",
           "https://crests.football-data.org/68.png"
         ],
         [
@@ -618,9 +619,9 @@
           25,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "D",
+          "W",
           "https://crests.football-data.org/715.png"
         ],
         [
@@ -629,9 +630,9 @@
           24,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "L",
+          "D",
           "https://crests.football-data.org/348.png"
         ],
         [
@@ -640,9 +641,9 @@
           23,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "D",
+          "D",
           "https://crests.football-data.org/384.png"
         ],
         [
@@ -652,8 +653,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/1126.png"
         ],
         [
@@ -662,9 +663,9 @@
           19,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "L",
+          "L",
           "https://crests.football-data.org/387.png"
         ],
         [
@@ -673,9 +674,9 @@
           18,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "W",
+          "W",
           "https://crests.football-data.org/342.png"
         ],
         [
@@ -684,9 +685,9 @@
           17,
           "",
           "",
-          "",
-          "",
-          "",
+          "L",
+          "D",
+          "L",
           "https://crests.football-data.org/346.png"
         ],
         [
@@ -695,9 +696,9 @@
           16,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "D",
+          "L",
           "https://crests.football-data.org/328.png"
         ],
         [
@@ -706,9 +707,9 @@
           14,
           "",
           "",
-          "",
-          "",
-          "",
+          "D",
+          "L",
+          "L",
           "https://crests.football-data.org/1081.png"
         ]
       ]
@@ -726,7 +727,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/503.png"
         ],
         [
@@ -737,7 +738,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/1903.png"
         ],
         [
@@ -747,8 +748,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/498.png"
         ],
         [
@@ -758,8 +759,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/5530.png"
         ],
         [
@@ -769,8 +770,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/712.png"
         ],
         [
@@ -781,7 +782,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/5613.png"
         ],
         [
@@ -791,8 +792,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/5533.png"
         ],
         [
@@ -802,8 +803,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/5527.png"
         ],
         [
@@ -814,7 +815,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/7822.png"
         ],
         [
@@ -825,7 +826,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/5531.png"
         ],
         [
@@ -836,7 +837,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/9136.png"
         ],
         [
@@ -847,7 +848,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/583.png"
         ],
         [
@@ -858,7 +859,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/5529.png"
         ],
         [
@@ -868,8 +869,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "W",
           "https://crests.football-data.org/496.png"
         ],
         [
@@ -880,7 +881,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/5543.png"
         ],
         [
@@ -891,7 +892,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/6618.png"
         ],
         [
@@ -901,8 +902,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/5575.png"
         ],
         [
@@ -912,8 +913,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "W",
           "https://crests.football-data.org/582.png"
         ]
       ]
@@ -931,7 +932,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/674.png"
         ],
         [
@@ -941,8 +942,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/673.png"
         ],
         [
@@ -953,7 +954,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/678.png"
         ],
         [
@@ -964,7 +965,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/666.png"
         ],
         [
@@ -975,7 +976,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/682.png"
         ],
         [
@@ -986,7 +987,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/675.png"
         ],
         [
@@ -996,8 +997,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/1920.png"
         ],
         [
@@ -1008,7 +1009,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/670.png"
         ],
         [
@@ -1018,8 +1019,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "L",
           "https://crests.football-data.org/718.png"
         ],
         [
@@ -1030,7 +1031,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/1909.png"
         ],
         [
@@ -1040,8 +1041,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/676.png"
         ],
         [
@@ -1052,7 +1053,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/677.png"
         ],
         [
@@ -1063,7 +1064,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/1915.png"
         ],
         [
@@ -1073,8 +1074,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/684.png"
         ],
         [
@@ -1085,7 +1086,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/6806.png"
         ],
         [
@@ -1096,7 +1097,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/1912.png"
         ],
         [
@@ -1118,7 +1119,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/672.png"
         ]
       ]
@@ -1135,8 +1136,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/4.png"
         ],
         [
@@ -1147,7 +1148,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/5.png"
         ],
         [
@@ -1158,7 +1159,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/3.png"
         ],
         [
@@ -1169,7 +1170,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/17.png"
         ],
         [
@@ -1179,8 +1180,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/721.png"
         ],
         [
@@ -1190,8 +1191,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/19.png"
         ],
         [
@@ -1202,7 +1203,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/12.png"
         ],
         [
@@ -1212,8 +1213,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/719.png"
         ],
         [
@@ -1223,8 +1224,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "L",
           "https://crests.football-data.org/16.png"
         ],
         [
@@ -1234,8 +1235,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/10.png"
         ],
         [
@@ -1245,8 +1246,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/1.png"
         ],
         [
@@ -1257,7 +1258,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/15.png"
         ],
         [
@@ -1267,8 +1268,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "L",
           "https://crests.football-data.org/7.png"
         ],
         [
@@ -1278,8 +1279,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/29.png"
         ],
         [
@@ -1290,7 +1291,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/2.png"
         ],
         [
@@ -1300,8 +1301,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/6.png"
         ],
         [
@@ -1311,8 +1312,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/28.png"
         ],
         [
@@ -1322,8 +1323,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/18.png"
         ]
       ]
@@ -1340,8 +1341,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/524.png"
         ],
         [
@@ -1352,7 +1353,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/516.png"
         ],
         [
@@ -1362,8 +1363,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/1045.png"
         ],
         [
@@ -1374,7 +1375,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/523.png"
         ],
         [
@@ -1385,7 +1386,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/548.png"
         ],
         [
@@ -1396,7 +1397,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/521.png"
         ],
         [
@@ -1406,8 +1407,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/512.png"
         ],
         [
@@ -1417,8 +1418,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/546.png"
         ],
         [
@@ -1428,8 +1429,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/522.png"
         ],
         [
@@ -1440,7 +1441,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/529.png"
         ],
         [
@@ -1451,7 +1452,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/525.png"
         ],
         [
@@ -1461,8 +1462,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/511.png"
         ],
         [
@@ -1472,8 +1473,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "L",
           "https://crests.football-data.org/535.png"
         ],
         [
@@ -1483,8 +1484,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/531.png"
         ],
         [
@@ -1494,8 +1495,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/576.png"
         ],
         [
@@ -1505,8 +1506,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "D",
           "https://crests.football-data.org/519.png"
         ],
         [
@@ -1516,8 +1517,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/532.png"
         ],
         [
@@ -1527,8 +1528,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/533.png"
         ]
       ]
@@ -1541,23 +1542,23 @@
         [
           "Lazio",
           15,
-          37,
+          39,
           "",
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/110.png"
         ],
         [
           "Roma",
           15,
-          34,
+          33,
           "",
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/100.png"
         ],
         [
@@ -1568,7 +1569,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/108.png"
         ],
         [
@@ -1579,7 +1580,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/98.png"
         ],
         [
@@ -1589,8 +1590,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/7397.png"
         ],
         [
@@ -1600,8 +1601,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "W",
           "https://crests.football-data.org/470.png"
         ],
         [
@@ -1612,7 +1613,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/109.png"
         ],
         [
@@ -1622,8 +1623,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "L",
           "https://crests.football-data.org/103.png"
         ],
         [
@@ -1634,7 +1635,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/113.png"
         ],
         [
@@ -1645,7 +1646,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/102.png"
         ],
         [
@@ -1656,7 +1657,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/107.png"
         ],
         [
@@ -1666,8 +1667,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/104.png"
         ],
         [
@@ -1678,7 +1679,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/586.png"
         ],
         [
@@ -1689,7 +1690,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/5911.png"
         ],
         [
@@ -1699,8 +1700,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "L",
           "https://crests.football-data.org/5890.png"
         ],
         [
@@ -1711,7 +1712,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/99.png"
         ],
         [
@@ -1721,8 +1722,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "W",
           "https://crests.football-data.org/471.png"
         ],
         [
@@ -1732,8 +1733,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/454.png"
         ],
         [
@@ -1743,8 +1744,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/115.png"
         ],
         [
@@ -1755,7 +1756,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/112.png"
         ]
       ]
@@ -1772,8 +1773,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/81.png"
         ],
         [
@@ -1784,7 +1785,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/86.png"
         ],
         [
@@ -1795,7 +1796,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/78.png"
         ],
         [
@@ -1805,8 +1806,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/90.png"
         ],
         [
@@ -1816,8 +1817,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "D",
           "https://crests.football-data.org/559.png"
         ],
         [
@@ -1827,8 +1828,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "W",
+          "W",
           "https://crests.football-data.org/94.png"
         ],
         [
@@ -1838,8 +1839,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "W",
           "https://crests.football-data.org/77.png"
         ],
         [
@@ -1850,7 +1851,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/92.png"
         ],
         [
@@ -1860,8 +1861,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "D",
+          "D",
           "https://crests.football-data.org/263.png"
         ],
         [
@@ -1871,8 +1872,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/5335.png"
         ],
         [
@@ -1883,7 +1884,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/79.png"
         ],
         [
@@ -1894,7 +1895,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/560.png"
         ],
         [
@@ -1903,9 +1904,9 @@
           18,
           "",
           "",
-          "",
-          "",
-          "",
+          "W",
+          "L",
+          "L",
           "https://crests.football-data.org/87.png"
         ],
         [
@@ -1916,7 +1917,7 @@
           "",
           "",
           "",
-          "",
+          "D",
           "https://crests.football-data.org/80.png"
         ],
         [
@@ -1927,7 +1928,7 @@
           "",
           "",
           "",
-          "",
+          "W",
           "https://crests.football-data.org/95.png"
         ],
         [
@@ -1938,7 +1939,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/558.png"
         ],
         [
@@ -1948,8 +1949,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/88.png"
         ],
         [
@@ -1960,7 +1961,7 @@
           "",
           "",
           "",
-          "",
+          "L",
           "https://crests.football-data.org/82.png"
         ],
         [
@@ -1970,8 +1971,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "D",
           "https://crests.football-data.org/285.png"
         ],
         [
@@ -1981,8 +1982,8 @@
           "",
           "",
           "",
-          "",
-          "",
+          "L",
+          "L",
           "https://crests.football-data.org/84.png"
         ]
       ]
@@ -2227,5 +2228,5 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:00:43Z"
+  "newsUpdatedAt": "2026-12-13T13:17:56Z"
 }
