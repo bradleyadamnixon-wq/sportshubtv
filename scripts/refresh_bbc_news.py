@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh English-language football headlines from BBC, Sky, ESPN and The Guardian."""
+"""Refresh English-language football headlines from UK and league-focused publishers."""
 from __future__ import annotations
 
 import html
@@ -19,13 +19,11 @@ USER_AGENT = "SportsCentreTV/1.0 (personal football dashboard)"
 FEEDS = (
     ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
     ("Sky Sports", "https://www.skysports.com/rss/11095"),
-    ("ESPN Soccer", "https://www.espn.co.uk/espn/rss/football/news"),
     ("The Guardian", "https://www.theguardian.com/football/rss"),
     ("Bundesliga.com", "https://www.bundesliga.com/rss/en/rss-news.rss"),
     ("Football Italia", "https://football-italia.net/feed/"),
     ("Football España", "https://www.football-espana.net/feed"),
     ("Get French Football News", "https://www.getfootballnewsfrance.com/feed/"),
-    ("PortuGOAL", "https://portugoal.net/rss"),
     ("Get Belgian & Dutch Football News", "https://getfootballnewsbene.com/feed/"),
 )
 
