@@ -117,7 +117,7 @@
         </section></div>
       </div></section>
       <section class="column"><div class="panel data-panel">
-        <div class="panel-head"><div class="heading-group"><span class="live-dot"></span><h2>Leagues, Champions &amp; Divisions</h2></div><span class="panel-kicker">STANDINGS</span></div>
+        <div class="panel-head"><div class="heading-group"><span class="live-dot"></span><h2>Leagues, Champions &amp; Divisions</h2></div><span class="panel-kicker" id="right-kicker">LEAGUE TABLE</span></div>
         <div class="data-content right-content" id="right-content"><section class="table-section">
           <div class="table-topline"><h3 id="table-heading">Premier League table</h3><span>FULL TABLE</span></div>
           <div class="table-wrap" id="table-wrap"></div><div class="table-disclaimer" id="table-disclaimer">Standings · form uses the latest completed results</div>
@@ -280,7 +280,7 @@
     function apiBadge(url,label){if(!url)return '';try{const u=new URL(url);if(u.protocol!=='https:'||u.hostname!=='r2.thesportsdb.com')return '';return '<img class="wwe-logo" src="'+esc(u.href)+'" alt="'+esc(label)+' logo" title="'+esc(label)+'" loading="lazy">'}catch{return ''}}
     function wweDate(value){if(!value)return 'DATE TBC';const date=new Date(value+'T12:00:00Z');return Number.isNaN(date.getTime())?'DATE TBC':new Intl.DateTimeFormat('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}).format(date).toUpperCase()}
     function renderChampionList(items,label,source){
-      $('#table-wrap').className='table-wrap champion-table-wrap';$('#table-heading').textContent=label+' champions';$('.table-topline span').textContent='ALL TITLE HOLDERS';$('#table-disclaimer').textContent='Current championship holders · '+source;
+      $('#right-kicker').textContent='CHAMPIONS';$('#table-wrap').className='table-wrap champion-table-wrap';$('#table-heading').textContent=label+' champions';$('.table-topline span').textContent='ALL TITLE HOLDERS';$('#table-disclaimer').textContent='Current championship holders · '+source;
       $('#table-wrap').innerHTML=items.length?'<div class="wwe-champions-list" style="--champion-count:'+items.length+'">'+items.map(c=>'<div class="wwe-champion-row">'+(c.image?'<img class="wwe-champion-image" src="'+esc(c.image)+'" alt="" loading="lazy">':'<span class="wwe-belt-placeholder" aria-hidden="true">♛</span>')+'<span class="wwe-champion-title">'+esc(c.title)+'</span><strong class="wwe-champion-name">'+esc(c.name)+'</strong></div>').join('')+'</div>':'<div class="empty-feed">Champion details are temporarily unavailable.</div>'
     }
     function showCards(dataSet){
@@ -317,7 +317,7 @@
       const shown=games.slice(nhlPage*size,(nhlPage+1)*size);
       $('#score-list').innerHTML=shown.length?shown.map(g=>{const al=nhlImage(g.awayLogo,(g.awayFull||g.away)+' logo'),hl=nhlImage(g.homeLogo,(g.homeFull||g.home)+' logo'),sc=g.awayScore!=null&&g.homeScore!=null?esc(g.awayScore)+'–'+esc(g.homeScore):'VS',st=String(g.status||'').startsWith('LIVE')?'<span class="nhl-game-status live">'+esc(g.status)+'</span>':'<span class="nhl-game-status">'+esc(g.status||'SCHEDULED')+'</span>';return '<article class="nhl-game-card"><div class="nhl-side away" title="'+esc(g.awayFull||g.away)+'">'+al+'<b>'+esc(g.awayFull||g.away)+'</b></div><strong class="nhl-game-score">'+sc+'</strong><div class="nhl-side home" title="'+esc(g.homeFull||g.home)+'"><b>'+esc(g.homeFull||g.home)+'</b>'+hl+'</div>'+st+'</article>'}).join(''):'<div class="empty-feed nhl-empty">No NHL games in the next 24 hours.</div>';
       const conf=nhlModeIndex%2?'west':'east',rows=nhlData.standings?.[conf]||[],label=conf==='east'?'Eastern':'Western',divs=conf==='east'?[{code:'A',name:'Atlantic'},{code:'M',name:'Metropolitan'}]:[{code:'C',name:'Central'},{code:'P',name:'Pacific'}];
-      $('#table-heading').textContent=label+' Conference';$('.table-topline span').textContent=divs.map(d=>d.name.toUpperCase()).join(' + ');$('#table-disclaimer').textContent='Full division standings · Anaheim Ducks highlighted';$('#table-wrap').className='table-wrap nhl-table-wrap nhl-division-grid';
+      $('#right-kicker').textContent='CONFERENCE · DIVISIONS';$('#table-heading').textContent=label+' Conference';$('.table-topline span').textContent=divs.map(d=>d.name.toUpperCase()).join(' + ');$('#table-disclaimer').textContent='Full division standings · Anaheim Ducks highlighted';$('#table-wrap').className='table-wrap nhl-table-wrap nhl-division-grid';
       $('#table-wrap').innerHTML=rows.length?divs.map(d=>{const members=new Set(NHL_DIVISION_TEAMS[d.code]||[]),teams=rows.filter(t=>(t.divisionAbbrev||'').toUpperCase()===d.code||(!t.divisionAbbrev&&members.has(t.abbrev))).sort((a,b)=>Number(a.divisionRank||999)-Number(b.divisionRank||999));return '<section class="nhl-division-card"><h4 class="nhl-division-title">'+d.name+' Division</h4><table class="nhl-table"><thead><tr><th>#</th><th>TEAM</th><th>GP</th><th>W</th><th>L</th><th>OT</th><th>PTS</th></tr></thead><tbody>'+teams.map((t,i)=>{const duck=t.abbrev==='ANA'||/anaheim ducks/i.test(t.name),logo=nhlImage(t.logo,t.name+' logo','nhl-standings-logo');return '<tr class="'+(duck?'nhl-ducks':'')+'"><td>'+esc(t.divisionRank||i+1)+'</td><td class="nhl-team-name">'+logo+'<span>'+esc(t.name)+'</span></td><td>'+esc(t.gamesPlayed)+'</td><td>'+esc(t.wins)+'</td><td>'+esc(t.losses)+'</td><td>'+esc(t.otLosses)+'</td><td><strong>'+esc(t.points)+'</strong></td></tr>'}).join('')+'</tbody></table></section>'}).join(''):'<div class="empty-feed">NHL standings are temporarily unavailable.</div>'
     }
     function renderAaa(){aaaSlides=showCards(aaaData);aaaModeIndex=aaaSlides.length?aaaModeIndex%aaaSlides.length:0;renderShow(aaaData,'AAA',aaaSlides,{get value(){return aaaPage},set value(v){aaaPage=v}})}
@@ -326,7 +326,7 @@
       if(nhlView){renderNhl();return}if(wweView){renderWwe();return}if(aaaView){renderAaa();return}
       $('.score-list').className='score-list';if(!league)return;
       $('#league-tag').innerHTML=crest(league.emblem,league.name)+'<span>'+esc(league.name)+'</span>';
-      $('.score-title h3').textContent='Fixtures, scores & results';$('#table-heading').textContent=league.isCup?league.name+' groups & stages':league.name+' table';$('.table-topline span').textContent='FULL TABLE';$('#table-disclaimer').textContent='Standings · form uses the latest completed results';$('#table-wrap').className='table-wrap';renderScores();renderTable()
+      $('.score-title h3').textContent='Fixtures, scores & results';$('#table-heading').textContent=league.isCup?league.name+' groups & stages':league.name+' table';$('.table-topline span').textContent='FULL TABLE';$('#table-disclaimer').textContent='Standings · form uses the latest completed results';$('#right-kicker').textContent=league.isCup?'GROUPS & STAGES':'LEAGUE TABLE';$('#table-wrap').className='table-wrap';renderScores();renderTable()
     }
     function currentCompetition(){return nhlView?'nhl':wweView?'wwe':aaaView?'aaa':currentLeague}
     function showCompetitionTransition(){
