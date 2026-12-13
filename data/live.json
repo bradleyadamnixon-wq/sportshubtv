@@ -1,11 +1,12 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T13:25:53Z",
+  "updatedAt": "2026-12-13T13:38:20Z",
   "tablesUpdatedAt": "2026-12-13T13:25:53Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
-  "logosLicensed": false,
+  "logosEnabled": true,
+  "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "BBC Sport",
   "news": [
     {
@@ -101,16 +102,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
-      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 20:33:13 GMT",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
       "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
@@ -155,6 +146,16 @@
       "summary": "With Man City v Chelsea, Liverpool v Leeds, Ipswich v Newcastle and Fulham v Brentford",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 12 Dec 2026 23:30:45 GMT",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
+      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 20:33:13 GMT",
       "time": "LATEST",
       "source": "BBC Sport"
     },
@@ -1061,11 +1062,11 @@
         [
           "GRO",
           "Groningen",
-          null,
+          0,
           "FEY",
           "Feyenoord",
-          null,
-          "KO 13:30",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/677.png",
           "https://crests.football-data.org/675.png"
@@ -1073,11 +1074,11 @@
         [
           "WII",
           "Willem II",
-          null,
+          0,
           "ADO",
           "Den Haag",
-          null,
-          "KO 13:30",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/672.png",
           "https://crests.football-data.org/680.png"
@@ -1803,7 +1804,7 @@
           "ROM",
           "Roma",
           1,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/110.png",
           "https://crests.football-data.org/100.png"
@@ -2075,7 +2076,7 @@
         [
           "ATL",
           "Atleti",
-          0,
+          1,
           "VAL",
           "Valencia",
           1,
@@ -2584,5 +2585,5 @@
       "table": []
     }
   },
-  "newsUpdatedAt": "2026-12-13T13:25:54Z"
+  "newsUpdatedAt": "2026-12-13T13:38:21Z"
 }
