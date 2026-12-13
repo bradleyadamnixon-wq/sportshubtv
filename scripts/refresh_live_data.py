@@ -165,9 +165,11 @@ def main() -> int:
 
     now = datetime.now(UK)
     day = now.date().isoformat()
-    # A ten-day window supplies today's results or the next full matchday when today is quiet.
-    window_end = (now + timedelta(days=9)).date().isoformat()
-    matches_payload = api_get("/matches", token, {"dateFrom": day, "dateTo": window_end})
+    yesterday = (now.date() - timedelta(days=1)).isoformat()
+    # Yesterday’s finished scores support the news panel when a league has no fresh headlines.
+    # Keep the total inclusive request window at ten days for football-data.org.
+    window_end = (now + timedelta(days=8)).date().isoformat()
+    matches_payload = api_get("/matches", token, {"dateFrom": yesterday, "dateTo": window_end})
     competitions_payload = api_get("/competitions", token)
     competition_meta = {item.get("code"): item for item in competitions_payload.get("competitions", [])}
     matches_by_code: dict[str, list[tuple[object, dict]]] = {code: [] for _, code, _, _ in COMPETITIONS}
@@ -182,8 +184,15 @@ def main() -> int:
             continue
         matches_by_code[code].append((match_day, match))
 
+    previous_day = now.date() - timedelta(days=1)
+    recent_by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
+    for code, matches in matches_by_code.items():
+        yesterday_finished = [match for match_day, match in matches
+                              if match_day == previous_day and match.get("status") == "FINISHED"]
+        yesterday_finished.sort(key=lambda match: match.get("utcDate", ""), reverse=True)
+        recent_by_code[code] = [match_row(match) for match in yesterday_finished]
+
     # Keep one matchday per competition so a full Championship round fits on TV.
-    by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
     for code, matches in matches_by_code.items():
         today_matches = [match for match_day, match in matches if match_day == now.date()]
         if today_matches:
@@ -202,6 +211,7 @@ def main() -> int:
             "name": name,
             "emblem": competition.get("emblem") or old.get("emblem") or "",
             "scores": by_code.get(code, []),
+            "recentResults": recent_by_code.get(code, []),
         }
         if is_cup:
             entry["table"] = []
