@@ -367,67 +367,102 @@ def refresh_champions() -> list[dict]:
     return [row for row in rows if row]
 
 
-AAA_CHAMPIONS_URL = "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide"
+AAA_CHAMPIONSHIP_PAGES = (
+    ("AAA Mega Championship", "AAA_Mega_Championship"),
+    ("AAA Reina de Reinas Championship", "AAA_Reina_de_Reinas_Championship"),
+    ("AAA Latin American Championship", "AAA_Latin_American_Championship"),
+    ("AAA World Cruiserweight Championship", "AAA_World_Cruiserweight_Championship"),
+    ("AAA World Tag Team Championship", "AAA_World_Tag_Team_Championship"),
+    ("AAA World Mixed Tag Team Championship", "AAA_World_Mixed_Tag_Team_Championship"),
+    ("AAA World Trios Championship", "AAA_World_Trios_Championship"),
+)
+AAA_FALLBACK_HOLDERS = {
+    "AAA Mega Championship": "El Grande Americano",
+    "AAA Reina de Reinas Championship": "La Catalina",
+    "AAA Latin American Championship": "La Parka",
+    "AAA World Cruiserweight Championship": "Rey Fénix",
+    "AAA World Tag Team Championship": "The Wagner Brothers (El Hijo de Dr. Wagner Jr. and Galeno)",
+    "AAA World Mixed Tag Team Championship": "Big Mami and Niño Hamburguesa",
+    "AAA World Trios Championship": "Los Perros del Mal (Daga, Angel, and Berto)",
+}
 
 
-class WikiChampionTables(HTMLParser):
+class WikiInfoboxRows(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
-        self.in_table = False
+        self.in_row = False
         self.in_cell = False
-        self.current_cell: list[str] = []
-        self.current_row: list[str] = []
+        self.cell: list[str] = []
+        self.row: list[str] = []
         self.rows: list[list[str]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        values = dict(attrs)
-        if tag == "table":
-            self.in_table = "wikitable" in (values.get("class") or "")
-        elif self.in_table and tag in {"td", "th"}:
+        if tag == "tr":
+            self.in_row = True
+            self.row = []
+        elif self.in_row and tag in {"th", "td"}:
             self.in_cell = True
-            self.current_cell = []
+            self.cell = []
         elif self.in_cell and tag == "br":
-            self.current_cell.append(" / ")
+            self.cell.append(" / ")
+        elif self.in_cell and tag == "img":
+            alt = dict(attrs).get("alt") or ""
+            if alt:
+                self.cell.append(alt)
 
     def handle_data(self, data: str) -> None:
         if self.in_cell:
-            self.current_cell.append(data)
+            self.cell.append(data)
 
     def handle_endtag(self, tag: str) -> None:
-        if self.in_table and tag in {"td", "th"} and self.in_cell:
-            self.current_row.append(plain("".join(self.current_cell)))
-            self.current_cell = []
+        if tag in {"th", "td"} and self.in_cell:
+            self.row.append(plain("".join(self.cell)))
+            self.cell = []
             self.in_cell = False
-        elif self.in_table and tag == "tr":
-            if self.current_row:
-                self.rows.append(self.current_row)
-            self.current_row = []
-        elif tag == "table":
-            self.in_table = False
+        elif tag == "tr" and self.in_row:
+            if self.row:
+                self.rows.append(self.row)
+            self.row = []
+            self.in_row = False
+
+
+def fetch_aaa_champion(item: tuple[str, str]) -> dict | None:
+    title, slug = item
+    url = "https://en.wikipedia.org/wiki/" + slug
+    try:
+        document = get(url, "text/html,application/xhtml+xml").decode("utf-8", errors="replace")
+    except (HTTPError, URLError, TimeoutError) as exc:
+        print(f"AAA title page unavailable ({title}): {exc}", file=sys.stderr)
+        return None
+    parser = WikiInfoboxRows()
+    parser.feed(document)
+    holder = ""
+    for row in parser.rows:
+        if len(row) >= 2 and re.search(r"current champion", row[0], re.I):
+            holder = row[1].strip(" :-")
+            break
+    if not holder:
+        print(f"AAA title holder not parsed ({title}); retaining known holder if available.", file=sys.stderr)
+        return None
+    metadata = MetaTags()
+    metadata.feed(document)
+    return {"title": title, "name": holder, "url": url, "image": metadata.values.get("og:image") or ""}
 
 
 def fetch_aaa_champions() -> list[dict]:
-    try:
-        parser = WikiChampionTables()
-        parser.feed(get(AAA_CHAMPIONS_URL, "text/html,application/xhtml+xml").decode("utf-8", errors="replace"))
-    except (HTTPError, URLError, TimeoutError) as exc:
-        print(f"AAA title list unavailable: {exc}", file=sys.stderr)
-        return []
-    rows: list[dict] = []
-    for row in parser.rows:
-        if len(row) < 2:
-            continue
-        title, holder = row[0].strip(), row[1].strip()
-        if not title or not holder or title.casefold() in {"championship", "title"}:
-            continue
-        if not re.search(r"\b(AAA|Reina de Reinas|Mega|Latin American|Cruiserweight|Mixed Tag|Tag Team|Trios)\b", title, re.I):
-            continue
-        rows.append({"title": title, "name": holder, "url": AAA_CHAMPIONS_URL, "image": ""})
-    unique: dict[str, dict] = {}
-    for row in rows:
-        unique[row["title"].casefold()] = row
-    return list(unique.values())
-
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=7) as pool:
+        rows = list(pool.map(fetch_aaa_champion, AAA_CHAMPIONSHIP_PAGES))
+    found = {row["title"]: row for row in rows if row}
+    for title, slug in AAA_CHAMPIONSHIP_PAGES:
+        if title not in found:
+            found[title] = {
+                "title": title,
+                "name": AAA_FALLBACK_HOLDERS[title],
+                "url": "https://en.wikipedia.org/wiki/" + slug,
+                "image": "",
+            }
+    return [found[title] for title, _ in AAA_CHAMPIONSHIP_PAGES]
 
 def main() -> int:
     try:
@@ -476,7 +511,7 @@ def main() -> int:
             "logo": next((event["leagueBadge"] for event in aaa_events + aaa_results if event.get("leagueBadge")), old_aaa.get("logo", "")),
             "events": aaa_events[:12], "results": aaa_results[:12],
             "champions": aaa_champions,
-            "championsSource": "Wikipedia · current AAA title list",
+            "championsSource": "Wikipedia current title pages",
             "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         })
         payload["aaa"] = aaa
