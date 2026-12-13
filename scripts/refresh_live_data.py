@@ -195,7 +195,7 @@ def main() -> int:
         last_table_dt = datetime.fromisoformat(last_table.replace("Z", "+00:00")) if last_table else None
     except (ValueError, AttributeError):
         last_table_dt = None
-    refresh_tables = not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3)
+    refresh_tables = (not last_table_dt or datetime.now(timezone.utc) - last_table_dt >= timedelta(hours=3) or previous.get("formsSchemaVersion") != 1)
     if refresh_tables:
         form_from = (now - timedelta(days=45)).date().isoformat()
         recent_payload = api_get("/matches", token, {"dateFrom": form_from, "dateTo": day})
@@ -217,6 +217,7 @@ def main() -> int:
         "status": "live",
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "tablesUpdatedAt": tables_updated_at,
+        "formsSchemaVersion": 1,
         "scoreSource": "football-data.org",
         "scoreDelay": "delayed",
         "logosLicensed": False,
