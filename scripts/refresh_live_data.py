@@ -337,7 +337,8 @@ def main() -> int:
         yesterday_finished.sort(key=lambda match: match.get("utcDate", ""), reverse=True)
         recent_by_code[code] = [match_row(match) for match in yesterday_finished]
 
-    # Keep one matchday per competition so a full Championship round fits on TV.
+    # Show today's programme. If the next matchday begins Friday, include the
+    # remaining weekend too, so the quiet midweek screen can preview Fri-Sun.
     by_code: dict[str, list] = {code: [] for _, code, _, _ in COMPETITIONS}
     for code, matches in matches_by_code.items():
         today_matches = [match for match_day, match in matches if match_day == now.date()]
@@ -345,7 +346,21 @@ def main() -> int:
             selected_matches = today_matches
         else:
             future_days = sorted({match_day for match_day, _ in matches if match_day > now.date()})
-            selected_matches = [match for match_day, match in matches if future_days and match_day == future_days[0]]
+            if future_days:
+                first_day = future_days[0]
+                if first_day.weekday() >= 4:
+                    weekend_end = first_day + timedelta(days=6 - first_day.weekday())
+                    selected_matches = [
+                        match for match_day, match in matches
+                        if first_day <= match_day <= weekend_end
+                    ]
+                else:
+                    selected_matches = [
+                        match for match_day, match in matches if match_day == first_day
+                    ]
+            else:
+                selected_matches = []
+        selected_matches.sort(key=lambda match: match.get("utcDate", ""))
         by_code[code] = [match_row(match) for match in selected_matches]
 
     old_leagues = previous.get("leagues") or {}
