@@ -176,8 +176,9 @@
     @media(max-width:760px){.top-right{gap:7px}.settings-toggle{padding:7px 8px;font-size:9px}.detail-scoreboard{gap:7px;padding:12px}.detail-team{flex-direction:column;font-size:12px}.setting-row{grid-template-columns:1fr}.setting-stepper{justify-content:flex-end}.interaction-body{padding:13px}.detail-facts{grid-template-columns:1fr}}
     .demo-badge.aging{border-color:rgba(255,189,103,.75);background:rgba(135,88,31,.25);color:#ffe0b4}
     .demo-badge.stale{border-color:rgba(255,108,99,.8);background:rgba(105,27,27,.3);color:#ffd0cc}
-    @keyframes scorePulse{0%{border-color:var(--brand-accent);background:rgba(255,218,89,.11);box-shadow:0 0 0 1px color-mix(in srgb,var(--brand-accent) 35%,transparent)}35%{border-color:var(--brand-accent);background:rgba(255,218,89,.08);box-shadow:0 0 12px color-mix(in srgb,var(--brand-accent) 18%,transparent)}100%{border-color:var(--brand-line);background:transparent;box-shadow:none}}
-    @keyframes numberFlash{0%{color:var(--brand-accent);text-shadow:0 0 9px color-mix(in srgb,var(--brand-accent) 48%,transparent)}35%{color:var(--brand-accent);text-shadow:0 0 5px color-mix(in srgb,var(--brand-accent) 28%,transparent)}100%{color:inherit;text-shadow:none}}
+    @keyframes scorePulse{0%{border-color:var(--brand-accent);background:rgba(255,218,89,.11);box-shadow:0 0 0 1px rgba(255,220,95,.18)}35%{border-color:var(--brand-accent);background:rgba(255,218,89,.08);box-shadow:0 0 12px rgba(255,220,95,.12)}100%{border-color:var(--brand-line);background:transparent;box-shadow:none}}
+    @keyframes numberFlash{0%{color:var(--brand-accent);text-shadow:0 0 9px rgba(255,220,95,.48)}35%{color:var(--brand-accent);text-shadow:0 0 5px rgba(255,220,95,.28)}100%{color:inherit;text-shadow:none}}
+    @media(prefers-reduced-motion:reduce){.score-row.score-change,.nhl-game-card.score-change,.ticker-match.score-change,.score-number-change{animation:none!important}}
     .score-row.score-change,.nhl-game-card.score-change,.ticker-match.score-change{animation:scorePulse 3.2s ease-out}
     .score-number-change{animation:numberFlash 3.2s ease-out}
     .score-test-buttons{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
