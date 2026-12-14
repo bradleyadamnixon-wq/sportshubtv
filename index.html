@@ -336,7 +336,7 @@
     const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let feedHealth='loading',feedUpdatedAt=null,scoreSnapshot=null;
     const recentlyChangedScores=new Map();
-    let scoreAudioUnlocked=false;
+    let scoreAudioUnlocked=new URLSearchParams(location.search).get('app')==='firetv';
     const scorePlayers={football:$('#score-sfx-football'),hockey:$('#score-sfx-hockey'),wrestling:$('#score-sfx-wrestling')};
     function unlockScoreAudio(){scoreAudioUnlocked=true}
     function playScoreSound(kind,preview=false){if((!preview&&!settings.scoreSounds)||!scoreAudioUnlocked)return;const audio=scorePlayers[kind]||scorePlayers.football;if(!audio)return;try{Object.values(scorePlayers).forEach(player=>{if(player!==audio)player.pause()});audio.pause();audio.currentTime=0;audio.volume=settings.scoreVolume/100;const playing=audio.play();if(playing&&playing.catch)playing.catch(()=>{})}catch{}}

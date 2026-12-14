@@ -1,0 +1,48 @@
+name: Build Fire TV app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/build-fire-tv-app.yml'
+      - 'index.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Sports Centre
+        uses: actions/checkout@v4
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Install Android SDK Platform
+        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Build APK
+        run: gradle --no-daemon --project-dir android assembleDebug
+      - name: Name APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk SportsCentre-FireTV.apk
+      - name: Publish APK download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view firetv-latest >/dev/null 2>&1; then
+            gh release upload firetv-latest SportsCentre-FireTV.apk --clobber
+          else
+            gh release create firetv-latest SportsCentre-FireTV.apk \
+              --title "Sports Centre for Fire TV" \
+              --notes "Installable Fire TV app for the live Sports Centre dashboard. Requires an internet connection."
+          fi
