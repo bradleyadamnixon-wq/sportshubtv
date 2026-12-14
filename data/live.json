@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-14T09:24:05Z",
+  "updatedAt": "2026-12-14T09:44:08Z",
   "tablesUpdatedAt": "2026-12-14T09:24:05Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
@@ -9,6 +9,46 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Arsenal director Berta: ‘I was contacted by Serie A clubs but chose Premier League’",
+      "summary": "Arsenal sporting director Andrea Berta has revealed that he turned down approaches from Serie A...",
+      "url": "https://football-italia.net/arsenal-director-berta-contacted-by-serie-a/",
+      "publishedAt": "2026-12-14T09:35:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Davide Ancelotti reveals he dropped Lille’s Ethan Mbappé for disciplinary reasons",
+      "summary": "In the wake of the defeat to FC Lorient on Sunday, Davide Ancelotti revealed that he had dropped Ethan Mbappé (19) due to disciplinary reasons. Mbappé has been a regular…",
+      "url": "https://www.getfootballnewsfrance.com/2026/davide-ancelotti-reveals-he-dropped-lilles-ethan-mbappe-for-disciplinary-reasons/",
+      "publishedAt": "2026-12-14T09:35:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man City latest: Maresca faces media ahead of Carabao Cup QF",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-14T09:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Is Johansson already in danger at Motherwell?",
+      "summary": "Problems at both ends of the pitch are making life difficult for Motherwell, with manager Alfred Johansson under increasing scrutiny, writes Amy Canavan.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9ly4k17kpl5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:15:36Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -36,16 +76,6 @@
       "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-14T08:44:40Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Watch: Big wins for Partick & Dunfermline - SPFL round-up",
-      "summary": "All the goals from the Scottish Championship, League One and League Two.",
-      "url": "https://www.bbc.co.uk/sport/videos/cm4gnl60eq43o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T08:12:24Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
@@ -212,16 +242,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
-      "summary": "Sky Sports football writers analyse all of Sunday's Premier League action as Arsenal lift the mood at the Emirates by beating Bournemouth and Manchester United sink deeper into the depths of relegation despair.",
-      "url": "https://www.skysports.com/football/news/11095/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
-      "publishedAt": "2026-12-14T06:09:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
       "summary": "USA beat Jamaica 4-0 in Fort Lauderdale USMNT teenagers score three goals between them Steve Cherundolo wins first match in charge of US The US men put a bow on 2026 by doing what the women’s national team couldn’t with far greater stakes at play: notch a win over Jamaica. Interim coach Steve Cherundolo won his first match at the helm of the team he represented on 87 occasions with an entertaining and effortless 4-0 win over the Reggae Boyz in Fort Lauderdale. As is always the case with this win",
       "url": "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
@@ -256,16 +276,6 @@
       "summary": "Max Allegri did speak in a press conference after refusing to talk to DAZN, giving...",
       "url": "https://football-italia.net/allegri-hasty-napoli-de-bruyne-injury-update/",
       "publishedAt": "2026-12-13T22:50:33Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Allegri furious at media, refuses to answer questions after Napoli 1-1 Milan",
-      "summary": "Max Allegri was so furious at being made to wait for Ruben Amorim to finish...",
-      "url": "https://football-italia.net/allegri-furious-at-media-refuses-questions/",
-      "publishedAt": "2026-12-13T22:26:13Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
@@ -376,16 +386,6 @@
       "summary": "Panos Katseris (25) couldn’t work his way up from the amateur divisions in his native Greece, so he took a path less trodden… much less trodden. From the fifth tier…",
       "url": "https://www.getfootballnewsfrance.com/2026/exclusive-panos-katseris-when-i-arrived-at-lorient-and-saw-the-training-centre-i-believed-that-i-had-come-to-the-best-club-in-the-world-it-was-my-dream/",
       "publishedAt": "2026-12-13T07:15:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
-      "summary": "Ligue 1 McDonald’s, Round 14, 12/12/26 RC Lens capped an excellent week, which included a 4-0 win over Bodo/Glimt in the UEFA Champions League with a professional if unspectacular win…",
-      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-ogc-nice-1-2-lens-didier-digard-makes-winning-return-to-nice-to-cap-impressive-week/",
-      "publishedAt": "2026-12-12T21:49:07Z",
       "time": "LATEST",
       "source": "Get French Football News"
     },
@@ -1414,7 +1414,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-14T09:24:05Z",
+    "updatedAt": "2026-12-14T09:44:08Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1479,7 +1479,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-14T09:24:12Z"
+    "newsUpdatedAt": "2026-12-14T09:44:12Z"
   },
   "leagues": {
     "champions": {
@@ -1808,18 +1808,6 @@
           "https://crests.football-data.org/356.png"
         ],
         [
-          "MIL",
-          "Millwall",
-          null,
-          "CHA",
-          "Charlton",
-          null,
-          "Sat 19 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/384.png",
-          "https://crests.football-data.org/348.png"
-        ],
-        [
           "BIR",
           "Birmingham",
           null,
@@ -1854,6 +1842,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/346.png",
           "https://crests.football-data.org/60.png"
+        ],
+        [
+          "MIL",
+          "Millwall",
+          null,
+          "CHA",
+          "Charlton",
+          null,
+          "Sat 19 · KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/384.png",
+          "https://crests.football-data.org/348.png"
         ],
         [
           "SWA",
@@ -4053,7 +4053,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-14T09:24:12Z",
+  "newsUpdatedAt": "2026-12-14T09:44:12Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4135,7 +4135,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-14T09:24:16Z"
+    "updatedAt": "2026-12-14T09:44:15Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4301,8 +4301,8 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-14T09:24:16Z",
-    "updatedAt": "2026-12-14T09:24:16Z",
+    "championsUpdatedAt": "2026-12-14T09:44:15Z",
+    "updatedAt": "2026-12-14T09:44:15Z",
     "news": [
       {
         "mark": "WWE",
@@ -4337,21 +4337,11 @@
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Stephanie Vaquer: 'I Will Love To Have A Match With Rhea Ripley In Chile And In Australia. I’m Waiting For Mami'",
-        "summary": "Stephanie Vaquer says she wants to face Rhea Ripley in Chile and Australia. WWE recently made a return to Australia for a series of shows. On December 11, fans saw SmackDown taking place in Perth, followed by Wrestlepalooza the next day. The upcoming edition of Monday Night Raw is also scheduled to take place at…",
-        "url": "https://www.fightful.com/wrestling-news/stephanie-vaquer-i-will-love-to-have-a-match-with-rhea-ripley-in-chile-and-in-australia-im-waiting-for-mami",
-        "publishedAt": "2026-12-14T02:40:48Z",
-        "time": "6 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
         "title": "Je'Von Evans Believes He Could Become Youngest-Ever WWE Hall Of Fame Inductee",
         "summary": "Proud of his \"Young OG\" moniker, Je'Von Evans wants to embrace it even more by becoming the youngest-ever Hall of Famer in company history.",
         "url": "https://www.wrestlinginc.com/2344026/wwe-jevon-evans-believes-become-youngest-ever-hall-fame-inductee/",
         "publishedAt": "2026-12-13T21:35:45Z",
-        "time": "11 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4361,7 +4351,7 @@
         "summary": "The Winners & Losers from WrestlePalooza, which are admittedly pretty heavy on Gunther and Finn Balor.",
         "url": "https://www.wrestlinginc.com/2344592/wwe-wrestlepalooza-2026-biggest-winners-losers-opinion-review/",
         "publishedAt": "2026-12-13T21:29:09Z",
-        "time": "11 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4381,7 +4371,7 @@
         "summary": "Following The Rock's latest WWE appearance, Matt and Jeff Hardy have shared their favorite memories of working with Dwayne Johnson.",
         "url": "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock/",
         "publishedAt": "2026-12-13T19:30:00Z",
-        "time": "13 HRS AGO",
+        "time": "14 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4411,7 +4401,7 @@
         "summary": "Wrestling veteran Triple H says that most in-ring performers, including himself during the height of his career, suffer from this psychological condition.",
         "url": "https://www.wrestlinginc.com/2344546/wwe-triple-h-wrestling-condition-body-dysmorphia/",
         "publishedAt": "2026-12-13T17:30:04Z",
-        "time": "15 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4441,7 +4431,7 @@
         "summary": "WWE boss Paul \"Triple H\" Levesque has shared his thoughts on the current state of kayfabe within the pro wrestling business.",
         "url": "https://www.wrestlinginc.com/2343263/wwe-triple-h-death-kayfabe-kids-know-wrestling-isnt-real/",
         "publishedAt": "2026-12-13T15:30:00Z",
-        "time": "17 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4451,7 +4441,7 @@
         "summary": "Jade Cargill has joined the chorus of voices speaking out against the expectation that women should retire from pro wrestling at a younger age than men.",
         "url": "https://www.wrestlinginc.com/2343012/wwe-jade-cargill-explains-fight-double-standard-women-wrestling/",
         "publishedAt": "2026-12-13T13:30:00Z",
-        "time": "19 HRS AGO",
+        "time": "20 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
