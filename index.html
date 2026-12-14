@@ -181,6 +181,21 @@
     .score-number-change{animation:numberFlash 6s ease-out}
     .football-score-list.weekend-fixtures .score-row{grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr) 126px}
     @media(max-width:760px){.football-score-list.weekend-fixtures .score-row{grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr) 112px}}
+    .score-preview{margin-top:12px;padding:12px;border:1px solid var(--brand-accent);border-radius:12px;background:rgba(8,18,12,.82)}
+    .score-preview[hidden]{display:none!important}
+    .score-preview-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--brand-accent);font-size:9px;font-weight:1000;letter-spacing:.1em;text-transform:uppercase}
+    .score-preview-note{margin:6px 0 11px;color:var(--muted);font-size:10px;line-height:1.4}
+    .score-preview-card{position:relative;margin:8px 0 12px;padding-top:11px}
+    .score-preview-card::before{content:"TEST PREVIEW";position:absolute;z-index:2;top:-8px;left:10px;padding:3px 6px;border-radius:5px;background:#f1d46d;color:#1a2413;font-size:8px;font-weight:1000;letter-spacing:.08em}
+    .score-preview .score-row{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr) 52px;min-height:50px;padding:8px}
+    .score-preview .score-team{font-size:10px;gap:5px}
+    .score-preview .team-abbr{width:22px;height:22px}
+    .score-preview-wire{display:flex;align-items:center;gap:8px;min-height:50px;overflow:hidden;border-radius:9px;background:rgba(168,242,119,.22)}
+    .score-preview-wire-label{flex:0 0 auto;padding-left:10px;color:#dfff78;font-size:8px;font-weight:1000;letter-spacing:.07em}
+    .score-preview .ticker-group{height:auto;min-height:48px;flex-wrap:wrap;gap:8px;padding:4px 10px;border:0;white-space:normal}
+    .score-preview .ticker-results{flex-wrap:wrap;gap:4px}
+    .score-preview .ticker-match{min-height:31px;padding:0 7px;font-size:9px}
+    .score-preview .ticker-team b{font-size:9px}
   </style>
 </head>
 <body>
@@ -233,6 +248,8 @@
             <div class="setting-row"><div class="setting-label">Data refresh<span class="setting-hint">How often Sports Centre checks for updated scores</span></div><div class="setting-stepper"><button type="button" data-setting="refreshMinutes" data-step="-1" aria-label="Refresh data more often">−</button><strong class="setting-value" id="setting-refreshMinutes">5 min</strong><button type="button" data-setting="refreshMinutes" data-step="1" aria-label="Refresh data less often">+</button></div></div>
             <div class="setting-row"><div class="setting-label">Lo-fi volume<span class="setting-hint">Applies when music is switched on</span></div><div class="setting-stepper"><button type="button" data-setting="musicVolume" data-step="-1" aria-label="Lower music volume">−</button><strong class="setting-value" id="setting-musicVolume">18%</strong><button type="button" data-setting="musicVolume" data-step="1" aria-label="Raise music volume">+</button></div></div>
           </div>
+          <div class="setting-row"><div class="setting-label">Score change preview<span class="setting-hint">See the score flash and Newswire highlight. Sample only; live data stays untouched.</span></div><button class="settings-reset" id="preview-score-change" type="button">SHOW PREVIEW</button></div>
+          <section class="score-preview" id="score-preview" hidden tabindex="-1" aria-label="Score change preview"></section>
           <div class="settings-foot"><span>Use the TV remote arrows and select</span><button class="settings-reset" id="reset-settings" type="button">RESET DEFAULTS</button></div>
         </div>
       </div>
@@ -533,6 +550,23 @@
     $('#open-settings').onclick=openSettings;$('#close-settings').onclick=closeSettings;$('#settings-modal').onclick=e=>{if(e.target.id==='settings-modal')closeSettings()};
     $('#settings-modal').addEventListener('click',e=>{const button=e.target.closest('[data-setting]');if(!button)return;const key=button.dataset.setting,step=Number(button.dataset.step);if(key==='autoRotate')settings.autoRotate=!settings.autoRotate;else{const choices=key==='rotationSeconds'?[12,20,30]:key==='refreshMinutes'?[5,10,15]:[10,18,25],current=choices.indexOf(settings[key]);settings[key]=choices[(current+step+choices.length)%choices.length]}saveSettings();paintSettings();startConfiguredTimers()});
     $('#reset-settings').onclick=()=>{settings.autoRotate=true;settings.rotationSeconds=20;settings.refreshMinutes=5;settings.musicVolume=18;saveSettings();paintSettings();startConfiguredTimers()};
+    $('#preview-score-change').onclick=()=>{
+      const league=leagues.find(item=>(data[item.id]?.scores||[]).length)||leagues.find(item=>item.id==='premier')||leagues[0];
+      const match=(data[league?.id]?.scores||[])[0]||null;
+      const home=match?.[1]||'Arsenal',away=match?.[4]||'Bournemouth';
+      const homeCode=match?.[0]||teamCode(home),awayCode=match?.[3]||teamCode(away);
+      const homeLogo=match?.[8]||'',awayLogo=match?.[9]||'';
+      const compBadge=crest(league?.emblem,league?.name)||'<b class="ticker-team-fallback">'+esc(league?.short||'PL')+'</b>';
+      const homeBadge=crest(homeLogo,home)||'<b class="team-abbr">'+esc(homeCode)+'</b>';
+      const awayBadge=crest(awayLogo,away)||'<b class="team-abbr">'+esc(awayCode)+'</b>';
+      const oldHome=match?.[2]==null?0:Number(match[2]),oldAway=match?.[5]==null?0:Number(match[5]);
+      const afterHome=(Number.isFinite(oldHome)?oldHome:0)+1,afterAway=Number.isFinite(oldAway)?oldAway:0;
+      const before=match?.[2]==null?'– : –':oldHome+' : '+oldAway,after=afterHome+' : '+afterAway;
+      const preview=$('#score-preview');
+      preview.innerHTML='<div class="score-preview-heading"><span>SCORE CHANGE PREVIEW · '+esc(league?.name||'Football')+'</span><span>TEST ONLY</span></div><p class="score-preview-note">Sample: '+esc(before)+' → '+esc(after)+'. This is a visual demo and does not alter match data.</p><article class="score-row score-change score-preview-card"><div class="score-team home"><span class="team-name">'+homeBadge+esc(home)+'</span><span class="team-abbr">'+esc(homeCode)+'</span></div><div class="score-center score-number-change">'+afterHome+'<span>:</span>'+afterAway+'</div><div class="score-team away"><span class="team-abbr">'+esc(awayCode)+'</span><span class="team-name">'+esc(away)+awayBadge+'</span></div><div class="score-status upcoming">PREVIEW</div></article><div class="score-preview-wire"><span class="score-preview-wire-label">NEWSWIRE</span><span class="ticker-group"><span class="ticker-comp-heading">'+compBadge+'<strong>'+esc(league?.name||'Football')+'</strong></span><span class="ticker-results"><span class="ticker-match score-change"><span class="ticker-team">'+(homeLogo?crest(homeLogo,home):'')+'<b>'+esc(home)+'</b></span><strong class="ticker-match-score score-number-change">'+afterHome+'–'+afterAway+'</strong><span class="ticker-team"><b>'+esc(away)+'</b>'+(awayLogo?crest(awayLogo,away):'')+'</span><span class="ticker-match-status">TEST</span></span></span></span></div>';
+      preview.hidden=false;preview.focus()
+    };
+
     function openInteractionModal(id){const modal=$('#'+id);modal.classList.add('open');modal.setAttribute('aria-hidden','false')}
     function closeMatchDetail(){const modal=$('#match-modal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true');if(returnFocus?.isConnected)returnFocus.focus();startConfiguredTimers()}
     $('#close-match').onclick=closeMatchDetail;$('#match-modal').onclick=e=>{if(e.target.id==='match-modal')closeMatchDetail()};
