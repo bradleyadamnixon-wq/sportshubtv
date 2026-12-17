@@ -1,14 +1,114 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-17T02:30:44Z",
-  "tablesUpdatedAt": "2026-12-17T02:30:43Z",
+  "updatedAt": "2026-12-17T08:49:05Z",
+  "tablesUpdatedAt": "2026-12-17T08:49:05Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T08:43:19Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-17T08:27:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Ipswich latest: O'Neil future in doubt ahead of crucial week",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "publishedAt": "2026-12-17T08:16:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T08:14:46Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "summary": "Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls are collected and the rest thrashed towards an empty net. It is a relaxed atmosphere after an intense session amid preparations for arguably the biggest game in the club’s history. Arsenal",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton",
+      "publishedAt": "2026-12-17T08:00:08Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+      "summary": "Greece striker has overcome disciplinary issues to help side to third in the Premier League – and on Thursday he takes on his boyhood club’s bitter rivals Panathinaikos Adapting to life in a new country is never easy, especially when you are a teenage striker who has arrived in the Premier League with the expectation of a nation on your shoulders. Charalampos Kostoulas is the first to admit it has been a steep learning curve since he joined Brighton for an initial £30m last summer. “Many things ",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+      "publishedAt": "2026-12-17T08:00:07Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T07:59:07Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-17T07:40:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
+      "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T07:32:19Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Everton latest: Carabao Cup is Toffees' best chance to end unwanted record",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "publishedAt": "2026-12-17T07:20:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -18,76 +118,6 @@
       "publishedAt": "2026-12-17T01:29:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Why Arsenal & Man City enter play-offs without fear",
-      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T00:20:59Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T23:56:54Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Earps saves FIVE penalties after London City return",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-      "publishedAt": "2026-12-16T23:42:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T23:24:15Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Barca suffer Bayern defeat for first time since 2025 WCL final",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-      "publishedAt": "2026-12-16T23:15:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "The Premier League’s best signings from the Primeira Liga - Football Today",
-      "summary": "The Premier League’s best signings from the Primeira Liga Football Today",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1ZaODFtWmtJMXl4OXZxMzk0SFpPNW5PMS1WRzV1aWM1Y3NBSy1YNU1QSXhzdEZwVFdrazBOQUh1RzExblBKN29STGJ1ZEtYRERyeDlzenQtSTA4c3lobndWR1FIUV9sdm9LM3YtMzB1OXRLckxvbjFKX3RQX3F2SGIxZDNGWFpZWFFhV3FIWHZKQTh0cTc5SjB3?oc=5",
-      "publishedAt": "2026-12-16T23:13:48Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-      "url": "https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-      "publishedAt": "2026-12-16T23:11:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -102,12 +132,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Papers: Man Utd make Dortmund defender prime January target",
-      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
-      "url": "https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
+      "title": "The Premier League’s best signings from the Primeira Liga - Yahoo",
+      "summary": "The Premier League’s best signings from the Primeira Liga Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmtmcVNzYnNsd0JyaTI4a2JoSGFFbE15Q3RHQUpjWWxOb1lUako5U2RuM25LTWo2OU40T2tjc3VyZVNLY2tiS2dGM290ZTZxWXlMNE81Z0g0bV9BLXgzLUhqV3M2d1JzTkZvYUMtQi1xUExyTl9BQWJGWUxxbk9IUXdUZUdoM01JNG9NekdB?oc=5",
       "publishedAt": "2026-12-16T23:00:00Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -153,7 +183,7 @@
       "mark": "NEWS",
       "category": "Football news",
       "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their previous five matches combined to deny Bournemouth a plac",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their previous five matches combined to deny Bournemouth a place",
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "publishedAt": "2026-12-16T21:58:46Z",
       "time": "LATEST",
@@ -162,12 +192,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "summary": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the Palace manager described as the “horrendous” prospec",
-      "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "publishedAt": "2026-12-16T21:41:46Z",
+      "title": "Interim-led Feyenoord take step back to confidence with cup victory over third-tier Veenendaal",
+      "summary": "Despite still reeling in the wake of Giovanni van Bronckhorst's mutual exit, Feyenoord finally returned to winning ways in the KNVB Beker.",
+      "url": "https://getfootballnewsbene.com/interim-led-feyenoord-take-step-back-to-confidence-with-cup-victory-over-third-tier-veenendaal/",
+      "publishedAt": "2026-12-16T21:06:32Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -178,26 +208,6 @@
       "publishedAt": "2026-12-16T20:17:38Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
-      "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no Salt Bae to defile the party , no Lionel Messi to crown a lifetime’s work . Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their h",
-      "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
-      "publishedAt": "2026-12-16T20:00:11Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-      "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T19:54:15Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
@@ -238,6 +248,26 @@
       "publishedAt": "2026-12-16T13:39:44Z",
       "time": "LATEST",
       "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Benfica - FC Famalicão Live - Primeira Liga: Football Scores & Highlights - 23/04/2022 - TNT Sports",
+      "summary": "Benfica - FC Famalicão Live - Primeira Liga: Football Scores & Highlights - 23/04/2022 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQThhWldoUmE1eGpENXd5Z0FJd2ZGa2xvRHcyRHpsY3phZmhCQ1Fha0x5dzIwOFBKeGZfcUVnWEN5cGVyM1Zhcy1zWTBMM1BLYm9kazJHZ0pkUXFWZWpvYUlJNFc1eWNBZkNpZGJ0UEpwT2NzZ1M0d3k1aFc4akI4QlVjWEE0aTcyaVFNcHoxME9zTkdZZ0UyV3ozN1RXdHNt?oc=5",
+      "publishedAt": "2026-12-16T12:10:30Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Former Schalke 04 striker arrested over gambling charges following release from KV Mechelen",
+      "summary": "Former Schalke 04 and Fortuna Düsseldorf striker Benito Raman is in big trouble. As reported by HLN, the striker is facing the prospect of a huge fine and time in…",
+      "url": "https://getfootballnewsbene.com/former-schalke-04-striker-arrested-over-gambling-charges-following-release-from-kv-mechelen/",
+      "publishedAt": "2026-12-16T11:29:41Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -332,16 +362,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "FC Porto - SC Braga Line-up: Primeira Liga Football - TNT Sports",
-      "summary": "FC Porto - SC Braga Line-up: Primeira Liga Football TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3hwS1RNUE5OVS1jcm5YMjBJSXFFdl9KUnEwSW4tUk14Wi1ESXlVcW9pc3lCRGJBQzNnVW1rRnJRaXQyZmVFQUNhaURhYS0tWjJlcDJ3bVFveFRPb3pOSU9NUkkxVTRkQ2VVNGpEdnZlcG80UWNSOFBIVUZlNGotQnc2X05GQWY0MGE3NmZGLS1xWURRXzhYVFNBek5POEVZdHdPVlAyNXI5Mms?oc=5",
-      "publishedAt": "2026-12-15T22:58:08Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Why Liverpool and Iraola must restore Anfield fear factor",
       "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
@@ -378,6 +398,16 @@
       "publishedAt": "2026-12-15T12:08:58Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Van Bronckhorst quits as Feyenoord boss amidst 11-game winless run",
+      "summary": "Giovanni van Bronckhorst has resigned as Feyenoord manager, official media channels at the Rotterdam club have revealed.",
+      "url": "https://getfootballnewsbene.com/van-bronckhorst-quits-feyenoord-manager-post-amid-11-game-winless-run/",
+      "publishedAt": "2026-12-15T11:41:27Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -428,6 +458,16 @@
       "publishedAt": "2026-12-14T16:08:18Z",
       "time": "LATEST",
       "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Who should Sunderland look at if they go shopping in the Belgian Pro League again?",
+      "summary": "The January transfer window is just around the corner, and over in the Premier League, Sunderland are struggling to manage both European and domestic football. They have won just one…",
+      "url": "https://getfootballnewsbene.com/who-should-sunderland-look-at-if-they-go-shopping-in-the-belgian-pro-league-again/",
+      "publishedAt": "2026-12-14T15:14:43Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -501,14 +541,14 @@
         "awayFull": "Rangers",
         "awayAbbrev": "NYR",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "awayScore": 0,
+        "awayScore": 2,
         "home": "Flyers",
         "homeFull": "Flyers",
         "homeAbbrev": "PHI",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P3 · 19:06",
-        "gameState": "LIVE",
+        "homeScore": 4,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/nyr-vs-phi/2026/12/16/2026020547"
       },
       {
@@ -519,14 +559,14 @@
         "awayFull": "Islanders",
         "awayAbbrev": "NYI",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "awayScore": 1,
+        "awayScore": 3,
         "home": "Avalanche",
         "homeFull": "Avalanche",
         "homeAbbrev": "COL",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "homeScore": 0,
-        "status": "LIVE · P1 · 07:17",
-        "gameState": "LIVE",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/nyi-vs-col/2026/12/16/2026020548"
       },
       {
@@ -537,14 +577,14 @@
         "awayFull": "Canucks",
         "awayAbbrev": "VAN",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "awayScore": 0,
+        "awayScore": 2,
         "home": "Ducks",
         "homeFull": "Ducks",
         "homeAbbrev": "ANA",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "homeScore": 1,
-        "status": "LIVE · P1 · 11:16",
-        "gameState": "LIVE",
+        "homeScore": 4,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/van-vs-ana/2026/12/16/2026020549"
       },
       {
@@ -555,14 +595,14 @@
         "awayFull": "Sharks",
         "awayAbbrev": "SJS",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "awayScore": null,
+        "awayScore": 4,
         "home": "Golden Knights",
         "homeFull": "Golden Knights",
         "homeAbbrev": "VGK",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "homeScore": null,
-        "status": "Thu · 03:00",
-        "gameState": "PRE",
+        "homeScore": 3,
+        "status": "FINAL / SO",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/sjs-vs-vgk/2026/12/16/2026020550"
       },
       {
@@ -1032,11 +1072,27 @@
           "divisionName": "Metropolitan",
           "divisionRank": 3,
           "conferenceRank": 8,
-          "gamesPlayed": 34,
+          "gamesPlayed": 35,
           "wins": 18,
-          "losses": 14,
+          "losses": 15,
           "otLosses": 2,
           "points": 38,
+          "streakCode": "L",
+          "streakCount": 1
+        },
+        {
+          "name": "Buffalo Sabres",
+          "abbrev": "BUF",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 6,
+          "conferenceRank": 9,
+          "gamesPlayed": 34,
+          "wins": 16,
+          "losses": 13,
+          "otLosses": 5,
+          "points": 37,
           "streakCode": "W",
           "streakCount": 3
         },
@@ -1047,30 +1103,14 @@
           "divisionAbbrev": "M",
           "divisionName": "Metropolitan",
           "divisionRank": 4,
-          "conferenceRank": 9,
-          "gamesPlayed": 33,
-          "wins": 15,
-          "losses": 11,
-          "otLosses": 7,
-          "points": 37,
-          "streakCode": "W",
-          "streakCount": 1
-        },
-        {
-          "name": "Buffalo Sabres",
-          "abbrev": "BUF",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-          "divisionAbbrev": "A",
-          "divisionName": "Atlantic",
-          "divisionRank": 6,
           "conferenceRank": 10,
           "gamesPlayed": 34,
-          "wins": 16,
-          "losses": 13,
-          "otLosses": 5,
+          "wins": 15,
+          "losses": 12,
+          "otLosses": 7,
           "points": 37,
-          "streakCode": "W",
-          "streakCount": 3
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "Washington Capitals",
@@ -1089,13 +1129,29 @@
           "streakCount": 5
         },
         {
+          "name": "Philadelphia Flyers",
+          "abbrev": "PHI",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 6,
+          "conferenceRank": 12,
+          "gamesPlayed": 36,
+          "wins": 13,
+          "losses": 17,
+          "otLosses": 6,
+          "points": 32,
+          "streakCode": "W",
+          "streakCount": 3
+        },
+        {
           "name": "Pittsburgh Penguins",
           "abbrev": "PIT",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
           "divisionAbbrev": "M",
           "divisionName": "Metropolitan",
-          "divisionRank": 6,
-          "conferenceRank": 12,
+          "divisionRank": 7,
+          "conferenceRank": 13,
           "gamesPlayed": 34,
           "wins": 14,
           "losses": 18,
@@ -1111,7 +1167,7 @@
           "divisionAbbrev": "A",
           "divisionName": "Atlantic",
           "divisionRank": 7,
-          "conferenceRank": 13,
+          "conferenceRank": 14,
           "gamesPlayed": 35,
           "wins": 12,
           "losses": 17,
@@ -1119,22 +1175,6 @@
           "points": 30,
           "streakCode": "OT",
           "streakCount": 1
-        },
-        {
-          "name": "Philadelphia Flyers",
-          "abbrev": "PHI",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-          "divisionAbbrev": "M",
-          "divisionName": "Metropolitan",
-          "divisionRank": 7,
-          "conferenceRank": 14,
-          "gamesPlayed": 35,
-          "wins": 12,
-          "losses": 17,
-          "otLosses": 6,
-          "points": 30,
-          "streakCode": "W",
-          "streakCount": 2
         },
         {
           "name": "Columbus Blue Jackets",
@@ -1203,36 +1243,36 @@
           "streakCount": 1
         },
         {
-          "name": "Vegas Golden Knights",
-          "abbrev": "VGK",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-          "divisionAbbrev": "P",
-          "divisionName": "Pacific",
-          "divisionRank": 2,
-          "conferenceRank": 3,
-          "gamesPlayed": 34,
-          "wins": 19,
-          "losses": 8,
-          "otLosses": 7,
-          "points": 45,
-          "streakCode": "OT",
-          "streakCount": 1
-        },
-        {
           "name": "Colorado Avalanche",
           "abbrev": "COL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
           "divisionAbbrev": "C",
           "divisionName": "Central",
           "divisionRank": 2,
-          "conferenceRank": 4,
-          "gamesPlayed": 33,
-          "wins": 20,
+          "conferenceRank": 3,
+          "gamesPlayed": 34,
+          "wins": 21,
           "losses": 9,
           "otLosses": 4,
-          "points": 44,
-          "streakCode": "OT",
+          "points": 46,
+          "streakCode": "W",
           "streakCount": 1
+        },
+        {
+          "name": "Vegas Golden Knights",
+          "abbrev": "VGK",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 2,
+          "conferenceRank": 4,
+          "gamesPlayed": 35,
+          "wins": 19,
+          "losses": 8,
+          "otLosses": 8,
+          "points": 46,
+          "streakCode": "OT",
+          "streakCount": 2
         },
         {
           "name": "Dallas Stars",
@@ -1322,13 +1362,13 @@
           "divisionName": "Pacific",
           "divisionRank": 3,
           "conferenceRank": 10,
-          "gamesPlayed": 35,
-          "wins": 16,
+          "gamesPlayed": 36,
+          "wins": 17,
           "losses": 16,
           "otLosses": 3,
-          "points": 35,
+          "points": 37,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "San Jose Sharks",
@@ -1338,13 +1378,13 @@
           "divisionName": "Pacific",
           "divisionRank": 4,
           "conferenceRank": 11,
-          "gamesPlayed": 37,
-          "wins": 16,
+          "gamesPlayed": 38,
+          "wins": 17,
           "losses": 18,
           "otLosses": 3,
-          "points": 35,
+          "points": 37,
           "streakCode": "W",
-          "streakCount": 2
+          "streakCount": 3
         },
         {
           "name": "Seattle Kraken",
@@ -1418,17 +1458,17 @@
           "divisionName": "Pacific",
           "divisionRank": 8,
           "conferenceRank": 16,
-          "gamesPlayed": 36,
+          "gamesPlayed": 37,
           "wins": 7,
-          "losses": 27,
+          "losses": 28,
           "otLosses": 2,
           "points": 16,
           "streakCode": "L",
-          "streakCount": 1
+          "streakCount": 2
         }
       ]
     },
-    "updatedAt": "2026-12-17T02:30:44Z",
+    "updatedAt": "2026-12-17T08:49:05Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1493,7 +1533,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-17T02:31:14Z"
+    "newsUpdatedAt": "2026-12-17T08:49:10Z"
   },
   "leagues": {
     "champions": {
@@ -1568,18 +1608,6 @@
           "https://crests.football-data.org/73.png"
         ],
         [
-          "NOT",
-          "Nottingham",
-          null,
-          "EVE",
-          "Everton",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/351.png",
-          "https://crests.football-data.org/62.png"
-        ],
-        [
           "SUN",
           "Sunderland",
           null,
@@ -1602,6 +1630,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/397.png",
           "https://crests.football-data.org/349.png"
+        ],
+        [
+          "NOT",
+          "Nottingham",
+          null,
+          "EVE",
+          "Everton",
+          null,
+          "Sun 20 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/351.png",
+          "https://crests.football-data.org/62.png"
         ],
         [
           "ARS",
@@ -1857,6 +1897,18 @@
           "https://crests.football-data.org/356.png"
         ],
         [
+          "SWA",
+          "Swansea",
+          null,
+          "PNE",
+          "Preston NE",
+          null,
+          "Sat 19 · KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/1081.png"
+        ],
+        [
           "BRI",
           "Bristol City",
           null,
@@ -1905,42 +1957,6 @@
           "https://crests.football-data.org/563.png"
         ],
         [
-          "SWA",
-          "Swansea",
-          null,
-          "PNE",
-          "Preston NE",
-          null,
-          "Sat 19 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/1081.png"
-        ],
-        [
-          "DER",
-          "Derby County",
-          null,
-          "LIN",
-          "Lincoln City",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/342.png",
-          "https://crests.football-data.org/1126.png"
-        ],
-        [
-          "SOU",
-          "Southampton",
-          null,
-          "BLA",
-          "Blackburn",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/340.png",
-          "https://crests.football-data.org/59.png"
-        ],
-        [
           "MID",
           "Middlesbrough",
           null,
@@ -1987,6 +2003,30 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/328.png",
           "https://crests.football-data.org/70.png"
+        ],
+        [
+          "DER",
+          "Derby County",
+          null,
+          "LIN",
+          "Lincoln City",
+          null,
+          "Sat 19 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/342.png",
+          "https://crests.football-data.org/1126.png"
+        ],
+        [
+          "SOU",
+          "Southampton",
+          null,
+          "BLA",
+          "Blackburn",
+          null,
+          "Sat 19 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/340.png",
+          "https://crests.football-data.org/59.png"
         ]
       ],
       "recentResults": [],
@@ -2589,18 +2629,6 @@
           "https://crests.football-data.org/680.png"
         ],
         [
-          "CAM",
-          "Cambuur",
-          null,
-          "GRO",
-          "Groningen",
-          null,
-          "Sun 20 · KO 13:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1909.png",
-          "https://crests.football-data.org/677.png"
-        ],
-        [
           "FEY",
           "Feyenoord",
           null,
@@ -2611,6 +2639,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/675.png",
           "https://crests.football-data.org/666.png"
+        ],
+        [
+          "CAM",
+          "Cambuur",
+          null,
+          "GRO",
+          "Groningen",
+          null,
+          "Sun 20 · KO 13:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1909.png",
+          "https://crests.football-data.org/677.png"
         ],
         [
           "GOA",
@@ -2856,16 +2896,16 @@
           "https://crests.football-data.org/12.png"
         ],
         [
-          "B04",
-          "Leverkusen",
+          "FCA",
+          "Augsburg",
           null,
-          "SGE",
-          "Frankfurt",
+          "SCP",
+          "SC Paderborn",
           null,
           "Sat 19 · KO 14:30",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/3.png",
-          "https://crests.football-data.org/19.png"
+          "https://crests.football-data.org/16.png",
+          "https://crests.football-data.org/29.png"
         ],
         [
           "M05",
@@ -2892,16 +2932,16 @@
           "https://crests.football-data.org/7.png"
         ],
         [
-          "FCA",
-          "Augsburg",
+          "B04",
+          "Leverkusen",
           null,
-          "SCP",
-          "SC Paderborn",
+          "SGE",
+          "Frankfurt",
           null,
           "Sat 19 · KO 14:30",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/16.png",
-          "https://crests.football-data.org/29.png"
+          "https://crests.football-data.org/3.png",
+          "https://crests.football-data.org/19.png"
         ],
         [
           "RBL",
@@ -3437,18 +3477,6 @@
           "https://crests.football-data.org/103.png"
         ],
         [
-          "TOR",
-          "Torino",
-          null,
-          "CAG",
-          "Cagliari",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/586.png",
-          "https://crests.football-data.org/104.png"
-        ],
-        [
           "VEN",
           "Venezia FC",
           null,
@@ -3459,6 +3487,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/454.png",
           "https://crests.football-data.org/5911.png"
+        ],
+        [
+          "TOR",
+          "Torino",
+          null,
+          "CAG",
+          "Cagliari",
+          null,
+          "Sun 20 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/586.png",
+          "https://crests.football-data.org/104.png"
         ],
         [
           "GEN",
@@ -3786,18 +3826,6 @@
           "https://crests.football-data.org/78.png"
         ],
         [
-          "GET",
-          "Getafe",
-          null,
-          "LEV",
-          "Levante",
-          null,
-          "Sun 20 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/82.png",
-          "https://crests.football-data.org/88.png"
-        ],
-        [
           "ALA",
           "Alavés",
           null,
@@ -3808,6 +3836,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/263.png",
           "https://crests.football-data.org/285.png"
+        ],
+        [
+          "GET",
+          "Getafe",
+          null,
+          "LEV",
+          "Levante",
+          null,
+          "Sun 20 · KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/82.png",
+          "https://crests.football-data.org/88.png"
         ],
         [
           "DEP",
@@ -4047,7 +4087,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-17T02:31:14Z",
+  "newsUpdatedAt": "2026-12-17T08:49:10Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4129,7 +4169,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-17T02:31:17Z"
+    "updatedAt": "2026-12-17T08:49:14Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4162,11 +4202,11 @@
         "timestamp": "2026-12-17T00:00:00",
         "venue": "ESPN Wide World of Sports Complex",
         "city": "Kissimmee, Florida",
-        "status": "NS",
+        "status": "FT",
         "summary": "",
         "image": "https://r2.thesportsdb.com/images/media/event/thumb/b4zrvg1797427726.jpg",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Q_wlD_xSRSM"
       }
     ],
     "champions": [
@@ -4267,47 +4307,57 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-17T02:31:17Z",
-    "updatedAt": "2026-12-17T02:31:17Z",
+    "championsUpdatedAt": "2026-12-17T08:49:14Z",
+    "updatedAt": "2026-12-17T08:49:14Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Worlds Collide: Doomsday Results (12/16): Cody Rhodes, Kevin Owens Compete",
-        "summary": "WWE aired its Worlds Collide: Doomsday event on December 16 from the AdventHealth Arena at ESPN Wide World of Sports in Orlando, FL. The event aired on ESPN Unlimited and Disney+. Full results are below. WWE Worlds Collide: Doomsday Results (12/16) Cold open is narrated by Chris Hemsworth and features footage from Avengers: Doomsday Kevin…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete",
-        "publishedAt": "2026-12-17T01:18:27Z",
-        "time": "1 HR AGO",
+        "title": "Monica Monroe Now Going By Serena Thorn In WWE",
+        "summary": "A new name for Monica Monroe. On social media, the former Monica Monroe revealed that her new name is Serena Thorn in WWE. A vignette for Thorn aired on Wednesday's episode of WWE EVOLVE. In the video, she wished everyone happy holidays, cutting herself off before saying her previous names, before giving her new name.…",
+        "url": "https://www.fightful.com/wrestling-news/monica-monroe-now-going-by-serena-thorn-in-wwe",
+        "publishedAt": "2026-12-17T03:08:41Z",
+        "time": "5 HRS AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Women's Tag Team Title Bout Added To 12/18 WWE SmackDown",
-        "summary": "The WWE Women's Tag Team Titles will be on the line on SmackDown. World Wrestling Entertainment announced that Charlotte Flair & Tatum Paxley will defend the Women's Tag Team against former champions The Irresistible Forces (Nia Jax & Lash Legend) on Friday's SmackDown. From WWE: After Nia Jax and Lash Legend ambushed Tatum Paxley and…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown",
-        "publishedAt": "2026-12-17T00:17:31Z",
-        "time": "2 HRS AGO",
+        "title": "WWE EVOLVE Results (12/16)",
+        "summary": "WWE aired the latest episode of WWE EVOLVE on December 16 from the WWE Performance Center in Orlando, FL. The event aired on Tubi. Full results are below. WWE EVOLVE Results (12/16) Cutler James vs Sam Holloway ends when the referee stops the bout due to an injury to James. Serena Thorn is the new…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-evolve-results-12-16",
+        "publishedAt": "2026-12-17T02:41:50Z",
+        "time": "6 HRS AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE SmackDown (12/11) Viewership And Demo Drop For Taped Episode",
-        "summary": "WWE SmackDown viewership information for the December 11, 2026 episode. Wrestlenomics reports that WWE SmackDown on December 11 drew 1.183 million viewers on USA Network. This number is down from the 1.253 million viewers the show drew on December 4. Friday’s episode scored a 0.24 rating in the 18 to 49 demographic, down from the…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-12-11-viewership-and-demo-drop-for-taped-episode",
-        "publishedAt": "2026-12-16T22:26:54Z",
-        "time": "4 HRS AGO",
+        "title": "WWE's Triple H Reveals What He Learned, Biggest Differences From Vince McMahon",
+        "summary": "WWE CCO Paul \"Triple H\" Levesque discusses how he uses Vince McMahon's teachings to differentiate himself from the former chairman.",
+        "url": "https://www.wrestlinginc.com/2346138/wwe-triple-h-vince-mcmahon-learned-differences-work-life-balance/",
+        "publishedAt": "2026-12-17T02:00:00Z",
+        "time": "6 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful",
+        "summary": "Fightful.com will keep a running injury report and inactive list and update each accordingly. You can also see our updated contract expiration list at this link. WWE RAW Asuka: Inactive; last wrestled at WWE Backlash on May 9th, 2026. There is no estimated return date. Brie Bella: Brie announced that she broke her scapula (shoulder…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-impact-njpw-roh-injury-report-expected-returns-more",
+        "publishedAt": "2026-12-17T01:51:00Z",
+        "time": "6 HRS AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Worlds Collide Doomsday 12/16/26 Results W/ Live Updates",
+        "title": "WWE Worlds Collide Doomsday 12/16/26 Results W/ Live Updates: WWE And AAA Collide",
         "summary": "This is Wrestling Inc.'s live coverage of WWE Worlds Collide Doomsday, emanating from the AdventHealth Arena in Florida.",
         "url": "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/",
         "publishedAt": "2026-12-16T22:00:00Z",
-        "time": "4 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4317,7 +4367,7 @@
         "summary": "An ESPN executive says the broadcasting network is hoping for \"many more\" collaborations between WWE and Disney coming out of Worlds Collide Doomsday",
         "url": "https://www.wrestlinginc.com/2348608/espn-wwe-disney-worlds-collide-doomsday-collaborations-many-more/",
         "publishedAt": "2026-12-16T21:04:37Z",
-        "time": "5 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4327,7 +4377,7 @@
         "summary": "Spoilers for WWE's Worlds Collide Doomsday special taped on December 15 have been revealed, suggesting a night of Marvel crossovers and WWE main roster wins",
         "url": "https://www.wrestlinginc.com/2348309/wwe-worlds-collide-doomsday-spoilers-december-15-orlando-espn/",
         "publishedAt": "2026-12-16T18:26:48Z",
-        "time": "8 HRS AGO",
+        "time": "14 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4337,7 +4387,7 @@
         "summary": "WWE's Stephanie Vaquer details receiving death threats and other forms of harassment over her domestic violence/femicide case against ex-AAA star Cuatrero",
         "url": "https://www.wrestlinginc.com/2348136/wwe-stephanie-vaquer-death-threats-aaa-cuatrero-hiedra/",
         "publishedAt": "2026-12-16T17:07:20Z",
-        "time": "9 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4347,7 +4397,7 @@
         "summary": "WWE Raw returned to the top 10 of the ratings for the December 7 episode, which was the go-home show for the WrestlePalooza PLE.",
         "url": "https://www.wrestlinginc.com/2347656/wwe-raw-ratings-viewership-report-december-7-2026/",
         "publishedAt": "2026-12-16T15:30:00Z",
-        "time": "11 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4357,7 +4407,7 @@
         "summary": "WWE legend John Cena has detailed his specific contributions to the John Cena Classic and the elements of the inaugural show he had no say in.",
         "url": "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea/",
         "publishedAt": "2026-12-16T15:00:00Z",
-        "time": "11 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4367,7 +4417,7 @@
         "summary": "Stephanie McMahon has revealed that her daughter Aurora trained at the Performance Center to become a wrestler but eventually decided against it.",
         "url": "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug/",
         "publishedAt": "2026-12-16T14:30:00Z",
-        "time": "12 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4377,7 +4427,7 @@
         "summary": "John Cena has acknowledged retired NJPW star Hiroshi Tanahashi's legendary career and the similarities they share following their recent meeting.",
         "url": "https://www.wrestlinginc.com/2347551/wwe-legend-john-cena-discusses-honor-meeting-njpw-hiroshi-tanahashi/",
         "publishedAt": "2026-12-16T14:00:00Z",
-        "time": "12 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4387,7 +4437,7 @@
         "summary": "This WWE Legends signee says he would turn down an invite to the 2027 Hall of Fame if it was in Saudi Arabia.",
         "url": "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia/",
         "publishedAt": "2026-12-16T13:30:00Z",
-        "time": "13 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4397,26 +4447,6 @@
         "summary": "The best and the worst of the December 15 edition of WWE NXT.",
         "url": "https://www.wrestlinginc.com/2347641/wwe-nxt-december-15-2026-3-things-hated-loved-opinion-review/",
         "publishedAt": "2026-12-16T09:48:54Z",
-        "time": "16 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Health Update On WWE Women's IC Champion IYO SKY",
-        "summary": "There's been an update on Iyo Sky after she appeared to be written off WWE programming on Tuesday.",
-        "url": "https://www.wrestlinginc.com/2347495/health-update-wwe-womens-ic-champion-iyo-sky/",
-        "publishedAt": "2026-12-16T03:21:47Z",
-        "time": "23 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Thea Hail Gets WWE NXT Women's Title Match",
-        "summary": "Next week on \"WWE NXT,\" Thea Hail will take the first swing at the new two-time NXT Women's Champion Kendal Grey.",
-        "url": "https://www.wrestlinginc.com/2347490/thea-hail-wwe-nxt-womens-title-match/",
-        "publishedAt": "2026-12-16T02:52:29Z",
         "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
