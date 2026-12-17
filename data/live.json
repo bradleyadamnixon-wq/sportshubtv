@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-17T19:55:58Z",
-  "tablesUpdatedAt": "2026-12-17T19:55:58Z",
+  "updatedAt": "2026-12-17T23:23:16Z",
+  "tablesUpdatedAt": "2026-12-17T23:23:16Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -12,40 +12,230 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Conference League Liveblog: Atalanta vs. Mjallby",
-      "summary": "{rsn-live-v2}",
-      "url": "https://football-italia.net/conference-league-liveblog-atalanta-vs-mjallby/",
-      "publishedAt": "2026-12-17T19:53:38Z",
+      "title": "Bundesliga Matchday 14 probable teams",
+      "summary": "Could the returning Serge Gnabry be the man to lead Bayern Munich's ailing attack in their final game of 2026 against Werder Bremen?",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+      "publishedAt": "2026-12-18T04:30:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Three-way tussle to be top of the Bundesliga at Christmas - without Bayern Munich!",
+      "summary": "Borussia Dortmund, Bayer Leverkusen and Freiburg are all separated by three points going into the final matchday of 2026 and with the chance of topping the Bundesliga table over the winter break. But Bayern Munich are breathing down their necks despite a tough run of results...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096",
+      "publishedAt": "2026-12-18T04:25:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Lankester penalty earns Crewe a point against league leaders Salford",
+      "summary": "Salford City moved to the top of League Two despite being held to a 1-1 draw at Crewe Alexandra, with Jack Lankester scoring a stoppage-time penalty for the hosts. Substitute Lankester drilled home from the spot after being fouled inside the box by Salford captain Dan Scarr. Before the late equaliser, Salford had looked set for back-to-back wins following Will Aimson's first-half header. Crewe made the brighter start, with Josh March forcing a save from Will Norris before shooting over. Ryan Gra",
+      "url": "https://www.efl.com/news/2026/december/17/lankester-penalty-earns-crewe-a-point-against-league-leaders-salford/",
+      "publishedAt": "2026-12-17T23:18:20Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Vrancken's side keep believing to secure landmark win",
+      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:14:55Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:09:32Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-17T22:58:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Milan target Endrick bold statement: ‘I want to leave Real Madrid’",
+      "summary": "Endrick has sent out a clear message after Jose Mourinho tried to block his potential...",
+      "url": "https://football-italia.net/milan-target-endrick-want-to-leave-real-madrid/",
+      "publishedAt": "2026-12-17T22:53:43Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Cardinale: ‘Maldini will be at San Siro, he is Milan and I am very excited’",
-      "summary": "Milan owner Gerry Cardinale confirms Paolo Maldini will return to San Siro for the Hall...",
-      "url": "https://football-italia.net/cardinale-maldini-will-be-san-siro-he-is-milan/",
-      "publishedAt": "2026-12-17T19:52:26Z",
+      "title": "Carabao Cup Semi-Final draw: Man City v Everton, Liverpool v Palace",
+      "summary": "Holders Manchester City will face Everton in the Semi-Finals of the Carabao Cup, while ten-time winners Liverpool will take on Crystal Palace. City booked their place in the last four with a 5-0 win over League One Bradford City on Tuesday, while Everton, who have never won the competition, beat League Two Fleetwood Town 4-0 on Thursday. The tie is a repeat of the 2016 Semi-Final, the last time Everton reached this stage of a cup competition. City won that meeting 4-3 on aggregate and went on to",
+      "url": "https://www.efl.com/news/2026/december/17/carabao-cup-semi-final-draw--man-city-v-everton--liverpool-v-palace/",
+      "publishedAt": "2026-12-17T22:52:32Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
+      "summary": "Maurizio Sarri reveals what he found ‘disturbing’ about Atalanta’s 4-0 Conference League win over Mjallby,...",
+      "url": "https://football-italia.net/sarri-i-listen-to-atalanta-players-more-now/",
+      "publishedAt": "2026-12-17T22:40:30Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
-      "summary": "⚽ Carabao Cup updates from the 8pm GMT kick-off ⚽ Fleetwood hunt another giantkilling | Email Michael ⚽ Follow it live – Panathinaikos v Brighton, Ajax v Getafe Fleetwood head coach Matt Lawlor speaks to ITV: It’s the first ever quarter-final in this club’s history. Life [since Arsenal] has been different, but there have been some distractions as well. It’s David against Goliath. We have to be at our very best and they have to be a bit off it. But it’s a game of football. We respect Everton and ",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-      "publishedAt": "2026-12-17T19:47:55Z",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:30:26Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Hearts win at Pafos to progress to Conference League play-offs",
+      "summary": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
+      "url": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
+      "publishedAt": "2026-12-17T22:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Ederson reveals Atalanta penalty debate with Rowe and Sarri",
+      "summary": "Ederson reveals what happened in that Atalanta penalty confusion when Maurizio Sarri ordered Jonathan Rowe...",
+      "url": "https://football-italia.net/ederson-reveals-atalanta-penalty-debate-rowe/",
+      "publishedAt": "2026-12-17T22:24:48Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+      "summary": "Brighton qualify for the last 16, while Hearts finish 24th to make the playoffs The Conference League is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date: Kuopion Palloseura (KuPS) are the only club who have already been knocked out of the Conference League as they have just one point, making it mathematically impossible for them to reach the playoff spots. Others will be fighting for their survival tod",
+      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+      "publishedAt": "2026-12-17T22:22:46Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
-      "summary": "⚽ Updates from the 18-game finale (8pm GMT kick-offs) ⚽ Live scores | The Football Daily awards | Email Sarah ⚽ Fleetwood v Everton: Carabao Cup quarter-final – live The Conference League is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date: Kuopion Palloseura (KuPS) are the only club who have already been knocked out of the Conference League as they have just one point, making it mathematically impossib",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "publishedAt": "2026-12-17T19:43:25Z",
+      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+      "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "publishedAt": "2026-12-17T22:21:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Barry on target again as Everton reach Carabao Cup Semi-Finals",
+      "summary": "Thierno Barry continued his fine Carabao Cup scoring form as Everton reached their first Semi-Final since 2016 with a 4-0 win over Fleetwood Town. The League Two side had beaten Arsenal on penalties in the previous round after a 1-1 draw at Highbury Stadium. Everton's goals from James Tarkowski, a Barry double and Tyrique George set up a two-legged Semi-Final in January and February. Tarkowski gave the visitors the lead in the 26th minute, pouncing from six yards for his second goal of the campa",
+      "url": "https://www.efl.com/news/2026/december/17/barry-on-target-again-as-everton-reach-carabao-cup-semi-finals/",
+      "publishedAt": "2026-12-17T22:16:21Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "CONFERENCE LEAGUE PLAYER RATINGS | Kauno Zalgris 0-3 Freiburg – SCF legends lead Freiburg to second place finish",
+      "summary": "Get German Football News is pleased to supply player ratings for this evening's Conference League fixture between Bundesliga UECL representatives SC Freiburg and Lithuania's Kauno Zalgris.",
+      "url": "https://www.getfootballnewsgermany.com/2026/conference-league-kauno-zalgris-freiburg-ratings/",
+      "publishedAt": "2026-12-17T22:13:15Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Cardinale ’emotionally involved’ with Milan, replies to Mourinho and wants big 2027 success",
+      "summary": "Gerry Cardinale has ‘fallen in love’ with Milan for the first time in his career,...",
+      "url": "https://football-italia.net/cardinale-emotionally-involved-milan-mourinho/",
+      "publishedAt": "2026-12-17T22:04:40Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PLAYER RATINGS | Monaco 6-0 Lincoln Red Imps: Folarin Balogun and Matthis Abline on target in win that ensures Monégasques finish top in Conference League",
+      "summary": "UEFA Conference League, Matchday 6, 17/12/26 AS Monaco finished top of the UEFA Conference League thanks to the most comfortable of wins against Gibraltan side Lincoln Red Imps (6-0). The…",
+      "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-monaco-6-0-lincoln-red-imps-folarin-balogun-and-matthis-abline-on-target-in-win-that-ensures-monegasques-finish-top-in-conference-league/",
+      "publishedAt": "2026-12-17T21:59:37Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "summary": "The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat of the Cod Army’s heroics when they dumped out Arsenal in the last round . If the focus was on Fleetwood in the buildup, Everton were able to ruin the party with limited notice to reach the semi-finals of a major competition for the first time since 2016. Thie",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+      "publishedAt": "2026-12-17T21:57:43Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+      "publishedAt": "2026-12-17T21:55:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Former Spartans manager charged over alleged sexual offences",
+      "summary": "Dougie Samuel left his role at Edinburgh-based club Spartans in September following \"allegations of misconduct\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T21:29:23Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Official | Marseille not to appeal 1-point deduction",
+      "summary": "Marseille have been docked one point by the DNCG – Direction Nationale du Contrôle de Gestion, French football’s financial watchdog – with immediate effect. DNCG audited Marseille on Thursday as…",
+      "url": "https://www.getfootballnewsfrance.com/2026/official-marseille-not-to-appeal-1-point-deduction/",
+      "publishedAt": "2026-12-17T20:25:20Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "Mikel Arteta would like to add another attacker Leipzig ‘will keep Antonio beyond winter window’ Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window. Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back league titles for the first time since the 1930s. Arsenal have identified Nusa, who has scored 10",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "publishedAt": "2026-12-17T20:14:44Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
@@ -53,91 +243,11 @@
       "mark": "NEWS",
       "category": "Football news",
       "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-      "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped, subterranean office at BC Place in Vancouver, dutifully meeting a procession of media members. It’s the kind of car-wash-style setup that’s common to big events – Turner and his Revs will seek their first-ever MLS Cup on Friday evening as they meet the Whitecaps, who will be doing th",
+      "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever even with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped, subterranean office at BC Place in Vancouver, dutifully meeting a procession of media members. It’s the kind of car-wash-style setup common to big events – Turner and his Revs will seek their first MLS Cup on Friday as they meet the Whitecaps, who will be doing the same. In conv",
       "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
       "publishedAt": "2026-12-17T19:41:44Z",
       "time": "LATEST",
       "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Napoli go into early training retreat to prepare for Atalanta",
-      "summary": "Napoli will go into a training retreat from Friday to prepare for the final Serie...",
-      "url": "https://football-italia.net/napoli-go-into-early-training-retreat-atalanta/",
-      "publishedAt": "2026-12-17T19:36:31Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Sarri: ‘Atalanta focus on here and now with Conference League’ top 8 at stake",
-      "summary": "Maurizio Sarri insists Atalanta are ‘focused on the here and now’ to guarantee a Conference...",
-      "url": "https://football-italia.net/sarri-atalanta-focus-here-and-now-conference/",
-      "publishedAt": "2026-12-17T19:24:19Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T19:24:16Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Arsenal latest: I always wanted to remain with Gunners, says Timber",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-17T19:07:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Morocco fail with latest attempt to be crowned AFCON champions",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-      "publishedAt": "2026-12-17T18:58:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Panathinaikos vs Brighton team news LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
-      "publishedAt": "2026-12-17T18:51:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Police called after masked man invades Bayern Munich’s training ground",
-      "summary": "He is barefoot and demands to speak to Joshua Kimmich He ‘had a firelighter in his hand’ according to reports Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich. Sky Sport News in Germany broadcast footage showing a masked man with no shoes at least 10 metres up the floodlight overlooking the field where the Bayern players had been training. The reporter Torben Hoffm",
-      "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-      "publishedAt": "2026-12-17T18:33:56Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Everton go strong as Fleetwood eye another upset LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
-      "publishedAt": "2026-12-17T18:30:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -152,50 +262,10 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T17:35:39Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Lyon show interest in Brentford attacking midfielder Fábio Carvalho, but…",
       "summary": "Olympique Lyonnais are reportedly interested in signing Brentford FC’s Fábio Carvalho (24) during the upcoming winter transfer window, according to Sky Sports. In their search for affordable reinforcements, the French…",
       "url": "https://www.getfootballnewsfrance.com/2026/lyon-show-interest-in-brentford-attacking-midfielder-fabio-carvalho-but/",
       "publishedAt": "2026-12-17T16:46:27Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Football Daily",
-      "summary": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
-      "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:37:00Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:29:22Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bayern Munich ready to submit golden offer to Michael Olise, but…",
-      "summary": "It is now no secret to anyone that Michael Olise (25) currently ranks amongst the best players in the world. A reality of which the Bayern Munich management are, of…",
-      "url": "https://www.getfootballnewsfrance.com/2026/bayern-munich-ready-to-submit-golden-offer-to-michael-olise-but/",
-      "publishedAt": "2026-12-17T16:27:50Z",
       "time": "LATEST",
       "source": "Get French Football News"
     },
@@ -242,12 +312,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "EXCLUSIVE | Frank Leboeuf on his role as patron of Le Bleuet",
-      "summary": "Get French Football News sat down with former Olympique de Marseille, Chelsea FC and France defender Frank Leboeuf to talk about one of his many post-retirement projects and his personal…",
-      "url": "https://www.getfootballnewsfrance.com/2026/exclusive-frank-leboeuf-on-his-role-as-patron-of-le-bleuet/",
-      "publishedAt": "2026-12-17T12:27:10Z",
+      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
+      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYWRWc083YTBuVnc5V0FqcFZsWUYwLWlJUlB4SDhYZnQ5b1JkNW9xU1UyejNGcTFSU3A4RF9SVzNkMHpuYTlHUzl0WVNHSnJSYk9KVml2djBFbnNvdXBkZFpzT29abDlJazFsRFZFTGlUTDB3SkdXWFh1eWszcEd6QUdUQkctNERXMk1JeEhsY2l5dTFLY2FEWWpaS1owSkNsZVdKX3BkS0ZMeGc?oc=5",
+      "publishedAt": "2026-12-17T14:17:06Z",
       "time": "LATEST",
-      "source": "Get French Football News"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -264,20 +334,10 @@
       "category": "Football news",
       "title": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more - Goal.com",
       "summary": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVg5c1REWWdPY0JNeU1DaG5OQ2Ytb25hM0lyLWxrWk5HNjlGNWhQS2NLZ2pld3VYT1dIbEZDWFZHMlEySldiRVNIZFduSVZyRW9MaUF2RkRuNVI5dXl2cTZJbWUyT0ZSVmdvck1MWTJOdVNBNzg4YVYxVVJsX3NudHNyaWRtbk0?oc=5",
-      "publishedAt": "2026-12-17T11:10:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZllyazFIT2I4dGI5SGpDa1Nyak1xSjRTdnhxSF9QY3VsOHBtVVR2SGtrZks1RFlvTl9iUEVYa0poUFFJejZSczlZNTVDQUw1ZWVIQlhiZEpVY0FiX3BhaXBHenBsdGhXbU9MdkJmQ0xmUWJVd3F4WFNtYlloUnUxZXZnT1NNWjVXSDZ3?oc=5",
+      "publishedAt": "2026-12-17T11:07:15Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bayern Munich’s Ismael Saibari returns to light training following injury",
-      "summary": "Bayern Munich star Ismael Saibari has taken an important step in his recovery from ankle ligament surgery.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/ismael-saibari-returns-to-training-bayern-munich-kompany-kane-40459",
-      "publishedAt": "2026-12-17T11:08:08Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -292,46 +352,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Referee appointments: 18 - 22 December",
-      "summary": "EFL Championship Friday, 18th December 2026 West Bromwich Albion v Sheffield United (20:00) Referee: Matt Donohue Assistant Referees: Paul Hodskinson and Jacob Graham Fourth Official: Matt Corlett Saturday, 19th December 2026 Birmingham City v West Ham United (12:30) Referee: James Bell Assistant Referees: Shaun Hudson and Callum Gough Fourth Official: Oliver Langford Bristol City v Cardiff City (12:30) Referee: Bobby Madley Assistant Referees: Andrew Fox and Hugh Gilroy Fourth Official: Richard",
-      "url": "https://www.efl.com/news/2026/december/17/referee-appointments--18---22-december/",
-      "publishedAt": "2026-12-17T10:14:03Z",
-      "time": "LATEST",
-      "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Crewe Alexandra v Salford City: Pre-match stat pack",
-      "summary": "All the pre-match stats ahead of tonight's League Two game between Crewe Alexandra and Salford City... Crewe Alexandra are unbeaten across their last four league games against Salford City (W2 D2), winning both matches against the Ammies in League Two last season. Salford City have won just one of their five away football League games against Crewe Alexandra (D1 L3), a 3-2 success in January 2024. Crewe have lost just one of their last 10 home league games (W3 D6), though it did come last time o",
-      "url": "https://www.efl.com/news/2026/december/17/crewe-alexandra-v-salford-city--pre-match-stat-pack/",
-      "publishedAt": "2026-12-17T10:02:48Z",
-      "time": "LATEST",
-      "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "How to Watch and Follow the EFL this weekend",
-      "summary": "There’s plenty of EFL action to enjoy this weekend, with nine matches broadcast live on Sky Sports in the UK and a range of broadcast and streaming options available to supporters overseas. The action gets underway on Thursday evening in Sky Bet League Two, as Salford City travel to Crewe Alexandra live on Sky Sports Football at 8pm. A victory for The Ammies would see them climb to the top of the table. Friday night brings Championship action, with West Bromwich Albion hosting Sheffield United a",
-      "url": "https://www.efl.com/news/2026/december/17/how-to-watch-and-follow-the-efl-this-weekend/",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "time": "LATEST",
-      "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bundesliga Talent Series 2026/27 latest",
-      "summary": "The Bundesliga Talent Series is officially under way. Get all the latest from the new U21 competition featuring some of the brightest Bundesliga and Bundesliga 2 prospects.",
-      "url": "https://www.bundesliga.com/en/2bundesliga/news/talent-series-results-overview-38998",
-      "publishedAt": "2026-12-17T09:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run",
       "summary": "Barcelona are through to the Copa del Rey last 16, but the player behind their win at Real Zaragoza was sent off. The referee's report mentions only a 'glasses' gesture, which suggests any ban would fall in the cup rather than LaLiga. The post Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/17/cancelos-red-points-to-a-copa-only-ban-as-barcelona-reach-last-16-on-an-11-game-run",
@@ -342,20 +362,20 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 - TNT Sports",
-      "summary": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlRRX293b2tTdGFpY1gzbEpsb3VudlpJRlJPWG16aGQ1WlpGZDJMXzA4aDRtZk1vUWtpS1M4MVhDYkszWDQ2WGE3WkFOWTNVSVFlVzlmbTNzQXRlNmpPVjd4eE0yeXd6bHdiMlp4RTI3QjdSWVJldjk0RkE4VGl3YU1iUThDa2ZDamY1UUwyNHEzN1F3U19EWEdoR3FyMTJtcTMzbkwwY0RPa1FS?oc=5",
-      "publishedAt": "2026-12-17T00:42:14Z",
+      "title": "FC Famalicão - Portimonense Line-up: Primeira Liga Football - TNT Sports",
+      "summary": "FC Famalicão - Portimonense Line-up: Primeira Liga Football TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZFMW9SZnRrWHVjU2pkOWdxWlhVYjhybV9yN0gxeFJtd0FWLU5pZ0RseTlZYjVGRnRWYzhkbFBJdXNDRjZDeHN2dnZGWGFrclhXbG5LNXMwR19NUmhzTE9PcTAyWFR1RGZucGRlZTFyT2hMUllsaExiemY3Q2ZOWDM4bUZqXzJBSGE5dzA1QkplMUtHZV81TmdKNkFuNEJiTzNDWTAzZHVkdmdsbkx1TmFhaGZOZw?oc=5",
+      "publishedAt": "2026-12-17T06:52:36Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "The Premier League’s best signings from the Primeira Liga - Yahoo",
-      "summary": "The Premier League’s best signings from the Primeira Liga Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmtmcVNzYnNsd0JyaTI4a2JoSGFFbE15Q3RHQUpjWWxOb1lUako5U2RuM25LTWo2OU40T2tjc3VyZVNLY2tiS2dGM290ZTZxWXlMNE81Z0g0bV9BLXgzLUhqV3M2d1JzTkZvYUMtQi1xUExyTl9BQWJGWUxxbk9IUXdUZUdoM01JNG9NekdB?oc=5",
-      "publishedAt": "2026-12-16T23:00:00Z",
+      "title": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 - TNT Sports",
+      "summary": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlRRX293b2tTdGFpY1gzbEpsb3VudlpJRlJPWG16aGQ1WlpGZDJMXzA4aDRtZk1vUWtpS1M4MVhDYkszWDQ2WGE3WkFOWTNVSVFlVzlmbTNzQXRlNmpPVjd4eE0yeXd6bHdiMlp4RTI3QjdSWVJldjk0RkE4VGl3YU1iUThDa2ZDamY1UUwyNHEzN1F3U19EWEdoR3FyMTJtcTMzbkwwY0RPa1FS?oc=5",
+      "publishedAt": "2026-12-17T00:42:14Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
@@ -372,20 +392,20 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Sporting vs Atletico Clube de Portugal: Taca Preview - Football.com",
-      "summary": "Sporting vs Atletico Clube de Portugal: Taca Preview Football.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ocG10UGc1S0VCSU9EQkRSdVNiTllIaEFEaXBPcG5DSzR0MDRpYkRkYmx6amhrdklRd1RNTFpCNWZOT1hNS1JBb1dLNk9BNzgz?oc=5",
-      "publishedAt": "2026-12-16T20:17:38Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Arsenal won title despite most injuries in Europe",
       "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-16T15:00:09Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Newcastle United announce plan to build new stadium",
+      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T13:03:29Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -432,16 +452,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Bayern Munich in contact with Nicolò Tresoldi’s entourage",
-      "summary": "With Harry Kane and Ismael Saibari sidelined until March through injury, and Luis Díaz, Serge Gnabry and Michael Olise each returning from recent lengthy injury lay-offs, Bayern Munich have found…",
-      "url": "https://www.getfootballnewsgermany.com/2026/bayern-munich-contact-nicolo-tresoldi-bundesliga-transfers/",
-      "publishedAt": "2026-12-16T08:17:16Z",
-      "time": "LATEST",
-      "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Fer Pérez save sends Antequera past Villarreal into first Copa del Rey last 16",
       "summary": "Antequera beat Villarreal 4-2 on penalties after a 1-1 draw at El Maulí to reach the Copa del Rey last 16. The Primera División RFEF club now wait for Friday's draw after removing a LaLiga side that dominated the ball. The post Fer Pérez save sends Antequera past Villarreal into first Copa del Rey last 16 appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/16/antequera-knock-villarreal-out-of-the-copa-del-rey-on-penalties-at-el-mauli",
@@ -456,16 +466,6 @@
       "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T20:35:36Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
-      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T16:58:53Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -1287,9 +1287,19 @@
         }
       ]
     },
-    "updatedAt": "2026-12-17T19:55:58Z",
+    "updatedAt": "2026-12-17T23:23:16Z",
     "source": "NHL.com public Web API",
     "news": [
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more",
+        "summary": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+        "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/",
+        "publishedAt": "2026-12-17T20:30:19Z",
+        "time": "LATEST",
+        "source": "CBS Sports NHL"
+      },
       {
         "mark": "NHL",
         "category": "NHL news",
@@ -1339,20 +1349,10 @@
         "publishedAt": "2026-12-11T21:33:48Z",
         "time": "LATEST",
         "source": "CBS Sports NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
-        "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
-        "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
-        "publishedAt": "2026-12-09T20:30:48Z",
-        "time": "LATEST",
-        "source": "CBS Sports NHL"
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-17T19:56:04Z"
+    "newsUpdatedAt": "2026-12-17T23:23:20Z"
   },
   "leagues": {
     "champions": {
@@ -1427,18 +1427,6 @@
           "https://crests.football-data.org/73.png"
         ],
         [
-          "NOT",
-          "Nottingham",
-          null,
-          "EVE",
-          "Everton",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/351.png",
-          "https://crests.football-data.org/62.png"
-        ],
-        [
           "BHA",
           "Brighton Hove",
           null,
@@ -1461,6 +1449,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/71.png",
           "https://crests.football-data.org/354.png"
+        ],
+        [
+          "NOT",
+          "Nottingham",
+          null,
+          "EVE",
+          "Everton",
+          null,
+          "Sun 20 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/351.png",
+          "https://crests.football-data.org/62.png"
         ],
         [
           "ARS",
@@ -1716,6 +1716,18 @@
           "https://crests.football-data.org/356.png"
         ],
         [
+          "SWA",
+          "Swansea",
+          null,
+          "PNE",
+          "Preston NE",
+          null,
+          "Sat 19 · KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/1081.png"
+        ],
+        [
           "MIL",
           "Millwall",
           null,
@@ -1764,42 +1776,6 @@
           "https://crests.football-data.org/60.png"
         ],
         [
-          "SWA",
-          "Swansea",
-          null,
-          "PNE",
-          "Preston NE",
-          null,
-          "Sat 19 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/1081.png"
-        ],
-        [
-          "SOU",
-          "Southampton",
-          null,
-          "BLA",
-          "Blackburn",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/340.png",
-          "https://crests.football-data.org/59.png"
-        ],
-        [
-          "DER",
-          "Derby County",
-          null,
-          "LIN",
-          "Lincoln City",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/342.png",
-          "https://crests.football-data.org/1126.png"
-        ],
-        [
           "BUR",
           "Burnley",
           null,
@@ -1846,6 +1822,30 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/68.png",
           "https://crests.football-data.org/76.png"
+        ],
+        [
+          "DER",
+          "Derby County",
+          null,
+          "LIN",
+          "Lincoln City",
+          null,
+          "Sat 19 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/342.png",
+          "https://crests.football-data.org/1126.png"
+        ],
+        [
+          "SOU",
+          "Southampton",
+          null,
+          "BLA",
+          "Blackburn",
+          null,
+          "Sat 19 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/340.png",
+          "https://crests.football-data.org/59.png"
         ]
       ],
       "recentResults": [],
@@ -2448,18 +2448,6 @@
           "https://crests.football-data.org/680.png"
         ],
         [
-          "CAM",
-          "Cambuur",
-          null,
-          "GRO",
-          "Groningen",
-          null,
-          "Sun 20 · KO 13:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1909.png",
-          "https://crests.football-data.org/677.png"
-        ],
-        [
           "FEY",
           "Feyenoord",
           null,
@@ -2470,6 +2458,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/675.png",
           "https://crests.football-data.org/666.png"
+        ],
+        [
+          "CAM",
+          "Cambuur",
+          null,
+          "GRO",
+          "Groningen",
+          null,
+          "Sun 20 · KO 13:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1909.png",
+          "https://crests.football-data.org/677.png"
         ],
         [
           "GOA",
@@ -2715,18 +2715,6 @@
           "https://crests.football-data.org/12.png"
         ],
         [
-          "B04",
-          "Leverkusen",
-          null,
-          "SGE",
-          "Frankfurt",
-          null,
-          "Sat 19 · KO 14:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/3.png",
-          "https://crests.football-data.org/19.png"
-        ],
-        [
           "M05",
           "Mainz",
           null,
@@ -2761,6 +2749,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/16.png",
           "https://crests.football-data.org/29.png"
+        ],
+        [
+          "B04",
+          "Leverkusen",
+          null,
+          "SGE",
+          "Frankfurt",
+          null,
+          "Sat 19 · KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/3.png",
+          "https://crests.football-data.org/19.png"
         ],
         [
           "RBL",
@@ -3160,7 +3160,7 @@
           "D",
           "W",
           "D",
-          "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+          "https://crests.football-data.org/535.png"
         ],
         [
           "Troyes",
@@ -3296,18 +3296,6 @@
           "https://crests.football-data.org/103.png"
         ],
         [
-          "TOR",
-          "Torino",
-          null,
-          "CAG",
-          "Cagliari",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/586.png",
-          "https://crests.football-data.org/104.png"
-        ],
-        [
           "VEN",
           "Venezia FC",
           null,
@@ -3318,6 +3306,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/454.png",
           "https://crests.football-data.org/5911.png"
+        ],
+        [
+          "TOR",
+          "Torino",
+          null,
+          "CAG",
+          "Cagliari",
+          null,
+          "Sun 20 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/586.png",
+          "https://crests.football-data.org/104.png"
         ],
         [
           "GEN",
@@ -3645,18 +3645,6 @@
           "https://crests.football-data.org/78.png"
         ],
         [
-          "GET",
-          "Getafe",
-          null,
-          "LEV",
-          "Levante",
-          null,
-          "Sun 20 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/82.png",
-          "https://crests.football-data.org/88.png"
-        ],
-        [
           "ALA",
           "Alavés",
           null,
@@ -3667,6 +3655,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/263.png",
           "https://crests.football-data.org/285.png"
+        ],
+        [
+          "GET",
+          "Getafe",
+          null,
+          "LEV",
+          "Levante",
+          null,
+          "Sun 20 · KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/82.png",
+          "https://crests.football-data.org/88.png"
         ],
         [
           "DEP",
@@ -3906,7 +3906,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-17T19:56:04Z",
+  "newsUpdatedAt": "2026-12-17T23:23:20Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3988,7 +3988,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-17T19:56:07Z"
+    "updatedAt": "2026-12-17T23:23:24Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4126,9 +4126,39 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-17T19:56:07Z",
-    "updatedAt": "2026-12-17T19:56:07Z",
+    "championsUpdatedAt": "2026-12-17T23:23:24Z",
+    "updatedAt": "2026-12-17T23:23:24Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Richard Adonis Named Damon Voss In WWE",
+        "summary": "Richard Adonis is now Damon Voss. Adonis joined the WWE ID program on October 12, and now he has a WWE name, revealing his new ring name. He posted a vignette on social media revealing his new look and character, which gives vampire vibes. In the vignette, he states, \"The world will bend to Damon…",
+        "url": "https://www.fightful.com/wrestling-news/richard-adonis-named-damon-voss-in-wwe",
+        "publishedAt": "2026-12-17T22:37:58Z",
+        "time": "45 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE Reportedly Floating Idea Of 40-Man Royal Rumble",
+        "summary": "The milestone 40th WWE Royal Rumble might get even more stacked at its staple attraction matches are reportedly under consideration for expansion.",
+        "url": "https://www.wrestlinginc.com/2350013/wwe-reportedly-floating-idea-40-man-royal-rumble/",
+        "publishedAt": "2026-12-17T22:12:45Z",
+        "time": "1 HR AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "The Rock Says He Would Love A Match Against Roman Reigns, 'It Requires A Lot Of Timing'",
+        "summary": "The Rock and Roman Reigns were on course to face at WrestleMania XL before the audience chose Cody Rhodes, leading to \"The Final Boss.\" Instead of battling each other at WrestleMania XL, Rock and Roman teamed against Rhodes & Seth Rollins in what is the Rock's last match for the time being. Appearing on All…",
+        "url": "https://www.fightful.com/wrestling-news/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing",
+        "publishedAt": "2026-12-17T21:49:23Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -4136,57 +4166,7 @@
         "summary": "Tony Khan did not reach out to WWE for Jim Ross footage. This week's episode of AEW Dynamite kicked off with a big tribute for Jim Ross. Sting, Mick Foley, Tony Schiavone, and a group of individuals from the University Of Oklahoma all came out to honor Ross. A touching video package for Ross also…",
         "url": "https://www.fightful.com/wrestling-news/tony-khan-says-he-didnt-reach-out-to-wwe-for-jim-ross-footage-photos",
         "publishedAt": "2026-12-17T19:47:53Z",
-        "time": "8 MIN AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Logan Paul No Longer Scheduled To Make In-Ring Return At WWE's Post-Christmas House Show At MSG",
-        "summary": "The latest on Logan Paul. It was in May 2026 that Logan Paul suffered a torn triceps and underwent surgery. He was advertised to make his in-ring return at WWE's post-Christmas house show, but according to WrestleVotes on Fightful Select, that is no longer the case. \"Logan Paul is no longer scheduled to make his…",
-        "url": "https://www.fightful.com/wrestling-news/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg",
-        "publishedAt": "2026-12-17T19:06:42Z",
-        "time": "49 MIN AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE 'Not Thrilled' About Optics Surrounding Upcoming Vince McMahon Documentary, Intends To Proceed As Normal After It Airs",
-        "summary": "Internal reaction to the Vince McMahon documentary. January 5th, 2027, is the premiere date of HBO Max and Investigation Discovery's documentary titled 'Ringleader: Vince McMahon and the Dark World of Wrestling.' WrestleVotes on Fightful Select stated on their show that those within WWE are 'not thrilled' about the optics that will come out of the…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-not-thrilled-about-optics-surrounding-upcoming-vince-mcmahon-documentary-intends-to-proceed-as-normal-after-it-airs",
-        "publishedAt": "2026-12-17T18:52:57Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Chelsea Green vs. Blake Monroe Added To 12/18 WWE SmackDown",
-        "summary": "A women's bout has been announced for Friday's episode of WWE SmackDown. According to WWE's website, the show is set to feature a singles contest between Chelsea Green and Blake Monroe. This match comes after Green defeated Monroe on the November 23 episode of SmackDown. Chelsea Green and Paige then teamed up to defeat Blake…",
-        "url": "https://www.fightful.com/wrestling-news/chelsea-green-vs-blake-monroe-added-to-12-18-wwe-smackdown",
-        "publishedAt": "2026-12-17T18:43:47Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Looking To Spotlight AAA's La Parka In 2027",
-        "summary": "WWE is looking to spotlight La Parka. WrestleVotes on Fightful Select reported that WWE is looking to put the spotlight on AAA Latin American Champion La Parka in 2027. \"Much like when WWE made a concerted effort to spotlight Mr. Iguana amid the acquisition of Lucha Libre AAA Worldwide, @WrestleVotes on @FightfulSelect was told that…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-looking-to-spotlight-aaas-la-parka-in-2027",
-        "publishedAt": "2026-12-17T18:35:18Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE John Cena Classic Likely To Return In 2027",
-        "summary": "The John Cena Classic could become an annual event. Coming off the heels of the first-ever WWE John Cena Classic at Walt Disney World, WrestleVotes on Fightful Select reported the following: \"The John Cena Classic is likely to return in a similar format in 2027, @WrestleVotes on @FightfulSelect has learned. There’s been internal speculation that…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-john-cena-classic-likely-to-return-in-2027",
-        "publishedAt": "2026-12-17T18:27:18Z",
-        "time": "1 HR AGO",
+        "time": "3 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -4196,7 +4176,7 @@
         "summary": "Eric Bischoff has discussed the John Cena Classic, praising the concept but believing WWE fell short in a few key areas, particularly when it came to the rules.",
         "url": "https://www.wrestlinginc.com/2348954/wwe-john-cena-classic-eric-bischoff-cool-idea-stakes/",
         "publishedAt": "2026-12-17T16:30:00Z",
-        "time": "3 HRS AGO",
+        "time": "6 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4206,7 +4186,7 @@
         "summary": "The Rock has addressed whether leaving his sunglasses and microphone in the ring at WWE Survivor Series signaled his retirement from in-ring competition.",
         "url": "https://www.wrestlinginc.com/2348924/wwe-survivor-series-rock-dwayne-johnson-retirement/",
         "publishedAt": "2026-12-17T16:00:00Z",
-        "time": "3 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4216,7 +4196,7 @@
         "summary": "AEW CEO Tony Khan has explained why it was important for him to pay tribute to Bronson Reed, despite the late star never having wrestled for the promotion.",
         "url": "https://www.wrestlinginc.com/2348908/aew-tony-khan-tribute-wwe-bronson-reed/",
         "publishedAt": "2026-12-17T15:30:00Z",
-        "time": "4 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4226,7 +4206,7 @@
         "summary": "Bully Ray praised Zilla Fatu, who won the men's John Cena Classic, but believes he was the second-best performer of the night, behind another WWE NXT star.",
         "url": "https://www.wrestlinginc.com/2348904/bully-ray-wwe-john-cena-classic-mvp-shiloh-hill-zilla-fatu-vote-win/",
         "publishedAt": "2026-12-17T15:00:00Z",
-        "time": "4 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4236,7 +4216,7 @@
         "summary": "WWE star Roman Reigns is teaming with a bodybuilder to launch a new brand of supplements.",
         "url": "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition/",
         "publishedAt": "2026-12-17T14:30:00Z",
-        "time": "5 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4246,7 +4226,7 @@
         "summary": "John Cena has discussed his reluctance to break Ric Flair's world title record and why he eventually decided to win his 17th WWE world championship.",
         "url": "https://www.wrestlinginc.com/2346258/wwe-john-cena-ric-flair-hesitant-surpass-world-title-record/",
         "publishedAt": "2026-12-17T13:30:00Z",
-        "time": "6 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4256,16 +4236,6 @@
         "summary": "WWE CCO Paul \"Triple H\" Levesque discusses how he uses Vince McMahon's teachings to differentiate himself from the former chairman.",
         "url": "https://www.wrestlinginc.com/2346138/wwe-triple-h-vince-mcmahon-learned-differences-work-life-balance/",
         "publishedAt": "2026-12-17T02:00:00Z",
-        "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Worlds Collide Doomsday 12/16/26 Results W/ Live Updates: WWE And AAA Collide",
-        "summary": "This is Wrestling Inc.'s live coverage of WWE Worlds Collide Doomsday, emanating from the AdventHealth Arena in Florida.",
-        "url": "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/",
-        "publishedAt": "2026-12-16T22:00:00Z",
         "time": "21 HRS AGO",
         "source": "Wrestling Inc"
       }
