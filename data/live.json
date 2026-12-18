@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-18T02:35:06Z",
-  "tablesUpdatedAt": "2026-12-18T02:35:05Z",
+  "updatedAt": "2026-12-18T08:45:52Z",
+  "tablesUpdatedAt": "2026-12-18T08:45:52Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -12,10 +12,110 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Today’s Papers – Lazio and Inter for the Scudetto, Napoli’s endless crisis",
+      "summary": "La Gazzetta dello Sport Milan between the Brazilian and peace with the ex-captain Endrick opens:...",
+      "url": "https://football-italia.net/todays-papers-lazio-inter-scudetto-napoli-cris/",
+      "publishedAt": "2026-12-18T08:38:31Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "summary": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:15:28Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:13:49Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:02:40Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "summary": "Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick Cushing was on the top of their wishlist for one key reason: Women’s Super League experience. His CV features six major trophies and extensive exposure to major domestic cup finals and made Arsenal believe he can deliver the silverware they crave. Arsenal have reportedly paid a release clause of $1.1m (£860,00",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "publishedAt": "2026-12-18T08:00:04Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "summary": "Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really struggled physically,” Anthony says on a grey afternoon at Brentford’s training ground. “I was about 5ft 5in and very skinny. I was always quite good technically and managed that way. But as you",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+      "publishedAt": "2026-12-18T08:00:02Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Listen: Managerial drama, title dreams and Christmas villains",
+      "summary": "Dundee's manager hunt, Motherwell's struggles and do Hearts have title ambitions?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pty0jr?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+      "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+      "url": "https://www.skysports.com/football/news/11095/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd latest: Who said it - Cantona or Kant-ona? Test your knowledge!",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Arsenal latest: Why the Carabao Cup draw benefits the Gunners",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Bundesliga Matchday 14 probable teams",
       "summary": "Could the returning Serge Gnabry be the man to lead Bayern Munich's ailing attack in their final game of 2026 against Werder Bremen?",
       "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
-      "publishedAt": "2026-12-18T04:30:00Z",
+      "publishedAt": "2026-12-18T07:40:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
     },
@@ -25,7 +125,27 @@
       "title": "Three-way tussle to be top of the Bundesliga at Christmas - without Bayern Munich!",
       "summary": "Borussia Dortmund, Bayer Leverkusen and Freiburg are all separated by three points going into the final matchday of 2026 and with the chance of topping the Bundesliga table over the winter break. But Bayern Munich are breathing down their necks despite a tough run of results...",
       "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096",
-      "publishedAt": "2026-12-18T04:25:00Z",
+      "publishedAt": "2026-12-18T07:36:05Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bundesliga frontrunners face tough assignments in mouthwatering final weekend of 2026",
+      "summary": "For the first time in six seasons, three clubs - Borussia Dortmund, Bayer Leverkusen and Freiburg - are in with a shout of topping the Bundesliga table over the winter break.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/blockbuster-final-weekend-leipzig-dortmund-leverkusen-frankfurt-freiburg-stuttgart-40435",
+      "publishedAt": "2026-12-18T07:34:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bayern Munich aren’t top over Christmas - what does that mean for the title race?",
+      "summary": "For the first time in three years, Bayern Munich will not end the calendar year top of the Bundesliga. They’ve shown often enough in the past, however, that they should never be written off in the title race.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-not-top-christmas-impact-title-race-dortmund-leverkusen-40438",
+      "publishedAt": "2026-12-18T07:24:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
     },
@@ -62,46 +182,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:14:55Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Vrancken's side keep believing to secure landmark win",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:14:55Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:09:32Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-17T22:58:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Milan target Endrick bold statement: ‘I want to leave Real Madrid’",
       "summary": "Endrick has sent out a clear message after Jose Mourinho tried to block his potential...",
       "url": "https://football-italia.net/milan-target-endrick-want-to-leave-real-madrid/",
@@ -132,26 +212,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T22:30:26Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Hearts win at Pafos to progress to Conference League play-offs",
-      "summary": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-      "url": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
-      "publishedAt": "2026-12-17T22:30:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Ederson reveals Atalanta penalty debate with Rowe and Sarri",
       "summary": "Ederson reveals what happened in that Atalanta penalty confusion when Maurizio Sarri ordered Jonathan Rowe...",
       "url": "https://football-italia.net/ederson-reveals-atalanta-penalty-debate-rowe/",
@@ -168,16 +228,6 @@
       "publishedAt": "2026-12-17T22:22:46Z",
       "time": "LATEST",
       "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-      "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-      "publishedAt": "2026-12-17T22:21:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -202,16 +252,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Cardinale ’emotionally involved’ with Milan, replies to Mourinho and wants big 2027 success",
-      "summary": "Gerry Cardinale has ‘fallen in love’ with Milan for the first time in his career,...",
-      "url": "https://football-italia.net/cardinale-emotionally-involved-milan-mourinho/",
-      "publishedAt": "2026-12-17T22:04:40Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "PLAYER RATINGS | Monaco 6-0 Lincoln Red Imps: Folarin Balogun and Matthis Abline on target in win that ensures Monégasques finish top in Conference League",
       "summary": "UEFA Conference League, Matchday 6, 17/12/26 AS Monaco finished top of the UEFA Conference League thanks to the most comfortable of wins against Gibraltan side Lincoln Red Imps (6-0). The…",
       "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-monaco-6-0-lincoln-red-imps-folarin-balogun-and-matthis-abline-on-target-in-win-that-ensures-monegasques-finish-top-in-conference-league/",
@@ -222,12 +262,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-      "summary": "The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat of the Cod Army’s heroics when they dumped out Arsenal in the last round . If the focus was on Fleetwood in the buildup, Everton were able to ruin the party with limited notice to reach the semi-finals of a major competition for the first time since 2016. Thie",
-      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-      "publishedAt": "2026-12-17T21:57:43Z",
+      "title": "Benfica - Estrela - Flashscore.com",
+      "summary": "Benfica - Estrela Flashscore.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE96SnQzaVM3TTNVRTlMN3h1TGdTLXZ4bTdlYkt3eU9IUzNPTVYteGJqbHIyYWdzYVhDc2w0WGQ3NW1hQUNzQjdwWjhiM0FWM1lYYjRBcHJqRTh4NTBDaDBOeFFkOEZ4M284bGNBSjF2bk4wa21ub1o0bVFROEk1dEZnWHNENGx6QzN2dWhEVXM?oc=5",
+      "publishedAt": "2026-12-17T21:49:16Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -238,16 +278,6 @@
       "publishedAt": "2026-12-17T20:25:20Z",
       "time": "LATEST",
       "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "summary": "Mikel Arteta would like to add another attacker Leipzig ‘will keep Antonio beyond winter window’ Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window. Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back league titles for the first time since the 1930s. Arsenal have identified Nusa, who has scored 10",
-      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-      "publishedAt": "2026-12-17T20:14:44Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -268,26 +298,6 @@
       "publishedAt": "2026-12-17T16:46:27Z",
       "time": "LATEST",
       "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "'Special energy in Germany squad' - VfB Stuttgart defender Maximilian Mittelstädt",
-      "summary": "Maximilian Mittelstädt has welcomed his return to the Germany fold under Jürgen Klopp, but admits the club season with VfB Stuttgart isn't going quite as planned. Find out what else the German defender had to say in this exclusive interview with the Bundesliga...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/maximilian-mittelstadt-interview-special-energy-klopp-germany-stuttgart-40447",
-      "publishedAt": "2026-12-17T16:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bayer Leverkusen's Equi Fernández: 'We're rightfully in that position'",
-      "summary": "Equi Fernández believes Bayer Leverkusen fully deserve to be in the hunt for Bundesliga honours after climbing to second in the table ahead of their final game of the calendar year. In an exclusive interview with the Bundesliga, the Argentina international discussed his team's season so far, compatriots Lionel Messi and Facundo Medina, teammate Patrik Schick and more...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/equi-fernandez-interview-bayer-leverkusen-silverware-messi-argentina-schick-40439",
-      "publishedAt": "2026-12-17T16:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -334,20 +344,10 @@
       "category": "Football news",
       "title": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more - Goal.com",
       "summary": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVg5c1REWWdPY0JNeU1DaG5OQ2Ytb25hM0lyLWxrWk5HNjlGNWhQS2NLZ2pld3VYT1dIbEZDWFZHMlEySldiRVNIZFduSVZyRW9MaUF2RkRuNVI5dXl2cTZJbWUyT0ZSVmdvck1MWTJOdVNBNzg4YVYxVVJsX3NudHNyaWRtbk0?oc=5",
-      "publishedAt": "2026-12-17T11:10:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbTE1R0pJdkctbUQ4aGZtTzlMdGpwZnJzdzRRLV9zTFJqLVBSc2ktbXpHcjhyTGVyU29yV0ZoeUZoQjkydjhOeTQyVVpZWWhfWEpUdjlhN0EwUVpVZ2RzM2JpdDd5SWRvaVNLd2ZfS3lLOEdZOThjSmtFbXc3UlJSNTE4UElXVnhiRzNr?oc=5",
+      "publishedAt": "2026-12-17T11:01:45Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T10:57:33Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
@@ -366,16 +366,6 @@
       "summary": "FC Famalicão - Portimonense Line-up: Primeira Liga Football TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZFMW9SZnRrWHVjU2pkOWdxWlhVYjhybV9yN0gxeFJtd0FWLU5pZ0RseTlZYjVGRnRWYzhkbFBJdXNDRjZDeHN2dnZGWGFrclhXbG5LNXMwR19NUmhzTE9PcTAyWFR1RGZucGRlZTFyT2hMUllsaExiemY3Q2ZOWDM4bUZqXzJBSGE5dzA1QkplMUtHZV81TmdKNkFuNEJiTzNDWTAzZHVkdmdsbkx1TmFhaGZOZw?oc=5",
       "publishedAt": "2026-12-17T06:52:36Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 - TNT Sports",
-      "summary": "Vitória Guimarães - Santa Clara Live - Primeira Liga: Football Scores & Highlights - 01/05/2022 TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlRRX293b2tTdGFpY1gzbEpsb3VudlpJRlJPWG16aGQ1WlpGZDJMXzA4aDRtZk1vUWtpS1M4MVhDYkszWDQ2WGE3WkFOWTNVSVFlVzlmbTNzQXRlNmpPVjd4eE0yeXd6bHdiMlp4RTI3QjdSWVJldjk0RkE4VGl3YU1iUThDa2ZDamY1UUwyNHEzN1F3U19EWEdoR3FyMTJtcTMzbkwwY0RPa1FS?oc=5",
-      "publishedAt": "2026-12-17T00:42:14Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
@@ -472,6 +462,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T16:58:53Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Barcelona hit Málaga for six as Raphinha, Yamal and Fermín all reach double figures",
       "summary": "Barcelona won 6-0 at bottom side Málaga to make it 10 straight wins in LaLiga and the Champions League, even without Pedri, De Jong and Lamine Yamal. Real Madrid's 5-0 rout of Osasuna then left the leaders eight points clear. The post Barcelona hit Málaga for six as Raphinha, Yamal and Fermín all reach double figures appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/15/barcelona-hit-malaga-for-six-as-raphinha-yamal-and-fermin-all-reach-double-figures",
@@ -534,24 +534,6 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Hockey_League_shield_%282%29.svg",
     "scores": [
       {
-        "id": "2026020550",
-        "date": "2026-12-16",
-        "timestamp": "2026-12-17T03:00:00Z",
-        "away": "Sharks",
-        "awayFull": "Sharks",
-        "awayAbbrev": "SJS",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "awayScore": 4,
-        "home": "Golden Knights",
-        "homeFull": "Golden Knights",
-        "homeAbbrev": "VGK",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "homeScore": 3,
-        "status": "FINAL / SO",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/sjs-vs-vgk/2026/12/16/2026020550"
-      },
-      {
         "id": "2026020551",
         "date": "2026-12-17",
         "timestamp": "2026-12-18T00:00:00Z",
@@ -566,7 +548,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "homeScore": 3,
         "status": "FINAL",
-        "gameState": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/stl-vs-bos/2026/12/17/2026020551"
       },
       {
@@ -582,9 +564,9 @@
         "homeFull": "Lightning",
         "homeAbbrev": "TBL",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "homeScore": 2,
-        "status": "LIVE · P3 · 05:28",
-        "gameState": "LIVE",
+        "homeScore": 4,
+        "status": "FINAL / OT",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/cgy-vs-tbl/2026/12/17/2026020552"
       },
       {
@@ -595,14 +577,14 @@
         "awayFull": "Kings",
         "awayAbbrev": "LAK",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "awayScore": 2,
+        "awayScore": 3,
         "home": "Penguins",
         "homeFull": "Penguins",
         "homeAbbrev": "PIT",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
         "homeScore": 2,
-        "status": "LIVE · P3 · 04:32",
-        "gameState": "CRIT",
+        "status": "FINAL / OT",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/lak-vs-pit/2026/12/17/2026020554"
       },
       {
@@ -619,8 +601,8 @@
         "homeAbbrev": "WSH",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
         "homeScore": 1,
-        "status": "LIVE · P3 · 02:21",
-        "gameState": "CRIT",
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/det-vs-wsh/2026/12/17/2026020555"
       },
       {
@@ -636,9 +618,9 @@
         "homeFull": "Blue Jackets",
         "homeAbbrev": "CBJ",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P4 · 04:11",
-        "gameState": "CRIT",
+        "homeScore": 4,
+        "status": "FINAL / OT",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/sea-vs-cbj/2026/12/17/2026020556"
       },
       {
@@ -649,14 +631,14 @@
         "awayFull": "Maple Leafs",
         "awayAbbrev": "TOR",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "awayScore": 0,
+        "awayScore": 1,
         "home": "Devils",
         "homeFull": "Devils",
         "homeAbbrev": "NJD",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "homeScore": 2,
-        "status": "LIVE · P3 · 14:07",
-        "gameState": "LIVE",
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/tor-vs-njd/2026/12/17/2026020553"
       },
       {
@@ -667,14 +649,14 @@
         "awayFull": "Stars",
         "awayAbbrev": "DAL",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "awayScore": 0,
+        "awayScore": 1,
         "home": "Oilers",
         "homeFull": "Oilers",
         "homeAbbrev": "EDM",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P2 · 06:32",
-        "gameState": "LIVE",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/dal-vs-edm/2026/12/17/2026020557"
       },
       {
@@ -690,9 +672,9 @@
         "homeFull": "Mammoth",
         "homeAbbrev": "UTA",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "homeScore": 0,
-        "status": "LIVE · P1 · 04:24",
-        "gameState": "LIVE",
+        "homeScore": 1,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/car-vs-uta/2026/12/17/2026020558"
       },
       {
@@ -820,6 +802,24 @@
         "status": "Sat · 02:00",
         "gameState": "FUT",
         "url": "https://www.nhl.com/gamecenter/car-vs-col/2026/12/18/2026020565"
+      },
+      {
+        "id": "2026020566",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T03:00:00Z",
+        "away": "Islanders",
+        "awayFull": "Islanders",
+        "awayAbbrev": "NYI",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "awayScore": null,
+        "home": "Golden Knights",
+        "homeFull": "Golden Knights",
+        "homeAbbrev": "VGK",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "homeScore": null,
+        "status": "Sat · 03:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/nyi-vs-vgk/2026/12/18/2026020566"
       }
     ],
     "recentResults": [
@@ -906,13 +906,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 1,
           "conferenceRank": 1,
-          "gamesPlayed": 33,
+          "gamesPlayed": 34,
           "wins": 26,
-          "losses": 4,
+          "losses": 5,
           "otLosses": 3,
           "points": 55,
-          "streakCode": "W",
-          "streakCount": 5
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "New Jersey Devils",
@@ -922,12 +922,12 @@
           "divisionName": "Metropolitan",
           "divisionRank": 2,
           "conferenceRank": 2,
-          "gamesPlayed": 34,
-          "wins": 25,
+          "gamesPlayed": 35,
+          "wins": 26,
           "losses": 9,
           "otLosses": 0,
-          "points": 50,
-          "streakCode": "L",
+          "points": 52,
+          "streakCode": "W",
           "streakCount": 1
         },
         {
@@ -970,12 +970,12 @@
           "divisionName": "Atlantic",
           "divisionRank": 3,
           "conferenceRank": 5,
-          "gamesPlayed": 33,
-          "wins": 18,
+          "gamesPlayed": 34,
+          "wins": 19,
           "losses": 11,
           "otLosses": 4,
-          "points": 40,
-          "streakCode": "L",
+          "points": 42,
+          "streakCode": "W",
           "streakCount": 1
         },
         {
@@ -1002,12 +1002,12 @@
           "divisionName": "Atlantic",
           "divisionRank": 5,
           "conferenceRank": 7,
-          "gamesPlayed": 33,
+          "gamesPlayed": 34,
           "wins": 19,
-          "losses": 13,
+          "losses": 14,
           "otLosses": 1,
           "points": 39,
-          "streakCode": "W",
+          "streakCode": "L",
           "streakCount": 1
         },
         {
@@ -1066,13 +1066,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 5,
           "conferenceRank": 11,
-          "gamesPlayed": 31,
+          "gamesPlayed": 32,
           "wins": 18,
-          "losses": 13,
+          "losses": 14,
           "otLosses": 0,
           "points": 36,
-          "streakCode": "W",
-          "streakCount": 5
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "Philadelphia Flyers",
@@ -1091,20 +1091,36 @@
           "streakCount": 3
         },
         {
+          "name": "Columbus Blue Jackets",
+          "abbrev": "CBJ",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 7,
+          "conferenceRank": 13,
+          "gamesPlayed": 33,
+          "wins": 15,
+          "losses": 17,
+          "otLosses": 1,
+          "points": 31,
+          "streakCode": "W",
+          "streakCount": 1
+        },
+        {
           "name": "Pittsburgh Penguins",
           "abbrev": "PIT",
           "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
           "divisionAbbrev": "M",
           "divisionName": "Metropolitan",
-          "divisionRank": 7,
-          "conferenceRank": 13,
-          "gamesPlayed": 34,
+          "divisionRank": 8,
+          "conferenceRank": 14,
+          "gamesPlayed": 35,
           "wins": 14,
           "losses": 18,
-          "otLosses": 2,
-          "points": 30,
-          "streakCode": "W",
-          "streakCount": 2
+          "otLosses": 3,
+          "points": 31,
+          "streakCode": "OT",
+          "streakCount": 1
         },
         {
           "name": "Toronto Maple Leafs",
@@ -1113,30 +1129,14 @@
           "divisionAbbrev": "A",
           "divisionName": "Atlantic",
           "divisionRank": 7,
-          "conferenceRank": 14,
-          "gamesPlayed": 35,
+          "conferenceRank": 15,
+          "gamesPlayed": 36,
           "wins": 12,
-          "losses": 17,
+          "losses": 18,
           "otLosses": 6,
           "points": 30,
-          "streakCode": "OT",
-          "streakCount": 1
-        },
-        {
-          "name": "Columbus Blue Jackets",
-          "abbrev": "CBJ",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-          "divisionAbbrev": "M",
-          "divisionName": "Metropolitan",
-          "divisionRank": 8,
-          "conferenceRank": 15,
-          "gamesPlayed": 32,
-          "wins": 14,
-          "losses": 17,
-          "otLosses": 1,
-          "points": 29,
           "streakCode": "L",
-          "streakCount": 3
+          "streakCount": 1
         },
         {
           "name": "Detroit Red Wings",
@@ -1146,32 +1146,16 @@
           "divisionName": "Atlantic",
           "divisionRank": 8,
           "conferenceRank": 16,
-          "gamesPlayed": 33,
-          "wins": 11,
+          "gamesPlayed": 34,
+          "wins": 12,
           "losses": 17,
           "otLosses": 5,
-          "points": 27,
+          "points": 29,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         }
       ],
       "west": [
-        {
-          "name": "Minnesota Wild",
-          "abbrev": "MIN",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-          "divisionAbbrev": "C",
-          "divisionName": "Central",
-          "divisionRank": 1,
-          "conferenceRank": 1,
-          "gamesPlayed": 36,
-          "wins": 23,
-          "losses": 7,
-          "otLosses": 6,
-          "points": 52,
-          "streakCode": "W",
-          "streakCount": 2
-        },
         {
           "name": "Edmonton Oilers",
           "abbrev": "EDM",
@@ -1179,14 +1163,30 @@
           "divisionAbbrev": "P",
           "divisionName": "Pacific",
           "divisionRank": 1,
-          "conferenceRank": 2,
-          "gamesPlayed": 36,
-          "wins": 24,
+          "conferenceRank": 1,
+          "gamesPlayed": 37,
+          "wins": 25,
           "losses": 8,
           "otLosses": 4,
-          "points": 52,
-          "streakCode": "L",
+          "points": 54,
+          "streakCode": "W",
           "streakCount": 1
+        },
+        {
+          "name": "Minnesota Wild",
+          "abbrev": "MIN",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 1,
+          "conferenceRank": 2,
+          "gamesPlayed": 36,
+          "wins": 23,
+          "losses": 7,
+          "otLosses": 6,
+          "points": 52,
+          "streakCode": "W",
+          "streakCount": 2
         },
         {
           "name": "Colorado Avalanche",
@@ -1221,36 +1221,36 @@
           "streakCount": 2
         },
         {
-          "name": "Dallas Stars",
-          "abbrev": "DAL",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-          "divisionAbbrev": "C",
-          "divisionName": "Central",
-          "divisionRank": 3,
-          "conferenceRank": 5,
-          "gamesPlayed": 32,
-          "wins": 20,
-          "losses": 10,
-          "otLosses": 2,
-          "points": 42,
-          "streakCode": "L",
-          "streakCount": 1
-        },
-        {
           "name": "Utah Mammoth",
           "abbrev": "UTA",
           "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
           "divisionAbbrev": "C",
           "divisionName": "Central",
-          "divisionRank": 4,
-          "conferenceRank": 6,
-          "gamesPlayed": 36,
-          "wins": 19,
+          "divisionRank": 3,
+          "conferenceRank": 5,
+          "gamesPlayed": 37,
+          "wins": 20,
           "losses": 13,
           "otLosses": 4,
-          "points": 42,
-          "streakCode": "OT",
+          "points": 44,
+          "streakCode": "W",
           "streakCount": 1
+        },
+        {
+          "name": "Dallas Stars",
+          "abbrev": "DAL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 4,
+          "conferenceRank": 6,
+          "gamesPlayed": 33,
+          "wins": 20,
+          "losses": 11,
+          "otLosses": 2,
+          "points": 42,
+          "streakCode": "L",
+          "streakCount": 2
         },
         {
           "name": "Nashville Predators",
@@ -1269,35 +1269,35 @@
           "streakCount": 1
         },
         {
+          "name": "St. Louis Blues",
+          "abbrev": "STL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 6,
+          "conferenceRank": 8,
+          "gamesPlayed": 36,
+          "wins": 18,
+          "losses": 14,
+          "otLosses": 4,
+          "points": 40,
+          "streakCode": "W",
+          "streakCount": 1
+        },
+        {
           "name": "Winnipeg Jets",
           "abbrev": "WPG",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
           "divisionAbbrev": "C",
           "divisionName": "Central",
-          "divisionRank": 6,
-          "conferenceRank": 8,
+          "divisionRank": 7,
+          "conferenceRank": 9,
           "gamesPlayed": 36,
           "wins": 17,
           "losses": 14,
           "otLosses": 5,
           "points": 39,
           "streakCode": "W",
-          "streakCount": 1
-        },
-        {
-          "name": "St. Louis Blues",
-          "abbrev": "STL",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-          "divisionAbbrev": "C",
-          "divisionName": "Central",
-          "divisionRank": 7,
-          "conferenceRank": 9,
-          "gamesPlayed": 35,
-          "wins": 17,
-          "losses": 14,
-          "otLosses": 4,
-          "points": 38,
-          "streakCode": "OT",
           "streakCount": 1
         },
         {
@@ -1340,12 +1340,12 @@
           "divisionName": "Pacific",
           "divisionRank": 5,
           "conferenceRank": 12,
-          "gamesPlayed": 32,
+          "gamesPlayed": 33,
           "wins": 15,
           "losses": 13,
-          "otLosses": 4,
-          "points": 34,
-          "streakCode": "W",
+          "otLosses": 5,
+          "points": 35,
+          "streakCode": "OT",
           "streakCount": 1
         },
         {
@@ -1356,13 +1356,13 @@
           "divisionName": "Pacific",
           "divisionRank": 6,
           "conferenceRank": 13,
-          "gamesPlayed": 35,
+          "gamesPlayed": 36,
           "wins": 14,
           "losses": 18,
-          "otLosses": 3,
-          "points": 31,
+          "otLosses": 4,
+          "points": 32,
           "streakCode": "OT",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Los Angeles Kings",
@@ -1372,13 +1372,13 @@
           "divisionName": "Pacific",
           "divisionRank": 7,
           "conferenceRank": 14,
-          "gamesPlayed": 31,
-          "wins": 13,
+          "gamesPlayed": 32,
+          "wins": 14,
           "losses": 16,
           "otLosses": 2,
-          "points": 28,
-          "streakCode": "L",
-          "streakCount": 3
+          "points": 30,
+          "streakCode": "W",
+          "streakCount": 1
         },
         {
           "name": "Chicago Blackhawks",
@@ -1414,7 +1414,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-18T02:35:06Z",
+    "updatedAt": "2026-12-18T08:45:52Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1479,7 +1479,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-18T02:35:12Z"
+    "newsUpdatedAt": "2026-12-18T08:45:57Z"
   },
   "leagues": {
     "champions": {
@@ -1506,18 +1506,6 @@
           "https://crests.football-data.org/67.png"
         ],
         [
-          "BOU",
-          "Bournemouth",
-          null,
-          "COV",
-          "Coventry City",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/bournemouth.png",
-          "https://crests.football-data.org/1076.png"
-        ],
-        [
           "MCI",
           "Man City",
           null,
@@ -1542,6 +1530,18 @@
           "https://crests.football-data.org/63.png"
         ],
         [
+          "BOU",
+          "Bournemouth",
+          null,
+          "COV",
+          "Coventry City",
+          null,
+          "Sat 19 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/bournemouth.png",
+          "https://crests.football-data.org/1076.png"
+        ],
+        [
           "LIV",
           "Liverpool",
           null,
@@ -1552,6 +1552,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/64.png",
           "https://crests.football-data.org/73.png"
+        ],
+        [
+          "NOT",
+          "Nottingham",
+          null,
+          "EVE",
+          "Everton",
+          null,
+          "Sun 20 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/351.png",
+          "https://crests.football-data.org/62.png"
         ],
         [
           "SUN",
@@ -1576,18 +1588,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/397.png",
           "https://crests.football-data.org/349.png"
-        ],
-        [
-          "NOT",
-          "Nottingham",
-          null,
-          "EVE",
-          "Everton",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/351.png",
-          "https://crests.football-data.org/62.png"
         ],
         [
           "ARS",
@@ -3352,18 +3352,6 @@
           "https://crests.football-data.org/78.png"
         ],
         [
-          "ALA",
-          "Alavés",
-          null,
-          "ELC",
-          "Elche",
-          null,
-          "Sun 20 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/263.png",
-          "https://crests.football-data.org/285.png"
-        ],
-        [
           "GET",
           "Getafe",
           null,
@@ -3374,6 +3362,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/82.png",
           "https://crests.football-data.org/88.png"
+        ],
+        [
+          "ALA",
+          "Alavés",
+          null,
+          "ELC",
+          "Elche",
+          null,
+          "Sun 20 · KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/263.png",
+          "https://crests.football-data.org/285.png"
         ],
         [
           "DEP",
@@ -3613,7 +3613,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-18T02:35:12Z",
+  "newsUpdatedAt": "2026-12-18T08:45:57Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3695,7 +3695,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-18T02:35:14Z"
+    "updatedAt": "2026-12-18T08:46:02Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3833,28 +3833,18 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-18T02:35:14Z",
-    "updatedAt": "2026-12-18T02:35:14Z",
+    "championsUpdatedAt": "2026-12-18T08:46:02Z",
+    "updatedAt": "2026-12-18T08:46:02Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Jade Cargill Says She's 'Out For A While Recovering'",
-        "summary": "Jade Cargill gives an update on her status. On Instagram, a fan replied to a photo of Cargill asking, \"Please tell me you'll be in SmackDown this Friday i miss seeing the storm\" Cargill replied, \"nope. I’m out for a while recovering.\" https://x.com/WrestlePurists/status/2133700934312308987?a=SOhjAdqOtdjK5wNobVE&s=20 Cargill last wrestled at WWE Survivor Series in the WarGames match, teaming…",
-        "url": "https://www.fightful.com/wrestling-news/jade-cargill-says-shes-out-for-a-while-recovering",
-        "publishedAt": "2026-12-17T23:32:24Z",
-        "time": "3 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Richard Adonis Named Damon Voss In WWE",
-        "summary": "Richard Adonis is now Damon Voss. Adonis joined the WWE ID program on October 12, and now he has a WWE name, revealing his new ring name. He posted a vignette on social media revealing his new look and character, which gives vampire vibes. In the vignette, he states, \"The world will bend to Damon…",
-        "url": "https://www.fightful.com/wrestling-news/richard-adonis-named-damon-voss-in-wwe",
-        "publishedAt": "2026-12-17T22:37:58Z",
-        "time": "3 HRS AGO",
-        "source": "Fightful"
+        "title": "Kendal Grey Talks Working Relationship With Shawn Michaels In WWE NXT",
+        "summary": "WWE's Kendal Grey has discussed her relationship with NXT boss Shawn Michaels and how she often tries to learn as much as she can from him.",
+        "url": "https://www.wrestlinginc.com/2346272/wwe-nxt-kendal-grey-shawn-michaels-working-relationship/",
+        "publishedAt": "2026-12-18T02:00:00Z",
+        "time": "6 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3863,18 +3853,8 @@
         "summary": "The milestone 40th WWE Royal Rumble might get even more stacked at its staple attraction matches are reportedly under consideration for expansion.",
         "url": "https://www.wrestlinginc.com/2350013/wwe-reportedly-floating-idea-40-man-royal-rumble/",
         "publishedAt": "2026-12-17T22:12:45Z",
-        "time": "4 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "The Rock Says He Would Love A Match Against Roman Reigns, 'It Requires A Lot Of Timing'",
-        "summary": "The Rock and Roman Reigns were on course to face at WrestleMania XL before the audience chose Cody Rhodes, leading to \"The Final Boss.\" Instead of battling each other at WrestleMania XL, Rock and Roman teamed against Rhodes & Seth Rollins in what is the Rock's last match for the time being. Appearing on All…",
-        "url": "https://www.fightful.com/wrestling-news/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing",
-        "publishedAt": "2026-12-17T21:49:23Z",
-        "time": "4 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -3883,7 +3863,7 @@
         "summary": "Eric Bischoff has discussed the John Cena Classic, praising the concept but believing WWE fell short in a few key areas, particularly when it came to the rules.",
         "url": "https://www.wrestlinginc.com/2348954/wwe-john-cena-classic-eric-bischoff-cool-idea-stakes/",
         "publishedAt": "2026-12-17T16:30:00Z",
-        "time": "10 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3893,7 +3873,7 @@
         "summary": "The Rock has addressed whether leaving his sunglasses and microphone in the ring at WWE Survivor Series signaled his retirement from in-ring competition.",
         "url": "https://www.wrestlinginc.com/2348924/wwe-survivor-series-rock-dwayne-johnson-retirement/",
         "publishedAt": "2026-12-17T16:00:00Z",
-        "time": "10 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3903,7 +3883,7 @@
         "summary": "AEW CEO Tony Khan has explained why it was important for him to pay tribute to Bronson Reed, despite the late star never having wrestled for the promotion.",
         "url": "https://www.wrestlinginc.com/2348908/aew-tony-khan-tribute-wwe-bronson-reed/",
         "publishedAt": "2026-12-17T15:30:00Z",
-        "time": "11 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3913,7 +3893,7 @@
         "summary": "Bully Ray praised Zilla Fatu, who won the men's John Cena Classic, but believes he was the second-best performer of the night, behind another WWE NXT star.",
         "url": "https://www.wrestlinginc.com/2348904/bully-ray-wwe-john-cena-classic-mvp-shiloh-hill-zilla-fatu-vote-win/",
         "publishedAt": "2026-12-17T15:00:00Z",
-        "time": "11 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3923,17 +3903,7 @@
         "summary": "WWE star Roman Reigns is teaming with a bodybuilder to launch a new brand of supplements.",
         "url": "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition/",
         "publishedAt": "2026-12-17T14:30:00Z",
-        "time": "12 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE's John Cena Says He Was Hesitant To Surpass Ric Flair's World Title Record",
-        "summary": "John Cena has discussed his reluctance to break Ric Flair's world title record and why he eventually decided to win his 17th WWE world championship.",
-        "url": "https://www.wrestlinginc.com/2346258/wwe-john-cena-ric-flair-hesitant-surpass-world-title-record/",
-        "publishedAt": "2026-12-17T13:30:00Z",
-        "time": "13 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
