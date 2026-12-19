@@ -1,43 +1,43 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-19T18:49:39Z",
+  "updatedAt": "2026-12-19T21:46:08Z",
   "tablesUpdatedAt": "2026-12-19T18:49:38Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España",
   "news": [
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liverpool v Tottenham: Premier League – live",
-      "summary": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be … [Fernandes, Sandro Tonali and James Maddison] is a good balance … they are good with the ball … off the ball also … in this stadium we need to play with the ball … Dominic Solanke is playing very w",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "publishedAt": "2026-12-19T18:44:29Z",
+      "title": "Serie A | Roma 0-3 Juventus: Spalletti confirms full Giallorossi crisis",
+      "summary": "A surprisingly sluggish Roma fell to their third consecutive Serie A defeat, as Juventus closed...",
+      "url": "https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/",
+      "publishedAt": "2026-12-19T21:38:44Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegati",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "publishedAt": "2026-12-19T21:28:20Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Serie A official line-ups: Roma vs. Juventus",
-      "summary": "Roma hope Paulo Dybala, Donyell Malen and Matias Soulé can end their losing streak, while...",
-      "url": "https://football-italia.net/serie-a-official-line-ups-roma-vs-juventus-3/",
-      "publishedAt": "2026-12-19T18:44:10Z",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:47:37Z",
       "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list",
-      "summary": "Fenerbahçe have made the first move for Arsenal centre-back Cristhian Mosquera, a player Inter have...",
-      "url": "https://football-italia.net/fenerbahce-inter-for-arsenal-mosquera/",
-      "publishedAt": "2026-12-19T18:43:52Z",
-      "time": "LATEST",
-      "source": "Football Italia"
+      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
@@ -45,59 +45,159 @@
       "title": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
       "summary": "{rsn-live-v2}",
       "url": "https://football-italia.net/serie-a-liveblog-roma-juventus-milan-como-sas/",
-      "publishedAt": "2026-12-19T18:39:58Z",
+      "publishedAt": "2026-12-19T20:41:58Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:37:52Z",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:41:48Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:37:44Z",
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:35:02Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Maresca hits back over Man City’s Donnarumma errors: ‘And?’",
-      "summary": "Enzo Maresca has leapt to the defence of Gianluigi Donnarumma after another costly error from...",
-      "url": "https://football-italia.net/maresca-hits-back-over-donnarumma/",
-      "publishedAt": "2026-12-19T18:22:36Z",
+      "title": "Milan confirm worst Mario Gila injury with complete rupture of patellar tendon, out 7-9 months",
+      "summary": "Milan have confirmed the worst possible diagnosis for Mario Gila after he was stretchered off,...",
+      "url": "https://football-italia.net/milan-confirm-mario-gila-injury-rupture-tendon/",
+      "publishedAt": "2026-12-19T20:34:22Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "'It's just SENSATIONAL!' - Gakpo capitalises on Fernandes error to give Liverpool lead",
-      "summary": "Cody Gakpo capitalises on a horrible error from Mateus Fernandes in the middle of the park to give Liverpool the lead against Spurs.",
-      "url": "https://www.skysports.com/watch/video/13625868/goal-c-gakpo-37-liverpool-1-0-tottenham-hotspur",
-      "publishedAt": "2026-12-19T18:12:00Z",
+      "title": "Spurs latest: De Zerbi backs Solanke to rediscover form despite Liverpool misses",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-19T20:30:00Z",
       "time": "LATEST",
       "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:09:03Z",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:29:47Z",
       "time": "LATEST",
       "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
+      "summary": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
+      "url": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+      "publishedAt": "2026-12-19T20:20:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "summary": "",
+      "url": "https://www.skysports.com/football/news/11095/13625687/xxxx-premier-league-hits-and-misses",
+      "publishedAt": "2026-12-19T20:20:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Milan goalkeeper Maignan: ‘Gila wouldn’t have been injured if the referee did his job’",
+      "summary": "Mike Maignan has blamed referee Livio Marinelli for Mario Gila’s injury in Milan’s 1-1 draw...",
+      "url": "https://football-italia.net/milan-goalkeeper-maignan-gila-referee/",
+      "publishedAt": "2026-12-19T20:15:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
+      "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place o",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "publishedAt": "2026-12-19T20:12:14Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+      "summary": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+      "url": "https://www.skysports.com/football/news/11095/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+      "publishedAt": "2026-12-19T20:09:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+      "summary": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lew",
+      "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+      "publishedAt": "2026-12-19T20:00:45Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "summary": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again. Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to join Spurs and Manchester City during the last transfer window, as his two goals delivered an important win for Andoni Iraola’s team and lifted them to third in the table. Gakpo also scored in the Carabao Cup victory over R",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "publishedAt": "2026-12-19T19:46:49Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bayer Leverkusen top of Bundesliga at new year – what are their title chances?",
+      "summary": "Bayer Leverkusen will go into 2027 top of the Bundesliga table over the winter break for the first time since 2023/24, but what are their chances of deposing Bayern Munich as champions? We delve into the history books...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-top-at-new-year-what-are-their-title-chances-bayern-40448",
+      "publishedAt": "2026-12-19T19:30:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "RB Leipzig blow nine-man Borussia Dortmund away in a dominant Christmas win",
+      "summary": "Christopher Nkunku scored twice as a relentless RB Leipzig swept Borussia Dortmund aside in a 2-0 home win on Matchday 14, with red cards for Waldemar Anton and Julian Ryerson compounding BVB’s misery.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498",
+      "publishedAt": "2026-12-19T19:29:11Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Leaders Bayer Leverkusen emerging as serious players in Bundesliga title race under Carles Martínez",
+      "summary": "Speaking at Carles Martínez’s unveiling as Bayer Leverkusen head coach in June, managing director for sport Simon Rolfes described the Spaniard as the “best fit” for a Werkself squad embarking on their “next phase of development”. Fourteen league games into the season, Martínez and his players are well ahead of the curve.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-serious-title-contenders-under-carles-martinez-schick-moreira-40496",
+      "publishedAt": "2026-12-19T19:10:54Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -108,36 +208,6 @@
       "publishedAt": "2026-12-19T18:04:52Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Coventry latest: 'We showed another side of ourselves at Bournemouth' - Lampard",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-19T18:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bournemouth latest: Rose plays down Evanilson’s reaction to substitution",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-19T18:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-      "summary": "Will Bournemouth’s season of wild fluctuations continue? Bookending an 11-game winning run, two winless sequences, and the latest now extends to six matches. Dogged, determined Coventry dug out a late leveller to Antonio Silva’s header via Tatsuhiro Sakamoto. It added to another statistical anomaly for Bournemouth. Alex Scott is yet to enjoy victory from a Premier League game he has started this season. A head injury meant he was unable to complete the 90 minutes and his skills were missed when ",
-      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
-      "publishedAt": "2026-12-19T17:57:40Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -202,92 +272,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-      "summary": "Ramazani leveller seals 3-3 draw for Burnley Norwich win 3-1; Middlesbrough 1-0 Portsmouth Burnley twice came from behind to rescue a point at Turf Moor in a compelling 3-3 Championship draw with Stoke . Mark Robins’ side dominated the first half and led 2-0 at the break, but faced a stirring Burnley response in the second period as they initially cancelled out that two-goal lead. Bosun Lawal’s sensational strike from distance had looked set to secure all three points for Stoke and put them into",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "publishedAt": "2026-12-19T17:37:07Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T17:35:14Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts. Antonee Robinson picked u",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-      "publishedAt": "2026-12-19T17:34:56Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Donnarumma HOWLER gifts Hull late goal!",
-      "summary": "Gianluigi Donnarumma passes the ball to Ilyas Ansah and gifts Hull City an easy late goal against Manchester City.",
-      "url": "https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
-      "publishedAt": "2026-12-19T17:31:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Bundesliga Matchday 14 video highlights",
       "summary": "Bayern Munich were back to winning ways, Bayer Leverkusen proved too strong for Eintracht Frankfurt, and Cologne fought from behind to claim a point away at Mainz on a captivating Matchday 14 in the Bundesliga.",
       "url": "https://www.bundesliga.com/en/bundesliga/news/bundesliga-video-highlights-bayern-munich-borussia-dortmund-leverkusen-leipzig-937",
       "publishedAt": "2026-12-19T17:29:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "English football players in Germany: The 2026/27 edition",
-      "summary": "Over the years, English players have become an increasingly common fixture in the Bundesliga. This term, there are seven - led by Bayern Munich star Harry Kane. Here's how they're getting on...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/english-players-germany-2026-27-kane-bellingham-quansah-39084",
-      "publishedAt": "2026-12-19T17:28:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Elversberg and Hamburg share the spoils",
-      "summary": "Elversberg and Hamburg played out a 1-1 draw in the Saarland on Matchday 14 on the final weekend of Bundesliga action in 2026.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/elversberg-hamburg-match-report-highlights-matchday-14-40491",
-      "publishedAt": "2026-12-19T16:29:58Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Alexis Claude-Maurice inspires Augsburg to a stunning comeback over Paderborn",
-      "summary": "Augsburg put in a fantastic second half display to come from behind and beat Paderborn 3-2 on Matchday 14, with Alexis Claude-Maurice playing a part in all three of their goals.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/augsburg-paderborn-match-report-highlights-matchday-14-40489",
-      "publishedAt": "2026-12-19T16:29:04Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Monaco’s Folarin Balogun offered to AC Milan",
-      "summary": "AS Monaco’s Folarin Balogun (25) has been to Serie A giants AC Milan, as per a report from La Corriere dello Sport. The USMNT international will be allowed to leave…",
-      "url": "https://www.getfootballnewsfrance.com/2026/monacos-folarin-balogun-offered-to-ac-milan/",
-      "publishedAt": "2026-12-19T16:22:36Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -328,36 +318,6 @@
       "publishedAt": "2026-12-18T22:49:30Z",
       "time": "LATEST",
       "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Angers knocked out by fourth-tier side; favourites secure spots in Coupe de France round of 32",
-      "summary": "This Friday marked the start of the Round of 32 in the Coupe de France. And with it came the entry of Ligue 1 clubs into the competition. The evening…",
-      "url": "https://www.getfootballnewsfrance.com/2026/angers-knocked-out-by-fourth-tier-side-favourites-secure-spots-in-coupe-de-france-round-of-32/",
-      "publishedAt": "2026-12-18T22:00:59Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Official | Anis Soubeir extends AS Monaco contract",
-      "summary": "Anis Soubeir (19) has extended his contract at AS Monaco. The Morocco youth international has made 12 first-team appearances this season. Soubeir joined Monaco from FC Metz in the summer…",
-      "url": "https://www.getfootballnewsfrance.com/2026/official-anis-soubeir-extends-as-monaco-contract/",
-      "publishedAt": "2026-12-18T17:04:57Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Official | Marseille to play remaining UEFA Europa League games behind closed doors",
-      "summary": "Olympique de Marseille have been hit by severe sanctions handed by UEFA’s Appeals Body following the incidents that marred their Europa League home win against Levski Sofia. UEFA have ordered…",
-      "url": "https://www.getfootballnewsfrance.com/2026/official-marseille-to-play-remaining-uefa-europa-league-games-behind-closes-doors/",
-      "publishedAt": "2026-12-18T14:29:47Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -432,52 +392,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Belgian FA set to take legal action as FIFA continues to avoid answers over Folarin Balogun case",
-      "summary": "FIFA were certainly naïve if they thought that the passage of time would cause the Belgian FA (KBVB) to forget about the Folarin Balogun incident at the 2026 World Cup.…",
-      "url": "https://getfootballnewsbene.com/belgian-fa-set-to-take-legal-action-as-fifa-continues-to-avoid-answers-over-folarin-balogun-case/",
-      "publishedAt": "2026-12-17T15:57:54Z",
-      "time": "LATEST",
-      "source": "Get Belgian & Dutch Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "‘There has been some contact’: Ruud Nijstad fully focused on getting fit for FC Twente amid Barcelona interest",
-      "summary": "In an interview with ESPN, Ruud Nijstad talked about transfer interest from Barcelona as well as his expected return from injury for FC Twente. The teenager suffered a knee injury…",
-      "url": "https://getfootballnewsbene.com/there-has-been-some-contact-ruud-nijstad-fully-focused-on-getting-fit-for-fc-twente-amid-barcelona-interest/",
-      "publishedAt": "2026-12-17T15:49:26Z",
-      "time": "LATEST",
-      "source": "Get Belgian & Dutch Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run",
       "summary": "Barcelona are through to the Copa del Rey last 16, but the player behind their win at Real Zaragoza was sent off. The referee's report mentions only a 'glasses' gesture, which suggests any ban would fall in the cup rather than LaLiga. The post Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/17/cancelos-red-points-to-a-copa-only-ban-as-barcelona-reach-last-16-on-an-11-game-run",
       "publishedAt": "2026-12-17T07:18:30Z",
       "time": "LATEST",
       "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Interim-led Feyenoord take step back to confidence with cup victory over third-tier Veenendaal",
-      "summary": "Despite still reeling in the wake of Giovanni van Bronckhorst's mutual exit, Feyenoord finally returned to winning ways in the KNVB Beker.",
-      "url": "https://getfootballnewsbene.com/interim-led-feyenoord-take-step-back-to-confidence-with-cup-victory-over-third-tier-veenendaal/",
-      "publishedAt": "2026-12-16T21:06:32Z",
-      "time": "LATEST",
-      "source": "Get Belgian & Dutch Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Former Schalke 04 striker arrested over gambling charges following release from KV Mechelen",
-      "summary": "Former Schalke 04 and Fortuna Düsseldorf striker Benito Raman is in big trouble. As reported by HLN, the striker is facing the prospect of a huge fine and time in…",
-      "url": "https://getfootballnewsbene.com/former-schalke-04-striker-arrested-over-gambling-charges-following-release-from-kv-mechelen/",
-      "publishedAt": "2026-12-16T11:29:41Z",
-      "time": "LATEST",
-      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -667,14 +587,14 @@
         "awayFull": "Bruins",
         "awayAbbrev": "BOS",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "awayScore": 1,
+        "awayScore": 2,
         "home": "Devils",
         "homeFull": "Devils",
         "homeAbbrev": "NJD",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "homeScore": 4,
-        "status": "LIVE · P2 · 15:35",
-        "gameState": "LIVE",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/19/2026020567"
       },
       {
@@ -685,14 +605,14 @@
         "awayFull": "Flames",
         "awayAbbrev": "CGY",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "awayScore": 0,
+        "awayScore": 1,
         "home": "Panthers",
         "homeFull": "Panthers",
         "homeAbbrev": "FLA",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P1 · 11:47",
-        "gameState": "LIVE",
+        "homeScore": 4,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/cgy-vs-fla/2026/12/19/2026020568"
       },
       {
@@ -703,14 +623,14 @@
         "awayFull": "Mammoth",
         "awayAbbrev": "UTA",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "awayScore": null,
+        "awayScore": 0,
         "home": "Oilers",
         "homeFull": "Oilers",
         "homeAbbrev": "EDM",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "homeScore": null,
-        "status": "Sat · 20:30",
-        "gameState": "FUT",
+        "homeScore": 1,
+        "status": "LIVE · P2 · 16:23",
+        "gameState": "LIVE",
         "url": "https://www.nhl.com/gamecenter/uta-vs-edm/2026/12/19/2026020569"
       },
       {
@@ -904,13 +824,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 2,
           "conferenceRank": 2,
-          "gamesPlayed": 35,
-          "wins": 26,
+          "gamesPlayed": 36,
+          "wins": 27,
           "losses": 9,
           "otLosses": 0,
-          "points": 52,
+          "points": 54,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Ottawa Senators",
@@ -936,13 +856,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 2,
           "conferenceRank": 4,
-          "gamesPlayed": 35,
-          "wins": 20,
+          "gamesPlayed": 36,
+          "wins": 21,
           "losses": 10,
           "otLosses": 5,
-          "points": 45,
-          "streakCode": "OT",
-          "streakCount": 2
+          "points": 47,
+          "streakCode": "W",
+          "streakCount": 1
         },
         {
           "name": "Tampa Bay Lightning",
@@ -984,13 +904,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 5,
           "conferenceRank": 7,
-          "gamesPlayed": 34,
+          "gamesPlayed": 35,
           "wins": 19,
-          "losses": 14,
+          "losses": 15,
           "otLosses": 1,
           "points": 39,
           "streakCode": "L",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Buffalo Sabres",
@@ -1338,13 +1258,13 @@
           "divisionName": "Pacific",
           "divisionRank": 6,
           "conferenceRank": 13,
-          "gamesPlayed": 36,
+          "gamesPlayed": 37,
           "wins": 14,
-          "losses": 18,
+          "losses": 19,
           "otLosses": 4,
           "points": 32,
-          "streakCode": "OT",
-          "streakCount": 2
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "Los Angeles Kings",
@@ -1396,9 +1316,69 @@
         }
       ]
     },
-    "updatedAt": "2026-12-19T18:49:39Z",
+    "updatedAt": "2026-12-19T21:46:08Z",
     "source": "NHL.com public Web API",
     "news": [
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Capitals' Jenner week-to-week with finger fracture",
+        "summary": "Washington Capitals forward Boone Jenner will be out week-to-week after undergoing a procedure to stabilize a fracture in his right index finger, the team announced Friday.",
+        "url": "https://www.espn.com/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+        "summary": "Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.",
+        "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot",
+        "summary": "Alex Ovechkin confirmed he asked the NHL to leave him off the All-Star ballot, saying it \"would be not fair to take that spot\" from a more deserving candidate.",
+        "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Leafs associate coach Alfredsson takes leave of absence for personal reasons",
+        "summary": "Leafs associate coach Daniel Alfredsson is stepping back from his role for personal reasons, the team announced Thursday.",
+        "url": "https://www.espn.com/nhl/story/_/id/50813652/maple-leafs-daniel-alfredsson-takes-leave-personal-reasons",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Celebrini, Stenberg make NHL history with matching 11-game point streaks",
+        "summary": "Macklin Celebrini and Ivar Stenberg of the Sharks surpassed a mark set by Wayne Gretzky and Jari Kurri in 1981 with simultaneous 11-game point streaks.",
+        "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Mancini back to Rangers as part of Canucks trade",
+        "summary": "Victor Mancini is headed back to the Rangers after New York traded defenseman Vincent Iorio and a conditional pick to the Canucks on Wednesday.",
+        "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks",
+        "publishedAt": "2026-12-19T16:07:56Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
       {
         "mark": "NHL",
         "category": "NHL news",
@@ -1460,8 +1440,8 @@
         "source": "CBS Sports NHL"
       }
     ],
-    "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-19T18:49:43Z"
+    "newsSource": "ESPN NHL · CBS Sports NHL",
+    "newsUpdatedAt": "2026-12-19T21:46:14Z"
   },
   "leagues": {
     "champions": {
@@ -1488,18 +1468,6 @@
           "https://crests.football-data.org/67.png"
         ],
         [
-          "MCI",
-          "Man City",
-          2,
-          "HUL",
-          "Hull City",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/65.png",
-          "https://crests.football-data.org/322.png"
-        ],
-        [
           "LEE",
           "Leeds United",
           3,
@@ -1524,13 +1492,25 @@
           "https://crests.football-data.org/1076.png"
         ],
         [
+          "MCI",
+          "Man City",
+          2,
+          "HUL",
+          "Hull City",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/65.png",
+          "https://crests.football-data.org/322.png"
+        ],
+        [
           "LIV",
           "Liverpool",
-          1,
+          2,
           "TOT",
           "Tottenham",
           1,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/64.png",
           "https://crests.football-data.org/73.png"
@@ -1765,18 +1745,6 @@
       "emblem": "https://crests.football-data.org/ELC.png",
       "scores": [
         [
-          "MIL",
-          "Millwall",
-          1,
-          "CHA",
-          "Charlton",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/384.png",
-          "https://crests.football-data.org/348.png"
-        ],
-        [
           "BIR",
           "Birmingham",
           0,
@@ -1811,6 +1779,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/346.png",
           "https://crests.football-data.org/60.png"
+        ],
+        [
+          "MIL",
+          "Millwall",
+          1,
+          "CHA",
+          "Charlton",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/384.png",
+          "https://crests.football-data.org/348.png"
         ],
         [
           "SWA",
@@ -2188,8 +2168,8 @@
           0,
           "GIL",
           "Gil Vicente",
-          0,
-          "LIVE",
+          1,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/7822.png",
           "https://crests.football-data.org/5533.png"
@@ -2197,11 +2177,11 @@
         [
           "FCA",
           "Arouca",
-          null,
+          1,
           "CAS",
           "Casa Pia",
-          null,
-          "KO 20:30",
+          1,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/712.png",
           "https://crests.football-data.org/6618.png"
@@ -2431,8 +2411,8 @@
           1,
           "SPA",
           "Sparta",
-          0,
-          "LIVE",
+          2,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1920.png",
           "https://crests.football-data.org/6806.png"
@@ -2440,11 +2420,11 @@
         [
           "UTR",
           "Utrecht",
-          null,
+          0,
           "HEE",
           "Heerenveen",
-          null,
-          "KO 20:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/676.png",
           "https://crests.football-data.org/673.png"
@@ -2682,18 +2662,6 @@
           "https://crests.football-data.org/19.png"
         ],
         [
-          "FCA",
-          "Augsburg",
-          3,
-          "SCP",
-          "SC Paderborn",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/16.png",
-          "https://crests.football-data.org/29.png"
-        ],
-        [
           "M05",
           "Mainz",
           2,
@@ -2718,13 +2686,25 @@
           "https://crests.football-data.org/7.png"
         ],
         [
+          "FCA",
+          "Augsburg",
+          3,
+          "SCP",
+          "SC Paderborn",
+          2,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/16.png",
+          "https://crests.football-data.org/29.png"
+        ],
+        [
           "RBL",
           "RB Leipzig",
-          1,
+          2,
           "BVB",
           "Dortmund",
           0,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/721.png",
           "https://crests.football-data.org/4.png"
@@ -3174,7 +3154,7 @@
           "COM",
           "Como 1907",
           1,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/98.png",
           "https://crests.football-data.org/7397.png"
@@ -3182,11 +3162,11 @@
         [
           "ROM",
           "Roma",
-          null,
+          0,
           "JUV",
           "Juventus",
-          null,
-          "KO 19:45",
+          3,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/100.png",
           "https://crests.football-data.org/109.png"
@@ -3476,7 +3456,7 @@
           "VIL",
           "Villarreal",
           3,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/79.png",
           "https://crests.football-data.org/94.png"
@@ -3484,11 +3464,11 @@
         [
           "FCB",
           "Barça",
-          null,
+          3,
           "RSO",
           "Real Sociedad",
-          null,
-          "KO 20:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/81.png",
           "https://crests.football-data.org/92.png"
@@ -3719,7 +3699,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-19T18:49:43Z",
+  "newsUpdatedAt": "2026-12-19T21:46:14Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3801,7 +3781,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-19T18:49:45Z"
+    "updatedAt": "2026-12-19T21:46:18Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3939,9 +3919,59 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-19T18:49:45Z",
-    "updatedAt": "2026-12-19T18:49:45Z",
+    "championsUpdatedAt": "2026-12-19T21:46:18Z",
+    "updatedAt": "2026-12-19T21:46:18Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Austin Creed: I Hope Tyler Breeze Becomes A Staple In AEW",
+        "summary": "Austin Creed vouches for Tyler Breeze. Breeze made his ROH debut at the latest round of ROH TV tapings after previously expressing interest in joining AEW following his WWE departure. Creed and Breeze are longtime friends dating back to their time in FCW/NXT together. They famously teamed to bring fans hours of content on the…",
+        "url": "https://www.fightful.com/wrestling-news/austin-creed-i-hope-tyler-breeze-becomes-a-staple-in-aew",
+        "publishedAt": "2026-12-19T21:41:07Z",
+        "time": "5 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "AEW's Swerve Strickland Says Stephanie McMahon Called Him Her Favorite Heel In WWE",
+        "summary": "Then performing as Isaiah 'Swerve' Scott, AEW's Swerve Strickland had apparently caught the attention of a pretty influential person in WWE.",
+        "url": "https://www.wrestlinginc.com/2348289/aew-swerve-strickland-stephanie-mcmahon-favorite-heel-wwe/",
+        "publishedAt": "2026-12-19T21:00:00Z",
+        "time": "46 MIN AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Former Broadcaster Kayla Braxton Details Struggles During WWE Tenure",
+        "summary": "Former WWE broadcaster Kayla Braxton details her struggles during her WWE tenure, and why she felt the promotion didn't provide her with enough support",
+        "url": "https://www.wrestlinginc.com/2348051/wwe-kayla-braxton-broadcaster-struggles/",
+        "publishedAt": "2026-12-19T20:00:00Z",
+        "time": "1 HR AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Chelsea Green Explains How Getting Fired From WWE NXT Changed Her Outlook",
+        "summary": "Chelsea Green says that her release from WWE NXT completely changed her outlook on the business.",
+        "url": "https://www.wrestlinginc.com/2347563/wwe-nxt-chelsea-green-getting-fired-changed-outlook/",
+        "publishedAt": "2026-12-19T19:30:00Z",
+        "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Paul Heyman Identifies Two WWE WrestleMania Stories He's Most Proud Of",
+        "summary": "Paul Heyman has named his two most memorable WWE WrestleMania moments from his legendary career, one of which featured Cody Rhodes.",
+        "url": "https://www.wrestlinginc.com/2347647/wwe-wrestlemania-paul-heyman-identifies-stories-proud/",
+        "publishedAt": "2026-12-19T18:00:00Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -3949,47 +3979,7 @@
         "summary": "Raj Dhesi shares his thoughts on being an independent contractor in wrestling vs. being an employee. A lot of the wrestlers fans see on television aren’t working as full-time employees of that promotion, as they’re usually classified as independent contractors. On social media, Dhesi said wrestlers would make less money if they were full-time employees.…",
         "url": "https://www.fightful.com/wrestling-news/raj-dhesi-if-wwe-were-to-switch-the-classification-of-its-wrestlers-from-independent-contractors-to-employees-wrestlers-would-make-a-lot-less-money",
         "publishedAt": "2026-12-19T17:42:19Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Bayley Says 'Hey! Bayley' Chants Gives Her Energy And Makes Her Feel Happy",
-        "summary": "For over a decade, crowds have chanted \"Hey! Bayley to the tune of \"Hey! Baby\" by Buce Channel. The chant originated in the UK and have continued throughout the world whenever Bayley is in the ring. Speaking to WWE UK, the former Women's Champion commented on the chant. \"The first time I heard it, I…",
-        "url": "https://www.fightful.com/wrestling-news/bayley-says-hey-bayley-chants-gives-her-energy-and-makes-her-feel-happy",
-        "publishedAt": "2026-12-19T17:28:18Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Chelsea Green To Undergo Ankle Surgery",
-        "summary": "Details on the injury to Chelsea Green. Fightful Select reports, \"Chelsea Green will undergo ankle surgery and miss substantial time. Green had been working injured for months and wanted to finish her angle with Tiffany Stratton\" Full details are available for subscribers. Green defeated Blake Monroe on Friday's SmackDown. After the match, Monroe continued her…",
-        "url": "https://www.fightful.com/wrestling-news/chelsea-green-to-undergo-ankle-surgery",
-        "publishedAt": "2026-12-19T17:03:34Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "The Rock Says He Would Like To Erase His Fanny Pack And Turtleneck Image From The Internet",
-        "summary": "The Rock would remove his iconic fanny pack and turtleneck image from the internet if given the chance. Over the years, that image has become a widely popular meme for the fans. It was taken back in 1996, according to the People’s Champion. Speaking with Pilar Casazza of Are You Okay? Show, The Rock was…",
-        "url": "https://www.fightful.com/wrestling-news/the-rock-says-he-would-like-to-erase-his-fanny-pack-and-turtleneck-image-from-the-internet",
-        "publishedAt": "2026-12-19T17:00:00Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Alex Shelley: The Talent Pool In AEW Is So Goddamn Deep That You Will Drown If You Aren't Keenly Aware Of The People Trying To Take Your Spot",
-        "summary": "Alex Shelley has a unique way of staying motivated. There are a total of three wrestlers on Cagematch that have matches rated 9.0 or higher in ROH, WWE, TNA, and NJPW. AJ Styles shares that honor with the Motor City Machine Guns (Alex Shelley and Chris Sabin). Speaking with Fightful's Sean Ross Sapp for a…",
-        "url": "https://www.fightful.com/wrestling-news/alex-shelley-the-talent-pool-in-aew-is-so-goddamn-deep-that-you-will-drown-if-you-arent-keenly-aware-of-the-people-trying-to-take-your-spot",
-        "publishedAt": "2026-12-19T17:00:00Z",
-        "time": "1 HR AGO",
+        "time": "4 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3999,7 +3989,7 @@
         "summary": "Je'Von Evans opens up about his friendship with Penta, with whom he co-reigns as a WWE World Tag Team Champion.",
         "url": "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner/",
         "publishedAt": "2026-12-19T17:00:00Z",
-        "time": "1 HR AGO",
+        "time": "4 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4009,7 +3999,7 @@
         "summary": "John Cena has spoken glowingly about WWE star Charlotte Flair, praising her personal growth, which he feels is reflected in her work.",
         "url": "https://www.wrestlinginc.com/2347561/wwe-john-cena-charlotte-flair-praises-stepped-up-game/",
         "publishedAt": "2026-12-19T16:00:00Z",
-        "time": "2 HRS AGO",
+        "time": "5 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4019,7 +4009,7 @@
         "summary": "JBL believes one of his old tag team rivals from WWE should be under consideration as world champion in AEW.",
         "url": "https://www.wrestlinginc.com/2347262/jbl-aew-tony-khan-billy-gunn-wwe-world-champion/",
         "publishedAt": "2026-12-19T15:30:00Z",
-        "time": "3 HRS AGO",
+        "time": "6 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4029,7 +4019,7 @@
         "summary": "WWE NXT Women's Champion Kendal Grey has outlined her goals for her second title reign and what she learned from her first run with the championship.",
         "url": "https://www.wrestlinginc.com/2346236/wwe-nxt-kendal-grey-goal-second-title-reign/",
         "publishedAt": "2026-12-19T14:00:00Z",
-        "time": "4 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4039,7 +4029,7 @@
         "summary": "in 2016, WWE held the Cruiserweight Classic. TNA star Cedric Alexander discussed how being in the tournament changed his life and his \"Hall of Fame\" match.",
         "url": "https://www.wrestlinginc.com/2346916/wwe-cedric-alexander-cruiserweight-classic-life-changing-opportunity/",
         "publishedAt": "2026-12-19T13:30:00Z",
-        "time": "5 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4049,7 +4039,7 @@
         "summary": "On a night that saw a new men's US Champion crowned, here are three things we hated and three things we loved about the 12/18/26 episode of \"WWE SmackDown!\"",
         "url": "https://www.wrestlinginc.com/2351330/wwe-smackdown-december-18-2026-hated-loved-opinion-review/",
         "publishedAt": "2026-12-19T05:44:52Z",
-        "time": "13 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4059,7 +4049,7 @@
         "summary": "Damian Priest dethroned Trick Williams to become United States Champion in the main event of \"WWE SmackDown.\"",
         "url": "https://www.wrestlinginc.com/2351314/wwe-smackdown-damian-priest-trick-williams-mens-us-title-dethrones/",
         "publishedAt": "2026-12-19T03:36:17Z",
-        "time": "15 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4069,7 +4059,7 @@
         "summary": "Charlotte Flair and Tatum Paxley retained the WWE Women's Tag Titles in their first defense on \"SmackDown\" as a team. Flair has stepped in for Alexa Bliss.",
         "url": "https://www.wrestlinginc.com/2351305/wwe-smackdown-charlotte-flair-tatum-paxley-womens-tag-titles-nia-jax-lash-legend/",
         "publishedAt": "2026-12-19T02:50:36Z",
-        "time": "15 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4079,26 +4069,6 @@
         "summary": "This is Wrestling Inc.'s live blog for \"WWE SmackDown\" on December 11, 2026, with fallout from WWE Wrestlepalooza this past Saturday in Perth, Australia!",
         "url": "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results/",
         "publishedAt": "2026-12-18T22:00:00Z",
-        "time": "20 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Spoiler Report For WWE NXT: 12/22/2026 & 12/29/2026",
-        "summary": "With the Christmas holiday on the horizon, WWE pre-taped the next two editions of \"WWE NXT\" from the Performance Center.",
-        "url": "https://www.wrestlinginc.com/2351020/wwe-nxt-spoiler-report-december-22-29-2026/",
-        "publishedAt": "2026-12-18T20:45:26Z",
-        "time": "22 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Report: Cody Rhodes Set To Wrestle On Upcoming Episode Of WWE NXT",
-        "summary": "A new spoiler is out after confirmation that \"The American Nightmare\" Cody Rhodes will appear in an upcoming episode of \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2350848/wwe-nxt-cody-rhodes-zilla-fatu-report-wrestle-upcoming-episode/",
-        "publishedAt": "2026-12-18T19:14:09Z",
         "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
