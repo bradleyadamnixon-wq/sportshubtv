@@ -1,14 +1,24 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-18T23:31:04Z",
-  "tablesUpdatedAt": "2026-12-18T23:31:03Z",
+  "updatedAt": "2026-12-19T02:34:59Z",
+  "tablesUpdatedAt": "2026-12-19T02:34:58Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+      "summary": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau After a solid rendition of the US anthem met with a tepid reception in Vancouver, the crowd is singing along with the Canadian anthem. Yes, it’s 9 p.m. ET (6 p.m. PT), and the game has not started. But the players are in the tunnel, so … maybe soon? Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+      "publishedAt": "2026-12-19T02:19:21Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -222,16 +232,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "summary": "Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play “The great thing about the dead, they make space for you.” John Updike was good on life and death in the Rabbit books, a family saga filtered through the private thoughts of Harry Angstrom, basketball star turned car salesman gone to seed, out there wandering his natureless showroom thinking about sex, faith, love and the fuel injector system of the 1979 Toyota Camry. While also ",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-      "publishedAt": "2026-12-18T18:39:40Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Official | Anis Soubeir extends AS Monaco contract",
       "summary": "Anis Soubeir (19) has extended his contract at AS Monaco. The Morocco youth international has made 12 first-team appearances this season. Soubeir joined Monaco from FC Metz in the summer…",
       "url": "https://www.getfootballnewsfrance.com/2026/official-anis-soubeir-extends-as-monaco-contract/",
@@ -342,6 +342,26 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
+      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEtXdTltNDFkemxhVnJ5OHloM2xLUFRNUGUxS3hmZFBkX1JSYnVVOVBpSnp2dVNfcDgwY3l3RGZvMGhNeWJwN3dqM0Z6QTVuN3Q5WEhLOC1xSjJwTmJMeUExMkdsQ21tU2Nod043MVRidlpBbmFBNTJnbmtQYW1kc044ODFhUHVTRTUtZDNoT3hCaGNyUzZIa01jcnVwX2tBdGowUzFNbWNjZUszY1ln?oc=5",
+      "publishedAt": "2026-12-18T04:56:26Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "FC Porto - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 28/12/2022 - TNT Sports",
+      "summary": "FC Porto - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 28/12/2022 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEpPUFBNUG05WEtsc2xhb2hmTE5wMXNiSUVSNVRRbkZZOTY3ZkQtSXFnZVRmYnRHV1lIcUF0bEdrUWcxSzVRZUIzQ3lSYUFWMVpPUW1sVFhrdkZjSGVRdk5xZnY4MG4ydVRnTElxS2ROVGk2b3BsZVVvdnNqcTItRWpXd1JrOG1IOTM1TDR6VVhDTk1ES3VnV2N2LW9DSEN1ekFV?oc=5",
+      "publishedAt": "2026-12-17T20:40:24Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
       "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
@@ -382,6 +402,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more - Goal.com",
+      "summary": "How to buy Arouca 2026/2027 tickets: Primeira liga Upcoming fixtures, ticket prices & more Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVg5c1REWWdPY0JNeU1DaG5OQ2Ytb25hM0lyLWxrWk5HNjlGNWhQS2NLZ2pld3VYT1dIbEZDWFZHMlEySldiRVNIZFduSVZyRW9MaUF2RkRuNVI5dXl2cTZJbWUyT0ZSVmdvck1MWTJOdVNBNzg4YVYxVVJsX3NudHNyaWRtbk0?oc=5",
+      "publishedAt": "2026-12-17T11:10:16Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Will Sheikh Mansour be forced to sell Man City?",
       "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
@@ -408,6 +438,16 @@
       "publishedAt": "2026-12-17T07:18:30Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "FC Famalicão - Portimonense Line-up: Primeira Liga Football - TNT Sports",
+      "summary": "FC Famalicão - Portimonense Line-up: Primeira Liga Football TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZFMW9SZnRrWHVjU2pkOWdxWlhVYjhybV9yN0gxeFJtd0FWLU5pZ0RseTlZYjVGRnRWYzhkbFBJdXNDRjZDeHN2dnZGWGFrclhXbG5LNXMwR19NUmhzTE9PcTAyWFR1RGZucGRlZTFyT2hMUllsaExiemY3Q2ZOWDM4bUZqXzJBSGE5dzA1QkplMUtHZV81TmdKNkFuNEJiTzNDWTAzZHVkdmdsbkx1TmFhaGZOZw?oc=5",
+      "publishedAt": "2026-12-17T06:52:36Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -493,6 +533,296 @@
   "nhl": {
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Hockey_League_shield_%282%29.svg",
     "scores": [
+      {
+        "id": "2026020560",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-18T18:00:00Z",
+        "away": "Blackhawks",
+        "awayFull": "Blackhawks",
+        "awayAbbrev": "CHI",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "awayScore": 5,
+        "home": "Senators",
+        "homeFull": "Senators",
+        "homeAbbrev": "OTT",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "homeScore": 1,
+        "status": "FINAL",
+        "gameState": "OFF",
+        "url": "https://www.nhl.com/gamecenter/chi-vs-ott/2026/12/18/2026020560"
+      },
+      {
+        "id": "2026020561",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T00:00:00Z",
+        "away": "Predators",
+        "awayFull": "Predators",
+        "awayAbbrev": "NSH",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "awayScore": 4,
+        "home": "Rangers",
+        "homeFull": "Rangers",
+        "homeAbbrev": "NYR",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+        "homeScore": 1,
+        "status": "LIVE · P3 · 04:38",
+        "gameState": "CRIT",
+        "url": "https://www.nhl.com/gamecenter/nsh-vs-nyr/2026/12/18/2026020561"
+      },
+      {
+        "id": "2026020562",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T00:00:00Z",
+        "away": "Red Wings",
+        "awayFull": "Red Wings",
+        "awayAbbrev": "DET",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+        "awayScore": 2,
+        "home": "Flyers",
+        "homeFull": "Flyers",
+        "homeAbbrev": "PHI",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "FINAL",
+        "url": "https://www.nhl.com/gamecenter/det-vs-phi/2026/12/18/2026020562"
+      },
+      {
+        "id": "2026020563",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T00:00:00Z",
+        "away": "Kraken",
+        "awayFull": "Kraken",
+        "awayAbbrev": "SEA",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "awayScore": 4,
+        "home": "Penguins",
+        "homeFull": "Penguins",
+        "homeAbbrev": "PIT",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "homeScore": 4,
+        "status": "LIVE · P3 · 02:52",
+        "gameState": "CRIT",
+        "url": "https://www.nhl.com/gamecenter/sea-vs-pit/2026/12/18/2026020563"
+      },
+      {
+        "id": "2026020559",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T00:30:00Z",
+        "away": "Canadiens",
+        "awayFull": "Canadiens",
+        "awayAbbrev": "MTL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "awayScore": 2,
+        "home": "Sabres",
+        "homeFull": "Sabres",
+        "homeAbbrev": "BUF",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "homeScore": 1,
+        "status": "LIVE · P3 · 18:07",
+        "gameState": "LIVE",
+        "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
+      },
+      {
+        "id": "2026020564",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T01:00:00Z",
+        "away": "Ducks",
+        "awayFull": "Ducks",
+        "awayAbbrev": "ANA",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+        "awayScore": 2,
+        "home": "Wild",
+        "homeFull": "Wild",
+        "homeAbbrev": "MIN",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "homeScore": 2,
+        "status": "LIVE · P2 · 05:39",
+        "gameState": "LIVE",
+        "url": "https://www.nhl.com/gamecenter/ana-vs-min/2026/12/18/2026020564"
+      },
+      {
+        "id": "2026020565",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T02:00:00Z",
+        "away": "Hurricanes",
+        "awayFull": "Hurricanes",
+        "awayAbbrev": "CAR",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "awayScore": 0,
+        "home": "Avalanche",
+        "homeFull": "Avalanche",
+        "homeAbbrev": "COL",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "homeScore": 0,
+        "status": "LIVE · P1 · 08:36",
+        "gameState": "LIVE",
+        "url": "https://www.nhl.com/gamecenter/car-vs-col/2026/12/18/2026020565"
+      },
+      {
+        "id": "2026020566",
+        "date": "2026-12-18",
+        "timestamp": "2026-12-19T03:00:00Z",
+        "away": "Islanders",
+        "awayFull": "Islanders",
+        "awayAbbrev": "NYI",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "awayScore": null,
+        "home": "Golden Knights",
+        "homeFull": "Golden Knights",
+        "homeAbbrev": "VGK",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "homeScore": null,
+        "status": "Sat · 03:00",
+        "gameState": "PRE",
+        "url": "https://www.nhl.com/gamecenter/nyi-vs-vgk/2026/12/18/2026020566"
+      },
+      {
+        "id": "2026020567",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-19T17:00:00Z",
+        "away": "Bruins",
+        "awayFull": "Bruins",
+        "awayAbbrev": "BOS",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "awayScore": null,
+        "home": "Devils",
+        "homeFull": "Devils",
+        "homeAbbrev": "NJD",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "homeScore": null,
+        "status": "Sat · 17:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/19/2026020567"
+      },
+      {
+        "id": "2026020568",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-19T18:00:00Z",
+        "away": "Flames",
+        "awayFull": "Flames",
+        "awayAbbrev": "CGY",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+        "awayScore": null,
+        "home": "Panthers",
+        "homeFull": "Panthers",
+        "homeAbbrev": "FLA",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+        "homeScore": null,
+        "status": "Sat · 18:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/cgy-vs-fla/2026/12/19/2026020568"
+      },
+      {
+        "id": "2026020569",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-19T20:30:00Z",
+        "away": "Mammoth",
+        "awayFull": "Mammoth",
+        "awayAbbrev": "UTA",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "awayScore": null,
+        "home": "Oilers",
+        "homeFull": "Oilers",
+        "homeAbbrev": "EDM",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+        "homeScore": null,
+        "status": "Sat · 20:30",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/uta-vs-edm/2026/12/19/2026020569"
+      },
+      {
+        "id": "2026020570",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "away": "Lightning",
+        "awayFull": "Lightning",
+        "awayAbbrev": "TBL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "awayScore": null,
+        "home": "Maple Leafs",
+        "homeFull": "Maple Leafs",
+        "homeAbbrev": "TOR",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+        "homeScore": null,
+        "status": "Sun · 00:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/tbl-vs-tor/2026/12/19/2026020570"
+      },
+      {
+        "id": "2026020571",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "away": "Blues",
+        "awayFull": "Blues",
+        "awayAbbrev": "STL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "awayScore": null,
+        "home": "Capitals",
+        "homeFull": "Capitals",
+        "homeAbbrev": "WSH",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+        "homeScore": null,
+        "status": "Sun · 00:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/stl-vs-wsh/2026/12/19/2026020571"
+      },
+      {
+        "id": "2026020572",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "away": "Kings",
+        "awayFull": "Kings",
+        "awayAbbrev": "LAK",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "awayScore": null,
+        "home": "Blue Jackets",
+        "homeFull": "Blue Jackets",
+        "homeAbbrev": "CBJ",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "homeScore": null,
+        "status": "Sun · 00:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/lak-vs-cbj/2026/12/19/2026020572"
+      },
+      {
+        "id": "2026020573",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "away": "Canadiens",
+        "awayFull": "Canadiens",
+        "awayAbbrev": "MTL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "awayScore": null,
+        "home": "Wild",
+        "homeFull": "Wild",
+        "homeAbbrev": "MIN",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "homeScore": null,
+        "status": "Sun · 00:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/mtl-vs-min/2026/12/19/2026020573"
+      },
+      {
+        "id": "2026020574",
+        "date": "2026-12-19",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "away": "Stars",
+        "awayFull": "Stars",
+        "awayAbbrev": "DAL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+        "awayScore": null,
+        "home": "Jets",
+        "homeFull": "Jets",
+        "homeAbbrev": "WPG",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "homeScore": null,
+        "status": "Sun · 00:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/19/2026020574"
+      }
+    ],
+    "recentResults": [
       {
         "id": "2026020551",
         "date": "2026-12-17",
@@ -654,189 +984,8 @@
         "status": "FINAL",
         "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/chi-vs-ott/2026/12/18/2026020560"
-      },
-      {
-        "id": "2026020561",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T00:00:00Z",
-        "away": "Predators",
-        "awayFull": "Predators",
-        "awayAbbrev": "NSH",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "awayScore": null,
-        "home": "Rangers",
-        "homeFull": "Rangers",
-        "homeAbbrev": "NYR",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "homeScore": null,
-        "status": "Sat · 00:00",
-        "gameState": "PRE",
-        "url": "https://www.nhl.com/gamecenter/nsh-vs-nyr/2026/12/18/2026020561"
-      },
-      {
-        "id": "2026020562",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T00:00:00Z",
-        "away": "Red Wings",
-        "awayFull": "Red Wings",
-        "awayAbbrev": "DET",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "awayScore": null,
-        "home": "Flyers",
-        "homeFull": "Flyers",
-        "homeAbbrev": "PHI",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "homeScore": null,
-        "status": "Sat · 00:00",
-        "gameState": "PRE",
-        "url": "https://www.nhl.com/gamecenter/det-vs-phi/2026/12/18/2026020562"
-      },
-      {
-        "id": "2026020563",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T00:00:00Z",
-        "away": "Kraken",
-        "awayFull": "Kraken",
-        "awayAbbrev": "SEA",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-        "awayScore": null,
-        "home": "Penguins",
-        "homeFull": "Penguins",
-        "homeAbbrev": "PIT",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "homeScore": null,
-        "status": "Sat · 00:00",
-        "gameState": "PRE",
-        "url": "https://www.nhl.com/gamecenter/sea-vs-pit/2026/12/18/2026020563"
-      },
-      {
-        "id": "2026020559",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T00:30:00Z",
-        "away": "Canadiens",
-        "awayFull": "Canadiens",
-        "awayAbbrev": "MTL",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "awayScore": null,
-        "home": "Sabres",
-        "homeFull": "Sabres",
-        "homeAbbrev": "BUF",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "homeScore": null,
-        "status": "Sat · 00:30",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
-      },
-      {
-        "id": "2026020564",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T01:00:00Z",
-        "away": "Ducks",
-        "awayFull": "Ducks",
-        "awayAbbrev": "ANA",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "awayScore": null,
-        "home": "Wild",
-        "homeFull": "Wild",
-        "homeAbbrev": "MIN",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "homeScore": null,
-        "status": "Sat · 01:00",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/ana-vs-min/2026/12/18/2026020564"
-      },
-      {
-        "id": "2026020565",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T02:00:00Z",
-        "away": "Hurricanes",
-        "awayFull": "Hurricanes",
-        "awayAbbrev": "CAR",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "awayScore": null,
-        "home": "Avalanche",
-        "homeFull": "Avalanche",
-        "homeAbbrev": "COL",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "homeScore": null,
-        "status": "Sat · 02:00",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/car-vs-col/2026/12/18/2026020565"
-      },
-      {
-        "id": "2026020566",
-        "date": "2026-12-18",
-        "timestamp": "2026-12-19T03:00:00Z",
-        "away": "Islanders",
-        "awayFull": "Islanders",
-        "awayAbbrev": "NYI",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "awayScore": null,
-        "home": "Golden Knights",
-        "homeFull": "Golden Knights",
-        "homeAbbrev": "VGK",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "homeScore": null,
-        "status": "Sat · 03:00",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/nyi-vs-vgk/2026/12/18/2026020566"
-      },
-      {
-        "id": "2026020567",
-        "date": "2026-12-19",
-        "timestamp": "2026-12-19T17:00:00Z",
-        "away": "Bruins",
-        "awayFull": "Bruins",
-        "awayAbbrev": "BOS",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "awayScore": null,
-        "home": "Devils",
-        "homeFull": "Devils",
-        "homeAbbrev": "NJD",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "homeScore": null,
-        "status": "Sat · 17:00",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/19/2026020567"
-      },
-      {
-        "id": "2026020568",
-        "date": "2026-12-19",
-        "timestamp": "2026-12-19T18:00:00Z",
-        "away": "Flames",
-        "awayFull": "Flames",
-        "awayAbbrev": "CGY",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "awayScore": null,
-        "home": "Panthers",
-        "homeFull": "Panthers",
-        "homeAbbrev": "FLA",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "homeScore": null,
-        "status": "Sat · 18:00",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/cgy-vs-fla/2026/12/19/2026020568"
-      },
-      {
-        "id": "2026020569",
-        "date": "2026-12-19",
-        "timestamp": "2026-12-19T20:30:00Z",
-        "away": "Mammoth",
-        "awayFull": "Mammoth",
-        "awayAbbrev": "UTA",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "awayScore": null,
-        "home": "Oilers",
-        "homeFull": "Oilers",
-        "homeAbbrev": "EDM",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "homeScore": null,
-        "status": "Sat · 20:30",
-        "gameState": "FUT",
-        "url": "https://www.nhl.com/gamecenter/uta-vs-edm/2026/12/19/2026020569"
       }
     ],
-    "recentResults": [],
     "standings": {
       "east": [
         {
@@ -1355,7 +1504,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-18T23:31:04Z",
+    "updatedAt": "2026-12-19T02:34:59Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1420,7 +1569,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-18T23:31:08Z"
+    "newsUpdatedAt": "2026-12-19T02:35:05Z"
   },
   "leagues": {
     "champions": {
@@ -1441,10 +1590,22 @@
           "NEW",
           "Newcastle",
           null,
-          "Sat 19 · KO 12:30",
+          "KO 12:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/402.png",
           "https://crests.football-data.org/67.png"
+        ],
+        [
+          "BOU",
+          "Bournemouth",
+          null,
+          "COV",
+          "Coventry City",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/bournemouth.png",
+          "https://crests.football-data.org/1076.png"
         ],
         [
           "MCI",
@@ -1453,7 +1614,7 @@
           "HUL",
           "Hull City",
           null,
-          "Sat 19 · KO 15:00",
+          "KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/65.png",
           "https://crests.football-data.org/322.png"
@@ -1465,22 +1626,10 @@
           "FUL",
           "Fulham",
           null,
-          "Sat 19 · KO 15:00",
+          "KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/341.png",
           "https://crests.football-data.org/63.png"
-        ],
-        [
-          "BOU",
-          "Bournemouth",
-          null,
-          "COV",
-          "Coventry City",
-          null,
-          "Sat 19 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/bournemouth.png",
-          "https://crests.football-data.org/1076.png"
         ],
         [
           "LIV",
@@ -1489,58 +1638,10 @@
           "TOT",
           "Tottenham",
           null,
-          "Sat 19 · KO 17:30",
+          "KO 17:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/64.png",
           "https://crests.football-data.org/73.png"
-        ],
-        [
-          "NOT",
-          "Nottingham",
-          null,
-          "EVE",
-          "Everton",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/351.png",
-          "https://crests.football-data.org/62.png"
-        ],
-        [
-          "SUN",
-          "Sunderland",
-          null,
-          "CRY",
-          "Crystal Palace",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/71.png",
-          "https://crests.football-data.org/354.png"
-        ],
-        [
-          "BHA",
-          "Brighton Hove",
-          null,
-          "IPS",
-          "Ipswich Town",
-          null,
-          "Sun 20 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/397.png",
-          "https://crests.football-data.org/349.png"
-        ],
-        [
-          "ARS",
-          "Arsenal",
-          null,
-          "MUN",
-          "Man United",
-          null,
-          "Sun 20 · KO 16:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/57.png",
-          "https://crests.football-data.org/66.png"
         ]
       ],
       "recentResults": [],
@@ -1549,11 +1650,11 @@
           "Arsenal",
           15,
           34,
+          "D",
+          "D",
+          "D",
+          "D",
           "W",
-          "D",
-          "D",
-          "D",
-          "D",
           "https://crests.football-data.org/57.png"
         ],
         [
@@ -1571,11 +1672,11 @@
           "Brighton Hove",
           15,
           27,
+          "L",
+          "L",
+          "D",
+          "D",
           "W",
-          "L",
-          "L",
-          "D",
-          "D",
           "https://crests.football-data.org/397.png"
         ],
         [
@@ -1593,7 +1694,7 @@
           "Brentford",
           15,
           25,
-          "L",
+          "W",
           "W",
           "D",
           "D",
@@ -1604,10 +1705,10 @@
           "Hull City",
           15,
           24,
+          "L",
           "W",
           "W",
           "D",
-          "W",
           "W",
           "https://crests.football-data.org/322.png"
         ],
@@ -1639,9 +1740,9 @@
           22,
           "D",
           "D",
-          "D",
           "W",
           "D",
+          "W",
           "https://crests.football-data.org/58.png"
         ],
         [
@@ -1661,8 +1762,8 @@
           22,
           "W",
           "W",
-          "W",
           "D",
+          "L",
           "L",
           "https://crests.football-data.org/bournemouth.png"
         ],
@@ -1674,27 +1775,27 @@
           "W",
           "W",
           "D",
-          "L",
+          "D",
           "https://crests.football-data.org/73.png"
         ],
         [
           "Everton",
           15,
           18,
-          "",
-          "W",
+          "L",
           "D",
           "L",
           "D",
+          "L",
           "https://crests.football-data.org/62.png"
         ],
         [
           "Nottingham",
           15,
           15,
-          "W",
           "L",
           "W",
+          "D",
           "D",
           "D",
           "https://crests.football-data.org/351.png"
@@ -1703,10 +1804,10 @@
           "Coventry City",
           15,
           15,
-          "L",
           "W",
           "L",
           "W",
+          "L",
           "L",
           "https://crests.football-data.org/1076.png"
         ],
@@ -1715,8 +1816,8 @@
           15,
           13,
           "D",
-          "D",
           "L",
+          "D",
           "D",
           "L",
           "https://crests.football-data.org/63.png"
@@ -1725,11 +1826,11 @@
           "Sunderland",
           15,
           13,
-          "W",
           "D",
           "L",
           "L",
           "W",
+          "D",
           "https://crests.football-data.org/71.png"
         ],
         [
@@ -1747,11 +1848,11 @@
           "Man United",
           15,
           11,
-          "D",
           "L",
           "L",
           "L",
           "W",
+          "L",
           "https://crests.football-data.org/66.png"
         ],
         [
@@ -1761,8 +1862,8 @@
           "L",
           "L",
           "L",
-          "L",
           "D",
+          "W",
           "https://crests.football-data.org/354.png"
         ]
       ]
@@ -1771,6 +1872,140 @@
       "name": "Championship",
       "emblem": "https://crests.football-data.org/ELC.png",
       "scores": [
+        [
+          "SWA",
+          "Swansea",
+          null,
+          "PNE",
+          "Preston NE",
+          null,
+          "KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/1081.png"
+        ],
+        [
+          "BRI",
+          "Bristol City",
+          null,
+          "CAR",
+          "Cardiff",
+          null,
+          "KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/387.png",
+          "https://crests.football-data.org/715.png"
+        ],
+        [
+          "WAT",
+          "Watford",
+          null,
+          "BOL",
+          "Bolton",
+          null,
+          "KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/346.png",
+          "https://crests.football-data.org/60.png"
+        ],
+        [
+          "MIL",
+          "Millwall",
+          null,
+          "CHA",
+          "Charlton",
+          null,
+          "KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/384.png",
+          "https://crests.football-data.org/348.png"
+        ],
+        [
+          "BIR",
+          "Birmingham",
+          null,
+          "WHU",
+          "West Ham",
+          null,
+          "KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/332.png",
+          "https://crests.football-data.org/563.png"
+        ],
+        [
+          "WRE",
+          "Wrexham",
+          null,
+          "QPR",
+          "QPR",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/404.png",
+          "https://crests.football-data.org/69.png"
+        ],
+        [
+          "NOR",
+          "Norwich",
+          null,
+          "WOL",
+          "Wolverhampton",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/68.png",
+          "https://crests.football-data.org/76.png"
+        ],
+        [
+          "BUR",
+          "Burnley",
+          null,
+          "STK",
+          "Stoke",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/328.png",
+          "https://crests.football-data.org/70.png"
+        ],
+        [
+          "MID",
+          "Middlesbrough",
+          null,
+          "POR",
+          "Portsmouth",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/343.png",
+          "https://crests.football-data.org/325.png"
+        ],
+        [
+          "DER",
+          "Derby County",
+          null,
+          "LIN",
+          "Lincoln City",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/342.png",
+          "https://crests.football-data.org/1126.png"
+        ],
+        [
+          "SOU",
+          "Southampton",
+          null,
+          "BLA",
+          "Blackburn",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/340.png",
+          "https://crests.football-data.org/59.png"
+        ]
+      ],
+      "recentResults": [
         [
           "WBA",
           "West Brom",
@@ -1784,7 +2019,6 @@
           "https://crests.football-data.org/356.png"
         ]
       ],
-      "recentResults": [],
       "table": [
         [
           "Middlesbrough",
@@ -1814,9 +2048,9 @@
           42,
           "W",
           "W",
-          "W",
           "D",
           "L",
+          "W",
           "https://crests.football-data.org/74.png"
         ],
         [
@@ -1845,7 +2079,7 @@
           "Swansea",
           21,
           34,
-          "L",
+          "D",
           "W",
           "W",
           "L",
@@ -1856,7 +2090,7 @@
           "Southampton",
           21,
           32,
-          "D",
+          "W",
           "W",
           "L",
           "D",
@@ -1867,18 +2101,18 @@
           "Sheffield Utd",
           22,
           32,
-          "D",
-          "D",
+          "W",
           "D",
           "D",
           "W",
+          "L",
           "https://crests.football-data.org/356.png"
         ],
         [
           "QPR",
           21,
           32,
-          "D",
+          "W",
           "D",
           "L",
           "L",
@@ -1890,8 +2124,8 @@
           21,
           31,
           "L",
-          "W",
           "D",
+          "W",
           "L",
           "W",
           "https://crests.football-data.org/563.png"
@@ -1922,7 +2156,7 @@
           "Wrexham",
           21,
           29,
-          "D",
+          "W",
           "W",
           "D",
           "W",
@@ -1933,7 +2167,7 @@
           "Portsmouth",
           21,
           29,
-          "W",
+          "D",
           "L",
           "L",
           "W",
@@ -1966,7 +2200,7 @@
           "Charlton",
           21,
           24,
-          "W",
+          "L",
           "L",
           "W",
           "L",
@@ -1989,17 +2223,17 @@
           21,
           20,
           "L",
-          "L",
           "D",
           "L",
           "W",
+          "D",
           "https://crests.football-data.org/1126.png"
         ],
         [
           "Bristol City",
           21,
           19,
-          "D",
+          "L",
           "L",
           "L",
           "L",
@@ -2043,7 +2277,7 @@
           "Preston NE",
           21,
           14,
-          "W",
+          "D",
           "D",
           "D",
           "L",
@@ -2063,7 +2297,7 @@
           "GIL",
           "Gil Vicente",
           null,
-          "Sat 19 · KO 18:00",
+          "KO 18:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/7822.png",
           "https://crests.football-data.org/5533.png"
@@ -2075,46 +2309,10 @@
           "CAS",
           "Casa Pia",
           null,
-          "Sat 19 · KO 20:30",
+          "KO 20:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/712.png",
           "https://crests.football-data.org/6618.png"
-        ],
-        [
-          "CDN",
-          "CD Nacional",
-          null,
-          "MOR",
-          "Moreirense",
-          null,
-          "Sun 20 · KO 15:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5529.png",
-          "https://crests.football-data.org/583.png"
-        ],
-        [
-          "AMA",
-          "Amadora",
-          null,
-          "CSM",
-          "Marítimo",
-          null,
-          "Sun 20 · KO 18:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/9136.png",
-          "https://crests.football-data.org/5575.png"
-        ],
-        [
-          "CD ",
-          "Santa Clara",
-          null,
-          "GUI",
-          "Vitória SC",
-          null,
-          "Sun 20 · KO 20:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5530.png",
-          "https://crests.football-data.org/5543.png"
         ]
       ],
       "recentResults": [],
@@ -2124,10 +2322,10 @@
           14,
           40,
           "",
-          "",
           "W",
           "W",
           "D",
+          "W",
           "https://crests.football-data.org/503.png"
         ],
         [
@@ -2135,7 +2333,7 @@
           14,
           37,
           "",
-          "W",
+          "",
           "W",
           "W",
           "W",
@@ -2146,9 +2344,9 @@
           14,
           30,
           "",
+          "",
           "W",
           "L",
-          "W",
           "W",
           "https://crests.football-data.org/498.png"
         ],
@@ -2179,10 +2377,10 @@
           14,
           21,
           "",
+          "",
           "W",
           "D",
           "W",
-          "L",
           "https://crests.football-data.org/5613.png"
         ],
         [
@@ -2212,10 +2410,10 @@
           14,
           18,
           "",
-          "",
           "D",
           "W",
           "W",
+          "L",
           "https://crests.football-data.org/7822.png"
         ],
         [
@@ -2223,10 +2421,10 @@
           14,
           17,
           "",
-          "",
           "W",
           "L",
           "W",
+          "D",
           "https://crests.football-data.org/5531.png"
         ],
         [
@@ -2234,10 +2432,10 @@
           14,
           16,
           "",
-          "",
           "W",
           "W",
           "L",
+          "W",
           "https://crests.football-data.org/5529.png"
         ],
         [
@@ -2245,10 +2443,10 @@
           14,
           15,
           "",
-          "",
           "L",
           "L",
           "L",
+          "D",
           "https://crests.football-data.org/583.png"
         ],
         [
@@ -2256,10 +2454,10 @@
           14,
           14,
           "",
-          "",
           "L",
           "D",
           "D",
+          "W",
           "https://crests.football-data.org/5543.png"
         ],
         [
@@ -2267,10 +2465,10 @@
           14,
           14,
           "",
-          "",
           "L",
           "D",
           "W",
+          "L",
           "https://crests.football-data.org/9136.png"
         ],
         [
@@ -2289,10 +2487,10 @@
           14,
           10,
           "",
-          "",
           "D",
           "D",
           "D",
+          "L",
           "https://crests.football-data.org/6618.png"
         ],
         [
@@ -2301,7 +2499,7 @@
           8,
           "",
           "",
-          "L",
+          "",
           "L",
           "L",
           "https://crests.football-data.org/5575.png"
@@ -2324,6 +2522,44 @@
       "emblem": "https://crests.football-data.org/ED.png",
       "scores": [
         [
+          "EXC",
+          "Excelsior",
+          null,
+          "AZ",
+          "AZ",
+          null,
+          "KO 15:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/670.png",
+          "https://crests.football-data.org/682.png"
+        ],
+        [
+          "SIT",
+          "Sittard",
+          null,
+          "SPA",
+          "Sparta",
+          null,
+          "KO 17:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1920.png",
+          "https://crests.football-data.org/6806.png"
+        ],
+        [
+          "UTR",
+          "Utrecht",
+          null,
+          "HEE",
+          "Heerenveen",
+          null,
+          "KO 20:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/676.png",
+          "https://crests.football-data.org/673.png"
+        ]
+      ],
+      "recentResults": [
+        [
           "TEL",
           "Telstar",
           2,
@@ -2336,13 +2572,12 @@
           "https://crests.football-data.org/672.png"
         ]
       ],
-      "recentResults": [],
       "table": [
         [
           "PSV",
           16,
           38,
-          "",
+          "W",
           "W",
           "W",
           "W",
@@ -2353,10 +2588,10 @@
           "Ajax",
           16,
           35,
-          "",
           "D",
           "W",
           "D",
+          "W",
           "W",
           "https://crests.football-data.org/678.png"
         ],
@@ -2386,10 +2621,10 @@
           "AZ",
           16,
           27,
-          "",
           "W",
           "W",
           "D",
+          "L",
           "L",
           "https://crests.football-data.org/682.png"
         ],
@@ -2397,10 +2632,10 @@
           "Feyenoord",
           16,
           26,
-          "",
           "L",
           "L",
           "D",
+          "L",
           "L",
           "https://crests.football-data.org/675.png"
         ],
@@ -2423,17 +2658,17 @@
           "L",
           "L",
           "D",
-          "D",
+          "W",
           "https://crests.football-data.org/677.png"
         ],
         [
           "NEC",
           16,
           20,
-          "",
           "W",
           "L",
           "L",
+          "W",
           "W",
           "https://crests.football-data.org/1915.png"
         ],
@@ -2463,10 +2698,10 @@
           "Cambuur",
           16,
           19,
-          "",
           "L",
           "W",
           "D",
+          "L",
           "L",
           "https://crests.football-data.org/1909.png"
         ],
@@ -2496,11 +2731,11 @@
           "Telstar",
           17,
           14,
-          "",
           "D",
           "L",
           "L",
-          "D",
+          "L",
+          "W",
           "https://crests.football-data.org/1912.png"
         ],
         [
@@ -2519,21 +2754,21 @@
           15,
           10,
           "",
-          "",
           "W",
           "L",
           "L",
+          "D",
           "https://crests.football-data.org/680.png"
         ],
         [
           "Willem II",
           17,
           8,
-          "",
-          "D",
           "L",
           "D",
           "W",
+          "D",
+          "L",
           "https://crests.football-data.org/672.png"
         ]
       ]
@@ -2542,6 +2777,68 @@
       "name": "Bundesliga",
       "emblem": "https://crests.football-data.org/BL1.png",
       "scores": [
+        [
+          "M05",
+          "Mainz",
+          null,
+          "KOE",
+          "1. FC Köln",
+          null,
+          "KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/15.png",
+          "https://crests.football-data.org/1.png"
+        ],
+        [
+          "ELV",
+          "Elversberg",
+          null,
+          "HSV",
+          "HSV",
+          null,
+          "KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/719.png",
+          "https://crests.football-data.org/7.png"
+        ],
+        [
+          "FCA",
+          "Augsburg",
+          null,
+          "SCP",
+          "SC Paderborn",
+          null,
+          "KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/16.png",
+          "https://crests.football-data.org/29.png"
+        ],
+        [
+          "B04",
+          "Leverkusen",
+          null,
+          "SGE",
+          "Frankfurt",
+          null,
+          "KO 14:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/3.png",
+          "https://crests.football-data.org/19.png"
+        ],
+        [
+          "RBL",
+          "RB Leipzig",
+          null,
+          "BVB",
+          "Dortmund",
+          null,
+          "KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/721.png",
+          "https://crests.football-data.org/4.png"
+        ]
+      ],
+      "recentResults": [
         [
           "FCB",
           "Bayern",
@@ -2555,7 +2852,6 @@
           "https://crests.football-data.org/12.png"
         ]
       ],
-      "recentResults": [],
       "table": [
         [
           "Dortmund",
@@ -2572,10 +2868,10 @@
           "Bayern",
           14,
           29,
-          "",
           "W",
           "D",
           "D",
+          "L",
           "W",
           "https://crests.football-data.org/5.png"
         ],
@@ -2583,7 +2879,7 @@
           "Leverkusen",
           13,
           28,
-          "",
+          "W",
           "W",
           "W",
           "W",
@@ -2594,11 +2890,11 @@
           "Freiburg",
           13,
           27,
-          "",
           "W",
           "W",
           "D",
           "D",
+          "W",
           "https://crests.football-data.org/17.png"
         ],
         [
@@ -2627,10 +2923,10 @@
           "Bremen",
           14,
           19,
-          "",
-          "L",
           "W",
           "D",
+          "L",
+          "L",
           "L",
           "https://crests.football-data.org/12.png"
         ],
@@ -2682,22 +2978,22 @@
           "Mainz",
           13,
           16,
-          "",
           "L",
           "L",
           "W",
           "W",
+          "L",
           "https://crests.football-data.org/15.png"
         ],
         [
           "Hoffenheim",
           13,
           16,
-          "",
           "W",
           "L",
           "L",
           "D",
+          "W",
           "https://crests.football-data.org/2.png"
         ],
         [
@@ -2715,10 +3011,10 @@
           "SC Paderborn",
           13,
           13,
+          "",
           "D",
           "L",
           "W",
-          "L",
           "L",
           "https://crests.football-data.org/29.png"
         ],
@@ -2767,7 +3063,7 @@
           "PSG",
           14,
           35,
-          "W",
+          "",
           "W",
           "W",
           "W",
@@ -2778,9 +3074,9 @@
           "Marseille",
           14,
           27,
-          "",
           "W",
           "L",
+          "W",
           "W",
           "W",
           "https://crests.football-data.org/516.png"
@@ -2800,32 +3096,32 @@
           "Olympique Lyon",
           14,
           23,
-          "",
           "L",
           "W",
           "L",
           "W",
+          "L",
           "https://crests.football-data.org/523.png"
         ],
         [
           "Monaco",
           14,
           23,
-          "",
           "D",
           "D",
           "W",
           "W",
+          "L",
           "https://crests.football-data.org/548.png"
         ],
         [
           "Stade Rennais",
           14,
           23,
-          "",
           "L",
           "D",
           "L",
+          "W",
           "W",
           "https://crests.football-data.org/529.png"
         ],
@@ -2833,21 +3129,21 @@
           "Lille",
           14,
           22,
-          "",
           "W",
           "L",
           "L",
           "D",
+          "L",
           "https://crests.football-data.org/521.png"
         ],
         [
           "Lorient",
           14,
           22,
-          "",
           "W",
           "D",
           "L",
+          "W",
           "W",
           "https://crests.football-data.org/525.png"
         ],
@@ -2888,10 +3184,10 @@
           "Toulouse",
           14,
           18,
+          "",
           "W",
           "D",
           "W",
-          "L",
           "D",
           "https://crests.football-data.org/511.png"
         ],
@@ -2968,17 +3264,43 @@
       "emblem": "https://crests.football-data.org/c111.png",
       "scores": [
         [
-          "FRO",
-          "Frosinone",
-          2,
-          "LAZ",
-          "Lazio",
-          6,
-          "FT",
+          "SAS",
+          "Sassuolo",
+          null,
+          "PAR",
+          "Parma",
+          null,
+          "KO 14:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/470.png",
-          "https://crests.football-data.org/110.png"
+          "https://crests.football-data.org/471.png",
+          "https://crests.football-data.org/112.png"
         ],
+        [
+          "MIL",
+          "Milan",
+          null,
+          "COM",
+          "Como 1907",
+          null,
+          "KO 17:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/98.png",
+          "https://crests.football-data.org/7397.png"
+        ],
+        [
+          "ROM",
+          "Roma",
+          null,
+          "JUV",
+          "Juventus",
+          null,
+          "KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/100.png",
+          "https://crests.football-data.org/109.png"
+        ]
+      ],
+      "recentResults": [
         [
           "USL",
           "Lecce",
@@ -2990,41 +3312,52 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/5890.png",
           "https://crests.football-data.org/108.png"
+        ],
+        [
+          "FRO",
+          "Frosinone",
+          2,
+          "LAZ",
+          "Lazio",
+          6,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/470.png",
+          "https://crests.football-data.org/110.png"
         ]
       ],
-      "recentResults": [],
       "table": [
         [
           "Lazio",
           16,
           42,
-          "",
-          "D",
           "W",
           "W",
           "D",
+          "W",
+          "W",
           "https://crests.football-data.org/110.png"
         ],
         [
           "Inter",
           16,
           37,
-          "",
-          "W",
           "D",
           "W",
           "D",
+          "D",
+          "W",
           "https://crests.football-data.org/108.png"
         ],
         [
           "Milan",
           15,
           34,
-          "",
           "W",
           "W",
           "W",
           "W",
+          "D",
           "https://crests.football-data.org/98.png"
         ],
         [
@@ -3054,31 +3387,31 @@
           16,
           27,
           "L",
-          "L",
           "W",
           "D",
           "W",
+          "L",
           "https://crests.football-data.org/470.png"
         ],
         [
           "Juventus",
           15,
           24,
+          "",
           "D",
           "W",
           "L",
           "W",
-          "L",
           "https://crests.football-data.org/109.png"
         ],
         [
           "Bologna",
           15,
           22,
+          "",
           "W",
           "D",
           "D",
-          "W",
           "L",
           "https://crests.football-data.org/103.png"
         ],
@@ -3086,33 +3419,33 @@
           "Atalanta",
           15,
           22,
+          "",
           "W",
           "D",
           "W",
           "D",
-          "W",
           "https://crests.football-data.org/102.png"
         ],
         [
           "Napoli",
           15,
           20,
-          "",
           "D",
           "W",
           "D",
           "L",
+          "D",
           "https://crests.football-data.org/113.png"
         ],
         [
           "Genoa",
           15,
           17,
+          "",
           "L",
           "W",
           "L",
           "D",
-          "L",
           "https://crests.football-data.org/107.png"
         ],
         [
@@ -3130,10 +3463,10 @@
           "Torino",
           15,
           16,
-          "",
           "D",
           "L",
           "L",
+          "D",
           "D",
           "https://crests.football-data.org/586.png"
         ],
@@ -3143,8 +3476,8 @@
           16,
           "",
           "L",
-          "L",
           "W",
+          "L",
           "W",
           "https://crests.football-data.org/5911.png"
         ],
@@ -3152,10 +3485,10 @@
           "Lecce",
           16,
           13,
-          "D",
           "L",
           "L",
           "W",
+          "L",
           "L",
           "https://crests.football-data.org/5890.png"
         ],
@@ -3163,11 +3496,11 @@
           "Fiorentina",
           15,
           12,
-          "",
-          "",
           "D",
           "L",
+          "L",
           "W",
+          "L",
           "https://crests.football-data.org/99.png"
         ],
         [
@@ -3185,11 +3518,11 @@
           "Parma",
           15,
           11,
-          "",
           "L",
           "L",
           "L",
           "L",
+          "W",
           "https://crests.football-data.org/112.png"
         ],
         [
@@ -3227,7 +3560,7 @@
           "SAN",
           "Santander",
           null,
-          "Sat 19 · KO 13:00",
+          "KO 13:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/559.png",
           "https://crests.football-data.org/5335.png"
@@ -3239,7 +3572,7 @@
           "ESP",
           "Espanyol",
           null,
-          "Sat 19 · KO 15:15",
+          "KO 15:15",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/95.png",
           "https://crests.football-data.org/80.png"
@@ -3251,7 +3584,7 @@
           "VIL",
           "Villarreal",
           null,
-          "Sat 19 · KO 17:30",
+          "KO 17:30",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/79.png",
           "https://crests.football-data.org/94.png"
@@ -3263,70 +3596,10 @@
           "RSO",
           "Real Sociedad",
           null,
-          "Sat 19 · KO 20:00",
+          "KO 20:00",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/81.png",
           "https://crests.football-data.org/92.png"
-        ],
-        [
-          "RAY",
-          "Rayo Vallecano",
-          null,
-          "MAL",
-          "Málaga",
-          null,
-          "Sun 20 · KO 13:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/87.png",
-          "https://crests.football-data.org/84.png"
-        ],
-        [
-          "CEL",
-          "Celta",
-          null,
-          "ATL",
-          "Atleti",
-          null,
-          "Sun 20 · KO 15:15",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/558.png",
-          "https://crests.football-data.org/78.png"
-        ],
-        [
-          "GET",
-          "Getafe",
-          null,
-          "LEV",
-          "Levante",
-          null,
-          "Sun 20 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/82.png",
-          "https://crests.football-data.org/88.png"
-        ],
-        [
-          "ALA",
-          "Alavés",
-          null,
-          "ELC",
-          "Elche",
-          null,
-          "Sun 20 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/263.png",
-          "https://crests.football-data.org/285.png"
-        ],
-        [
-          "DEP",
-          "Deportivo",
-          null,
-          "RMA",
-          "Real Madrid",
-          null,
-          "Sun 20 · KO 20:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/560.png",
-          "https://crests.football-data.org/86.png"
         ]
       ],
       "recentResults": [],
@@ -3347,21 +3620,21 @@
           17,
           40,
           "W",
-          "W",
           "L",
           "W",
           "D",
+          "W",
           "https://crests.football-data.org/86.png"
         ],
         [
           "Atleti",
           17,
           35,
-          "L",
           "W",
           "W",
           "L",
           "L",
+          "D",
           "https://crests.football-data.org/78.png"
         ],
         [
@@ -3390,22 +3663,22 @@
           "Real Sociedad",
           17,
           25,
+          "L",
+          "L",
+          "L",
+          "L",
           "W",
-          "L",
-          "L",
-          "L",
-          "L",
           "https://crests.football-data.org/92.png"
         ],
         [
           "Athletic",
           16,
           24,
-          "D",
           "L",
           "W",
           "D",
           "W",
+          "D",
           "https://crests.football-data.org/77.png"
         ],
         [
@@ -3423,10 +3696,10 @@
           "Alavés",
           16,
           21,
+          "",
           "D",
           "W",
           "W",
-          "D",
           "D",
           "https://crests.football-data.org/263.png"
         ],
@@ -3445,32 +3718,32 @@
           "Deportivo",
           16,
           19,
-          "",
           "D",
           "L",
           "L",
           "W",
+          "D",
           "https://crests.football-data.org/560.png"
         ],
         [
           "Osasuna",
           16,
           19,
-          "",
           "D",
           "W",
           "D",
           "W",
+          "L",
           "https://crests.football-data.org/79.png"
         ],
         [
           "Espanyol",
           16,
           18,
+          "",
+          "",
           "D",
           "W",
-          "D",
-          "D",
           "D",
           "https://crests.football-data.org/80.png"
         ],
@@ -3489,29 +3762,29 @@
           "Valencia",
           16,
           17,
-          "",
           "L",
           "W",
           "D",
           "W",
+          "D",
           "https://crests.football-data.org/95.png"
         ],
         [
           "Celta",
           16,
           14,
+          "",
           "D",
           "L",
           "L",
           "L",
-          "D",
           "https://crests.football-data.org/558.png"
         ],
         [
           "Levante",
           16,
           13,
-          "",
+          "D",
           "D",
           "L",
           "L",
@@ -3522,10 +3795,10 @@
           "Getafe",
           16,
           13,
-          "",
           "L",
           "L",
           "D",
+          "L",
           "L",
           "https://crests.football-data.org/82.png"
         ],
@@ -3533,8 +3806,8 @@
           "Elche",
           16,
           12,
-          "",
           "L",
+          "D",
           "L",
           "L",
           "D",
@@ -3554,12 +3827,28 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-18T23:31:08Z",
+  "newsUpdatedAt": "2026-12-19T02:35:05Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
     "logo": "https://r2.thesportsdb.com/images/media/league/badge/4iokjo1575806386.png",
     "events": [
+      {
+        "id": "2626998",
+        "title": "Road To Rey De Reyes 2027",
+        "date": "2027-02-05",
+        "time": "00:00",
+        "timestamp": "2027-02-05T00:00:00",
+        "venue": "Desert Diamond Arena",
+        "city": "Glendale, Arizona",
+        "status": "",
+        "summary": "",
+        "image": "",
+        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/4iokjo1575806386.png",
+        "url": ""
+      }
+    ],
+    "results": [
       {
         "id": "2626997",
         "title": "Guerra De Titanes",
@@ -3570,22 +3859,6 @@
         "city": "Guadalajara, Jalisco",
         "status": "",
         "summary": "",
-        "image": "",
-        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/4iokjo1575806386.png",
-        "url": ""
-      }
-    ],
-    "results": [
-      {
-        "id": "2650032",
-        "title": "on FOX #46",
-        "date": "2026-12-12",
-        "time": "00:00",
-        "timestamp": "2026-12-12T00:00:00",
-        "venue": "",
-        "city": "Heroica Puebla de Zaragoza, Puebla",
-        "status": "",
-        "summary": "AAA World Cruiserweight Title #1 Contendership Tournament Triple Threat Match Hipersonico defeats Joaquin Wilde and Laredo Kid (7:18) Singles Match Kiana James defeats Faby Apache (8:03) Singles Match El Carnicero (w/Pagano) defeats Psycho Clown (7:39)",
         "image": "",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/4iokjo1575806386.png",
         "url": ""
@@ -3636,7 +3909,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-18T23:31:13Z"
+    "updatedAt": "2026-12-19T02:35:07Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3645,6 +3918,22 @@
     "leagueId": "4444",
     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
     "events": [
+      {
+        "id": "2646981",
+        "title": "RAW #1753",
+        "date": "2026-12-21",
+        "time": "00:00",
+        "timestamp": "2026-12-21T00:00:00",
+        "venue": "Capital One Arena",
+        "city": "Washington, District Of Columbia",
+        "status": "",
+        "summary": "",
+        "image": "",
+        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
+        "url": ""
+      }
+    ],
+    "results": [
       {
         "id": "2646979",
         "title": "SmackDown #1426",
@@ -3658,22 +3947,6 @@
         "image": "",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
         "url": ""
-      }
-    ],
-    "results": [
-      {
-        "id": "2626996",
-        "title": "Worlds Collide Doomsday",
-        "date": "2026-12-16",
-        "time": "20:00",
-        "timestamp": "2026-12-17T00:00:00",
-        "venue": "ESPN Wide World of Sports Complex",
-        "city": "Kissimmee, Florida",
-        "status": "FT",
-        "summary": "Non Title Triple Threat Match Kevin Owens defeats La Parka and Myles Borne (11:57) Mixed Fatal Four Way Tag Team Match The Judgment Day (Dominik Mysterio & Liv Morgan) defeat Charlotte Flair & Finn Balor and Candice LeRae & Johnny Gargano and The Vanity Project (Jackson Drake & Myka Lockwood) (11:50) Non Title Triple Threat Tag Team Match Fraxiom (Axiom & Nathan Frazer) defeat Hank And Tank (Hank Walker & Tank Ledger) and Je'Von Evans & Penta (12:31) Triple Threat Tag Team Match Danhausen & Mr. Iguana defeat Alpha Academy (Akira Tozawa & Otis) and Dorian Van Dux & Sean Legacy (6:45) Triple Threat Tag Team Match Lizzy Rain & Zaria defeat Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) and Las Toxicas (Flammer & La Hiedra) (11:24) Non Title Triple Threat Match Cody Rhodes defeats El Grande Americano and Tony D'Angelo (9:51)",
-        "image": "https://r2.thesportsdb.com/images/media/event/thumb/b4zrvg1797427726.jpg",
-        "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
-        "url": "https://www.youtube.com/watch?v=Q_wlD_xSRSM"
       }
     ],
     "champions": [
@@ -3774,17 +4047,47 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-18T23:31:13Z",
-    "updatedAt": "2026-12-18T23:31:13Z",
+    "championsUpdatedAt": "2026-12-19T02:35:07Z",
+    "updatedAt": "2026-12-19T02:35:07Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE SmackDown Results 12/18/26 W/ Live Updates",
+        "title": "Johnny Gargano Says He Tore Ligaments In His Hand, Isn't Medically Cleared To Face Sami Zayn For WWE Championship",
+        "summary": "Johnny Gargano says he isn’t medically cleared. On the 12/18 WWE SmackDown, Sami Zayn offered a WWE Championship match to Johnny Gargano. But Gargano said that he wasn’t medically cleared, as he had torn ligaments in his hand. He was willing to talk to the doctors to get cleared, but Zayn stopped him. https://x.com/WWE/status/2134094685916352562 Both…",
+        "url": "https://www.fightful.com/wrestling-news/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship",
+        "publishedAt": "2026-12-19T02:22:33Z",
+        "time": "12 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Report: EJ Nduka Backstage At TNA iMPACT! Tapings",
+        "summary": "Former WWE and ROH talent EJ Nduka is backstage at TNA iMPACT! tapings. Mike Johnson at PWInsider reports that EJ Nduka is backstage at the TNA tapings in El Paso, TX. Nduka previously competed in WWE NXT, but only at live events. He then joined MLW before moving on to AEW, where he competed in…",
+        "url": "https://www.fightful.com/wrestling-news/report-ej-nduka-backstage-at-tna-impact-tapings",
+        "publishedAt": "2026-12-19T02:10:49Z",
+        "time": "24 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE SmackDown Results (12/18/2026): Two Title Matches, Sami Zayn, Blake Monroe, More",
+        "summary": "Full results for the December 18, 2026, edition of WWE SmackDown from the One Civic Center Plaza in Hartford, Connecticut. On December 18, 2026, World Wrestling Entertainment hosted a new episode of Friday Night SmackDown from the One Civic Center Plaza in Hartford, Connecticut. Two title matches headlined the show. The full results are listed…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more",
+        "publishedAt": "2026-12-19T00:15:00Z",
+        "time": "2 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE SmackDown Results 12/18/26 W/ Live Updates: GUNTHER Vs. Nathan Frazer",
         "summary": "This is Wrestling Inc.'s live blog for \"WWE SmackDown\" on December 11, 2026, with fallout from WWE Wrestlepalooza this past Saturday in Perth, Australia!",
         "url": "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results/",
         "publishedAt": "2026-12-18T22:00:00Z",
-        "time": "1 HR AGO",
+        "time": "4 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3794,7 +4097,7 @@
         "summary": "A tag team match is set to take place on WWE NXT next year. False Finish reports that on the January 5, 2027, edition of the show, Cody Rhodes will be teaming up with Zilla Fatu against Ricky Smokes and Brad Baylor. Rhodes and Fatu wrestled each other during the 2026 John Cena Classic. The…",
         "url": "https://www.fightful.com/wrestling-news/spoilers-tag-team-match-set-for-1-5-wwe-nxt",
         "publishedAt": "2026-12-18T21:50:02Z",
-        "time": "1 HR AGO",
+        "time": "4 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3804,7 +4107,7 @@
         "summary": "Stephanie McMahon and Chad Gable discussed UFC fighter Michael Chandler almost ripping his ear off at the WWE Performance Center. Michael Chandler has made numerous appearances on WWE programming in the past few months. He was also the special guest enforcer for the Unsanctioned Match between Dion Lennox and Cruz Montana on WWE NXT in…",
         "url": "https://www.fightful.com/wrestling-news/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center",
         "publishedAt": "2026-12-18T21:33:48Z",
-        "time": "1 HR AGO",
+        "time": "5 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3814,18 +4117,8 @@
         "summary": "With the Christmas holiday on the horizon, WWE pre-taped the next two editions of \"WWE NXT\" from the Performance Center.",
         "url": "https://www.wrestlinginc.com/2351020/wwe-nxt-spoiler-report-december-22-29-2026/",
         "publishedAt": "2026-12-18T20:45:26Z",
-        "time": "2 HRS AGO",
+        "time": "5 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Sami Zayn Added To 12/18 WWE SmackDown",
-        "summary": "Sami Zayn is set for WWE SmackDown. WWE announced that the Undisputed Champion will be present for the December 18 episode of SmackDown. Zayn retained his title at WWE Wrestlepalooza against Kevin Owens. From WWE: Sami Zayn returns to SmackDown after retaining the Undisputed WWE Championship in a controversial win over Kevin Owens at Wrestlepalooza.…",
-        "url": "https://www.fightful.com/wrestling-news/sami-zayn-added-to-12-18-wwe-smackdown",
-        "publishedAt": "2026-12-18T19:46:34Z",
-        "time": "3 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -3834,18 +4127,8 @@
         "summary": "A new spoiler is out after confirmation that \"The American Nightmare\" Cody Rhodes will appear in an upcoming episode of \"WWE NXT.\"",
         "url": "https://www.wrestlinginc.com/2350848/wwe-nxt-cody-rhodes-zilla-fatu-report-wrestle-upcoming-episode/",
         "publishedAt": "2026-12-18T19:14:09Z",
-        "time": "4 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Cody Rhodes: Because I Love Wrestling, I Don’t See Burnout In The Future",
-        "summary": "Cody Rhodes doesn't see himself getting burnt out. For years now, 'The American Nightmare' has been operating on a rigorous schedule that balances taping dates, media appearances, family life, Hollywood ventures, and other wrestling-related projects. Speaking with TV Insider for a new interview, Cody Rhodes was asked about his recent travel schedule and how he…",
-        "url": "https://www.fightful.com/wrestling-news/cody-rhodes-because-i-love-wrestling-i-dont-see-burnout-in-the-future",
-        "publishedAt": "2026-12-18T18:25:37Z",
-        "time": "5 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -3854,7 +4137,7 @@
         "summary": "WWE SmackDown's key demographic rating and average viewership dropped for the WrestlePalooza go-home show in Perth, Australia.",
         "url": "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026/",
         "publishedAt": "2026-12-18T17:30:00Z",
-        "time": "6 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3864,7 +4147,7 @@
         "summary": "The former WWE Women's Champion Jade Cargill briefly explains on social media her absence since Survivor Series: WarGames.",
         "url": "https://www.wrestlinginc.com/2350641/jade-cargill-in-ring-absence-wwe-survivor-series-war-games-recovering/",
         "publishedAt": "2026-12-18T17:24:04Z",
-        "time": "6 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3874,7 +4157,7 @@
         "summary": "Natalya has explained why she initially doubted that WWE's John Cena Classic would be as successful as it turned out to be.",
         "url": "https://www.wrestlinginc.com/2350235/natalya-wwe-john-cena-classic-success-backstage-questioning/",
         "publishedAt": "2026-12-18T17:00:00Z",
-        "time": "6 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3884,7 +4167,7 @@
         "summary": "Eric Bischoff wonders why a top WWE star has fallen down the pecking order and hasn't been featured in major storylines over the last few months.",
         "url": "https://www.wrestlinginc.com/2350230/wwe-eric-bischoff-curious-gunther-change-push/",
         "publishedAt": "2026-12-18T16:30:00Z",
-        "time": "7 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3894,7 +4177,7 @@
         "summary": "AEW CEO Tony Khan has discussed WWE's WrestleMania going head-to-head with AEW Revolution next April.",
         "url": "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend/",
         "publishedAt": "2026-12-18T16:00:00Z",
-        "time": "7 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3904,7 +4187,7 @@
         "summary": "John Cena has revealed that the winners of the John Cena Classic won't have to defend their titles, claiming it would serve as a great piece of memorabilia.",
         "url": "https://www.wrestlinginc.com/2350172/wwe-john-cena-classic-confirms-title-not-defended/",
         "publishedAt": "2026-12-18T15:00:00Z",
-        "time": "8 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3914,7 +4197,7 @@
         "summary": "WWE reportedly plans to feature La Parka more frequently on its main programming, as the promotion sees significant merchandising potential in him.",
         "url": "https://www.wrestlinginc.com/2350165/backstage-report-wwe-views-aaa-star-la-parka/",
         "publishedAt": "2026-12-18T14:30:00Z",
-        "time": "9 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3924,7 +4207,7 @@
         "summary": "Logan Paul, who has been out of action since May, was rumored to appear at a WWE live event in December, but that may no longer be the case.",
         "url": "https://www.wrestlinginc.com/2350162/backstage-update-logan-paul-wwe-return/",
         "publishedAt": "2026-12-18T14:00:00Z",
-        "time": "9 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
