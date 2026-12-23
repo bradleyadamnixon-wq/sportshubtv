@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-23T19:23:04Z",
-  "tablesUpdatedAt": "2026-12-23T19:23:03Z",
+  "updatedAt": "2026-12-23T23:49:07Z",
+  "tablesUpdatedAt": "2026-12-23T23:49:06Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -9,6 +9,146 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer. Tributes poured in from across English football following the news, led by West Brom, where he spent the defining years of his career. Con",
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "publishedAt": "2026-12-23T23:26:01Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "publishedAt": "2026-12-23T22:58:11Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Ethan Mbappé’s path remains pitted even in the absence of injuries that had hampered his ascension",
+      "summary": "Ethan Mbappé has faced plenty of hurdles in his fledgling playing career. At his boyhood club, PSG, he was collateral in their ugly divorce with his older brother Kylian. Before…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-ethan-mbappes-path-remains-pitted-even-in-the-absence-of-injuries-that-had-hampered-his-ascension/",
+      "publishedAt": "2026-12-23T22:54:05Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "url": "https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "publishedAt": "2026-12-23T22:15:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Kamory Doumbia going from strength to strength at Brest",
+      "summary": "Kamory Doumbia may only be 23 years old, but his experience in Ligue 1 is already on a par with that of a seasoned veteran. Having joined Stade de Reims…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-kamory-doumbia-going-from-strength-to-strength-at-brest/",
+      "publishedAt": "2026-12-23T21:58:31Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Martial Godo – from Margate to the Meinau",
+      "summary": "Strasbourg certainly took a bet when they signed Martial Godo, who has made a steep climb from the seventh tier of English football to France’s premier division. The winger’s only…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-martial-godo-from-margate-to-the-meinau/",
+      "publishedAt": "2026-12-23T21:52:52Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Éric Roy wanted Hugo Magnetti to stay at Brest. The midfielder continues to thrive, albeit under the radar",
+      "summary": "Hugo Magnetti’s time at Stade Brestois could easily have come to an end in the summer. As we reported back in June, the midfielder was one of several players, including…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-eric-roy-wanted-hugo-magnetti-to-stay-at-brest-the-midfielder-continues-to-thrive-albeit-under-the-radar/",
+      "publishedAt": "2026-12-23T21:49:36Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T21:40:37Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T21:39:20Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T21:14:42Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Report Rrahmani keeps Besiktas waiting, hope for Milan and Inter offers",
+      "summary": "Amir Rrahmani is pushing to leave Napoli in January, but while Besiktas were the favourites,...",
+      "url": "https://football-italia.net/report-rrahmani-besiktas-milan-inter-offers/",
+      "publishedAt": "2026-12-23T21:03:02Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "De Roon eager to extend Roma contract beyond 2027",
+      "summary": "Marten de Roon assures he “would certainly remain for another year” at Roma, so is...",
+      "url": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027/",
+      "publishedAt": "2026-12-23T20:33:55Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Tchatchoua Wolverhampton situation a problem for Udinese",
+      "summary": "Udinese are in talks to bring Jackson Tchatchoua back to Serie A from Wolverhampton Wanderers,...",
+      "url": "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese/",
+      "publishedAt": "2026-12-23T20:01:26Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Mastantuono frustration not reflected in Fiorentina playing time",
+      "summary": "With multiple reports that Franco Mastantuono complained about his loan experience at Fiorentina, it is...",
+      "url": "https://football-italia.net/mastantuono-frustration-fiorentina-time/",
+      "publishedAt": "2026-12-23T19:40:10Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -22,12 +162,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
-      "summary": "There are reports Franco Mastantuono has not convinced at Fiorentina, so there will be a...",
-      "url": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid/",
-      "publishedAt": "2026-12-23T19:06:33Z",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post heade",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "publishedAt": "2026-12-23T19:00:40Z",
       "time": "LATEST",
-      "source": "Football Italia"
+      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -42,122 +182,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Report Maxi Araujo back on Milan radar for under €40m",
-      "summary": "Milan hope that the presence of coach Ruben Amorim can help bring down the asking...",
-      "url": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m/",
-      "publishedAt": "2026-12-23T18:41:41Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Lotito lashes out at Lazio fans, Sarri and media after Supercoppa success",
-      "summary": "Lazio President Claudio Lotito lashed out at the fans for their boycott, former coach Maurizio...",
-      "url": "https://football-italia.net/lotito-lashes-out-at-lazio-fans-sarri-media/",
-      "publishedAt": "2026-12-23T18:13:53Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Who is in Ballon d'Or contention at halfway point?",
-      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T17:45:27Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’",
-      "summary": "New FIGC President Adriano Galliani wants to ‘increase the playing time of young players who...",
-      "url": "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028/",
-      "publishedAt": "2026-12-23T17:39:19Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-      "summary": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "publishedAt": "2026-12-23T17:08:58Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Oxford given January transfer fee restriction",
-      "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:07:33Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
-      "summary": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:00:36Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "VOTE: Best Premier League goal of 2026",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-      "publishedAt": "2026-12-23T16:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | 2026 a year of adapting to change for Timothy Weah",
-      "summary": "For Timothy Weah, 2026 has been about reacting to change. Some changes have been wanted, others unwanted. He didn’t want to lose his place in the USMNT squad, especially not…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-2026-a-year-of-adapting-to-change-for-timothy-weah/",
-      "publishedAt": "2026-12-23T15:56:37Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
       "summary": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey, deputy mayor Baye Adofo-Wilson, announced on Wednesday that it will suspend operations, after lasting only a single season in the third-division USL League One. Seven USL clubs have now announced they will not field a me",
       "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
       "publishedAt": "2026-12-23T15:51:03Z",
       "time": "LATEST",
       "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Injury halts Pavel Šulc’s progress at Lyon",
-      "summary": "When he joined Olympique Lyonnais in the summer of 2025, Pavel Šulc was still a relative unknown. A well-established player in the Czech league, where he had played for FK…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-injury-halts-pavel-sulcs-progress-at-lyon/",
-      "publishedAt": "2026-12-23T15:35:15Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "AS Roma interested in breakout PSG star Quentin Ndjantou",
-      "summary": "AS Roma are interested in Paris Saint-Germain winger Quentin Ndjantou (19), as per a report from Il Corriere dello Sport. A deal could prove difficult to pull off for the…",
-      "url": "https://www.getfootballnewsfrance.com/2026/as-roma-interested-in-breakout-psg-star-quentin-ndjantou/",
-      "publishedAt": "2026-12-23T15:17:41Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -212,16 +242,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Andoni Iraola provides concerning news regarding Liverpool striker Hugo Ekitike return",
-      "summary": "Whilst his return to the pitch had been expected in the coming weeks, Liverpool player Hugo Ekitike (24) may well see his comeback postponed until a later date. Having suffered…",
-      "url": "https://www.getfootballnewsfrance.com/2026/andoni-iraola-provides-concerning-news-regarding-liverpool-striker-hugo-ekitike-return/",
-      "publishedAt": "2026-12-23T14:45:49Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Top Eredivisie targets for Premier League clubs in the 2027 winter transfer window",
       "summary": "The Eredivisie is renowned for producing players who subsequently make their mark in one of Europe’s top-five leagues. Premier League clubs have previously had plenty of success with players bought…",
       "url": "https://getfootballnewsbene.com/top-eredivisie-targets-for-premier-league-clubs-in-the-2027-winter-transfer-window/",
@@ -248,26 +268,6 @@
       "publishedAt": "2026-12-23T13:53:24Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
-      "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police said the burglary took place in Cobham at about 8.30pm on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
-      "publishedAt": "2026-12-23T13:45:47Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-      "summary": "England keeper has excelled at Leeds after £45m move Manchester City coach has ‘no doubt’ Italian will improve Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manchester City’s manager defending his No 1 following his latest goal-causing error. Donnarumma was badly at fault when trying to build from the back against Hull on Saturday. The Italian passed the ball straight to Ilyas Ansah, who scored the vi",
-      "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-      "publishedAt": "2026-12-23T13:10:16Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -308,6 +308,16 @@
       "publishedAt": "2026-12-23T07:18:28Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Portimonense SAD - Leixões SC, Table, Liga Portugal 2 Standings - Forza Football",
+      "summary": "Portimonense SAD - Leixões SC, Table, Liga Portugal 2 Standings Forza Football",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNThUNThKSy1YMlVhY0lRVTV2UEVkMXdQZnhnWWg3dnI3VGl0ckx1anBoWmRZTXlkZkd4Zm5tck1LbUxWYXduX25JOHRzM21teG5rMWpPMkJIN28weTRfdUp4Nzhpc1laOE5TQnhlUzhfUEZveDZjU2o5Q3FsMkJ3aVBB?oc=5",
+      "publishedAt": "2026-12-22T20:04:49Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -408,16 +418,6 @@
       "publishedAt": "2026-12-22T00:07:19Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Rio Ave vs Benfica Prediction, Betting Tips, Lineups & Odds | 21 Dec 2026 - Sportsgambler",
-      "summary": "Rio Ave vs Benfica Prediction, Betting Tips, Lineups & Odds | 21 Dec 2026 Sportsgambler",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3FJTmIzMFlNVFJCbUxHSHJ3eGdEZ0tkd2VHYVduWWo5MU5OOTI4QWhOOFZGZFhmRWtzeHl2VncyaS1zTW0zUUNTRFRDaUFFT3VXcW82ZU9xb1RvbzZreUJBZHQ0QXZfRVVfQVdnWUJtTWowQnhUdnRIWnVwQlQ0WkJVbmtPZzhiSHc3YklTQ0I0bVlvYTYwTnNJZl9xQWVMSXBkTkVMTVZoQQ?oc=5",
-      "publishedAt": "2026-12-21T23:44:18Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -1251,7 +1251,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-23T19:23:04Z",
+    "updatedAt": "2026-12-23T23:49:07Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1316,7 +1316,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-23T19:23:11Z"
+    "newsUpdatedAt": "2026-12-23T23:49:11Z"
   },
   "leagues": {
     "champions": {
@@ -1355,18 +1355,6 @@
           "https://crests.football-data.org/397.png"
         ],
         [
-          "IPS",
-          "Ipswich Town",
-          null,
-          "BRE",
-          "Brentford",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/349.png",
-          "https://crests.football-data.org/402.png"
-        ],
-        [
           "TOT",
           "Tottenham",
           null,
@@ -1389,6 +1377,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/62.png",
           "https://crests.football-data.org/71.png"
+        ],
+        [
+          "IPS",
+          "Ipswich Town",
+          null,
+          "BRE",
+          "Brentford",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/349.png",
+          "https://crests.football-data.org/402.png"
         ],
         [
           "HUL",
@@ -1704,30 +1704,6 @@
           "https://crests.football-data.org/328.png"
         ],
         [
-          "BLA",
-          "Blackburn",
-          null,
-          "BIR",
-          "Birmingham",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
-        ],
-        [
-          "LIN",
-          "Lincoln City",
-          null,
-          "WBA",
-          "West Brom",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
-        ],
-        [
           "WOL",
           "Wolverhampton",
           null,
@@ -1764,28 +1740,28 @@
           "https://crests.football-data.org/404.png"
         ],
         [
-          "CAR",
-          "Cardiff",
+          "BLA",
+          "Blackburn",
           null,
-          "MIL",
-          "Millwall",
+          "BIR",
+          "Birmingham",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/715.png",
-          "https://crests.football-data.org/384.png"
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
         ],
         [
-          "WHU",
-          "West Ham",
+          "LIN",
+          "Lincoln City",
           null,
-          "NOR",
-          "Norwich",
+          "WBA",
+          "West Brom",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/68.png"
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
         ],
         [
           "PNE",
@@ -1822,6 +1798,30 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/325.png",
           "https://crests.football-data.org/346.png"
+        ],
+        [
+          "CAR",
+          "Cardiff",
+          null,
+          "MIL",
+          "Millwall",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/715.png",
+          "https://crests.football-data.org/384.png"
+        ],
+        [
+          "WHU",
+          "West Ham",
+          null,
+          "NOR",
+          "Norwich",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/563.png",
+          "https://crests.football-data.org/68.png"
         ]
       ],
       "recentResults": [],
@@ -3411,7 +3411,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-23T19:23:11Z",
+  "newsUpdatedAt": "2026-12-23T23:49:11Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3493,7 +3493,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-23T19:23:16Z"
+    "updatedAt": "2026-12-23T23:49:16Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3631,18 +3631,108 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-23T19:23:16Z",
-    "updatedAt": "2026-12-23T19:23:16Z",
+    "championsUpdatedAt": "2026-12-23T23:49:16Z",
+    "updatedAt": "2026-12-23T23:49:16Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Diamond Dallas Page: Rey Mysterio Does Everything To Hold Back The Hands Of Time",
-        "summary": "Diamond Dallas Page says that Rey Mysterio does everything he can to hold back the hands of time. Despite turning 52 earlier this month, Rey has continued to be an active professional wrestler, and will wrestle into 2027 where he will retire from in ring work on June 12th. While speaking to ITR in a…",
-        "url": "https://www.fightful.com/wrestling-news/diamond-dallas-page-rey-mysterio-does-everything-to-hold-back-the-hands-of-time",
-        "publishedAt": "2026-12-23T17:58:40Z",
-        "time": "1 HR AGO",
+        "title": "Renee Paquette On Kendra Lust Interview Going Viral, WWE NXT Highlights, More | Fight Size",
+        "summary": "Here is your fight size update for Wednesday, December 23, 2026. - Renee Paquette doesn't understand why everyone is up in arms about her old interview with Kendra Lust: https://x.com/ReneePaquette/status/2135731799741665474 - Top 10 WWE NXT moments: WWE Top 10, Dec. 22, 2026: https://www.youtube.com/watch?v=X4Re4oS3Xs4 - The Art Society has been announced for Crimson City Fights in…",
+        "url": "https://www.fightful.com/wrestling-news/renee-paquette-on-kendra-lust-interview-going-viral-wwe-nxt-highlights-more-fight-size",
+        "publishedAt": "2026-12-23T23:00:11Z",
+        "time": "49 MIN AGO",
         "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Backstage Report On AEW Interest In Bayley As WWE Contract Nears Expiration",
+        "summary": "A new backstage report reveals that AEW has significant interest in bringing WWE's Bayley as her contract is reportedly set to expire imminently",
+        "url": "https://www.wrestlinginc.com/2355956/aew-wwe-bayley-backstage-report-interest-contract-nears-expiration/",
+        "publishedAt": "2026-12-23T22:05:27Z",
+        "time": "1 HR AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "AJ Styles: Michin Is In The Best Shape Of Her Life, She's Killing It Right Now",
+        "summary": "AJ Styles is proud of Michin. Since aligning with Jade Cargill earlier this year, Michin has been regularly featured on weekly television. During this time, she's shared the ring with names like Charlotte Flair, Bayley, Rhea Ripley, and Tiffany Stratton. On the latest episode of his podcast, AJ Styles talked about Michin evolving from her…",
+        "url": "https://www.fightful.com/wrestling-news/aj-styles-michin-is-in-the-best-shape-of-her-life-shes-killing-it-right-now",
+        "publishedAt": "2026-12-23T21:34:41Z",
+        "time": "2 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Michin Says Ladder Match With IYO SKY Was Almost Stopped When She Started Bleeding",
+        "summary": "Michin recalls bleeding in a ladder match with IYO SKY. The match, which aired in November 2019, is widely considered to be one of Michin's best matches in WWE. At the time, she was wrestling under the Mia Yim ring name. On the other hand, IYO SKY was wrestling as Io Shirai. Speaking with The…",
+        "url": "https://www.fightful.com/wrestling-news/michin-says-ladder-match-with-iyo-sky-was-almost-stopped-when-she-started-bleeding",
+        "publishedAt": "2026-12-23T21:10:36Z",
+        "time": "2 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Michin Recalls Rejected Pitches For Street Fight With Jaida Parker",
+        "summary": "Michin had plenty of ideas for her big match with Jaida Parker. As their feud came to a close, Michin and Parker battled in a Street Fight on the July 2, 2024 episode of WWE NXT. The match featured chairs, kendo sticks, and trash cans. On the latest episode of The AJ Styles Podcast, Michin…",
+        "url": "https://www.fightful.com/wrestling-news/michin-recalls-rejected-pitches-for-street-fight-with-jaida-parker",
+        "publishedAt": "2026-12-23T20:39:01Z",
+        "time": "3 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "TNA Announces Its Re-Signed International Champion AJ Francis",
+        "summary": "TNA has announced they have re-signed International Champion AJ Francis, keeping the former WWE star in the promotion he's called home since 2024",
+        "url": "https://www.wrestlinginc.com/2355803/tna-aj-francis-re-sign-international-champion/",
+        "publishedAt": "2026-12-23T20:05:56Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "The Rock Recounts Harvey Wippleman Refusing To Accept A House Being Bought For Him",
+        "summary": "The Rock wanted to buy a home for Harvey Wippleman. Guest appearing on the latest episode of Street You Grew Up On with Kerry Washington was Dwayne 'The Rock' Johnson. During the chat, Johnson revealed that he offered to buy a home for former manager and referee Harvey Wippleman. “His job is he cuts grass…",
+        "url": "https://www.fightful.com/wrestling-news/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him",
+        "publishedAt": "2026-12-23T19:46:38Z",
+        "time": "4 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Details On Bayley-WWE-AEW",
+        "summary": "More details on where things stand with Bayley. Fightful Select reports, \"Bayley has been on AEW’s radar for years, and sources familiar with the situation tell @FightfulSelect that she’s well aware a lucrative deal would likely await her should she enter free agency. The expectation is that Bayley would immediately factor heavily into AEW’s plans…",
+        "url": "https://www.fightful.com/wrestling-news/details-on-bayley-wwe-aew",
+        "publishedAt": "2026-12-23T19:40:33Z",
+        "time": "4 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Charlotte Flair: WWE John Cena Classic Made Me Want To Return To Singles Competition",
+        "summary": "Having spent a good amount of time in a tag team, Charlotte Flair explained she recently reignited her passion for singles wrestling.",
+        "url": "https://www.wrestlinginc.com/2355617/charlotte-flair-wwe-john-cena-classic-return-singles-competition/",
+        "publishedAt": "2026-12-23T18:19:21Z",
+        "time": "5 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Bully Ray Says WWE Star Gunther Losing Matches Is Less Of A Concern Than This Prospect",
+        "summary": "Bully Ray is confused over GUNTHER's usage over the last year, but is less concerned about him losing matches than he is about this prospective problem",
+        "url": "https://www.wrestlinginc.com/2355582/wwe-bully-ray-gunther-losing-matches-concern/",
+        "publishedAt": "2026-12-23T17:59:45Z",
+        "time": "5 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3651,7 +3741,7 @@
         "summary": "A new report reveals the ratings and the viewership for the John Cena Classic edition of Raw were disappointing, failing to rank in Netflix's global top ten",
         "url": "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report/",
         "publishedAt": "2026-12-23T16:30:23Z",
-        "time": "2 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3661,7 +3751,7 @@
         "summary": "WWE NXT's average viewership and key demographic rating both grew for the post-TLC edition of the show, which aired on December 15.",
         "url": "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026/",
         "publishedAt": "2026-12-23T16:30:00Z",
-        "time": "2 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3671,7 +3761,7 @@
         "summary": "The Hardy Boyz have extended their time with TNA Wrestling, with Dave Meltzer speculating on why the Hall of Fame tag team didn't rejoin WWE.",
         "url": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
         "publishedAt": "2026-12-23T15:00:00Z",
-        "time": "4 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3681,7 +3771,7 @@
         "summary": "The WWE Raw episode from Perth, Australia, saw a huge drop in viewership, but the show continued to feature in Netflix's top 10 for the week.",
         "url": "https://www.wrestlinginc.com/2355008/wwe-raw-perth-ratings-viewership-report-december-14-2026/",
         "publishedAt": "2026-12-23T14:30:00Z",
-        "time": "4 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3691,7 +3781,7 @@
         "summary": "Raquel Rodriguez opens up about the emotional loss of her WWE colleague Jermaine Haley, also known as Bronson Reed,",
         "url": "https://www.wrestlinginc.com/2351665/raquel-rodriguez-passing-wwe-bronson-reed-jermaine-haley/",
         "publishedAt": "2026-12-23T13:30:00Z",
-        "time": "5 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3701,97 +3791,7 @@
         "summary": "The best and the worst of the holiday edition of WWE NXT.",
         "url": "https://www.wrestlinginc.com/2354973/wwe-nxt-december-22-2026-3-things-hated-loved-opinion-review/",
         "publishedAt": "2026-12-23T06:22:32Z",
-        "time": "13 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Vanity Project Set For WWE NXT Tag Team Title Match",
-        "summary": "A technicality proved to be the deciding factor in Vanity Project's quest for an NXT Tag Team Championship rematch.",
-        "url": "https://www.wrestlinginc.com/2354950/vanity-project-set-wwe-nxt-tag-team-title-match/",
-        "publishedAt": "2026-12-23T02:39:07Z",
-        "time": "16 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Kendal Grey Outlasts Thea Hail To Retain WWE NXT Women's Title",
-        "summary": "Kendal Grey defeated Thea Hail to retain the NXT Women's Championship in the main event of \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354949/kendal-grey-outlasts-thea-hail-retain-wwe-nxt-womens-title/",
-        "publishedAt": "2026-12-23T02:29:17Z",
-        "time": "16 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Charlotte Flair Says Sami Zayn & Kevin Owens Remind Her Of 'Forever' WWE Rivalry",
-        "summary": "After watching Sami Zayn and Kevin Owens' recent clashing, Charlotte Flair says it reminded her of this star, who she calls her \"forever\" WWE rival.",
-        "url": "https://www.wrestlinginc.com/2351437/charlotte-flair-sami-zayn-kevin-owens-forever-wwe-rivalry-becky-lynch/",
-        "publishedAt": "2026-12-23T02:00:00Z",
         "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Grayson Waller Retains WWE NXT Title Over Mason Rook Once Again",
-        "summary": "Mason Rook's second chance at winning the NXT Championship from Grayson Waller proved unsuccessful on this week's \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again/",
-        "publishedAt": "2026-12-23T01:54:32Z",
-        "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Jackson Drake Gets Assist In Defending WWE NXT NA Title",
-        "summary": "Jackson Drake had help retaining the North American Championship during \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354937/jackson-drake-gets-assist-myka-lockwood-defending-wwe-nxt-na-title/",
-        "publishedAt": "2026-12-23T01:41:54Z",
-        "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer Speculates On Leon Slater's Future Ahead Of Reported TNA Exit",
-        "summary": "Dave Meltzer speculates on Leon Slater's future ahead of a reported his reported TNA exit, with Meltzer saying WWE, and maybe AEW, are the likely landing spots",
-        "url": "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit/",
-        "publishedAt": "2026-12-22T22:54:36Z",
-        "time": "20 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE NXT Results 12/22/26 W/ Live Updates: Vanity Project Use Loophole, Title Matches, More",
-        "summary": "This is Wrestling Inc.'s live blog for \"WWE NXT\" on December 22, 2026, with a rematch for the NXT Championship between titleholder Grayson Waller & Mason Rook!",
-        "url": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
-        "publishedAt": "2026-12-22T22:00:00Z",
-        "time": "21 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer Assesses Start Times Of WWE WrestleMania 43 & AEW Revolution 2027",
-        "summary": "Dave Meltzer assesses the start times for WrestleMania 43 and AEW Revolution 2027 as the shows prepare to potentially go head to head on April 10",
-        "url": "https://www.wrestlinginc.com/2354756/wwe-wrestlemania-43-aew-revolution-2027-dave-meltzer-assesses-start-times/",
-        "publishedAt": "2026-12-22T21:44:56Z",
-        "time": "21 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Announces Fight Or Ride Standalone Roblox Game With Orange Comet",
-        "summary": "WWE announces the launch of \"WWE Fight or Ride,\" a new standalone video game they developed with Orange Comet that is available only on Roblox",
-        "url": "https://www.wrestlinginc.com/2354627/wwe-roblox-orange-comet-fight-ride-standalone-game-announces/",
-        "publishedAt": "2026-12-22T20:35:52Z",
-        "time": "22 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
