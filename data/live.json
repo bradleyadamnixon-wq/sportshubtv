@@ -1,223 +1,273 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-23T05:45:59Z",
-  "tablesUpdatedAt": "2026-12-23T05:45:59Z",
+  "updatedAt": "2026-12-23T12:45:37Z",
+  "tablesUpdatedAt": "2026-12-23T12:45:36Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Ruiz leaves Brighton after only four months",
-      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:14:21Z",
+      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spend Christmas at the foot of the Premier League table having managed a paltry 11 points from their opening 16 matches. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+      "publishedAt": "2026-12-23T12:13:29Z",
       "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "PROFILE | Matthis Abline fits the bill as Folarin Balogun replacement at Monaco",
-      "summary": "In the summer of 2025, FC Nantes held firm on their €50m valuation of Matthis Abline. It prevented the forward, who had broken into France’s U21 set-up, from making a…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-matthis-abline-fits-the-bill-as-folarin-balogun-replacement-at-monaco/",
-      "publishedAt": "2026-12-23T00:06:51Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
-      "summary": "Cristian Chivu maintains Lazio winning the Supercoppa Italiana is not a surprise, because ‘they’ve been...",
-      "url": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive/",
-      "publishedAt": "2026-12-22T23:05:43Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
-      "summary": "Lazio’s players and staff let loose at San Siro after beating Inter 2-1 to win...",
-      "url": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win/",
-      "publishedAt": "2026-12-22T22:58:39Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "url": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-      "publishedAt": "2026-12-22T22:51:00Z",
+      "title": "EFL latest: Boss says Carey to remain interim Bristol City manager",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "publishedAt": "2026-12-23T12:01:00Z",
       "time": "LATEST",
       "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Dobra strike earns Orient a point at Mansfield",
-      "summary": "Armando Dobra's second-half equaliser earned Leyton Orient a 1-1 draw at Mansfield Town, who are now without a win in eight Sky Bet League One games. The Stags led through George Abbott's first-half goal, but Orient improved after the break and found the leveller in the 66th minute. Mansfield twice went close in the second minute. Nathan Baxter tipped over a Stephen McLaughlin shot, and from the resulting corner Louis Reed forced the goalkeeper into another stop. Baxter was called into action ag",
-      "url": "https://www.efl.com/news/2026/december/22/dobra-strike-earns-orient-a-point-at-mansfield/",
-      "publishedAt": "2026-12-22T22:36:56Z",
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agr",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "publishedAt": "2026-12-23T12:00:32Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Celebrating family, football and festive traditions across the EFL",
+      "summary": "Christmas is a time for family, togetherness and shared experiences, and across the EFL, the 72 Clubs play an important role in bringing communities of all ages together. Whether its families attending their first game over the festive period or generations of supporters returning to their usual seats, this is the perfect time of year to create special memories and enjoy the traditions that make football such an important part of family life. This year also marks a significant milestone, with th",
+      "url": "https://www.efl.com/news/2026/december/23/celebrating-family--football-and-festive-traditions-across-the-efl/",
+      "publishedAt": "2026-12-23T12:00:00Z",
       "time": "LATEST",
       "source": "EFL"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "summary": "Italian feels side deserved spot-kick against Liverpool Tottenham without a penalty in league for 19 months Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties. The Spurs head coach continues to lament his side not being awarded a spot-kick at Liverpool on Saturday when Destiny Udogie was clipped by Bradley Barcola with the score at 1-1. Liverpool went on to win 2-1 . Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "publishedAt": "2026-12-22T22:30:15Z",
+      "title": "Arsenal latest: Hincapie signs new five-year contract",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-23T12:00:00Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Luton, Leicester, Blackpool & Wycombe progress as Jersey Mike's Trophy last 16 set",
-      "summary": "Holders Luton Town, Leicester City, Wycombe Wanderers and Blackpool all secured their places in the last 16 of the Jersey Mike's Trophy on Tuesday night. Luton five-star in defence of their trophy Luton enjoyed a thoroughly convincing evening in defence of their trophy, with five different players on the scoresheet in a 5-1 win. Hakeem Odoffin, Devante Cole, Callum Marshall, Jake Richards and Jamie Donley all found the net, and the Hatters now welcome Stevenage in the next round. Wycombe command",
-      "url": "https://www.efl.com/news/2026/december/22/luton--leicester--blackpool---wycombe-progress-as-jersey-mike-s-trophy-last-16-set/",
-      "publishedAt": "2026-12-22T22:29:02Z",
+      "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+      "summary": "Wednesday’s reports claim that Roma are willing to make Donyell Malen the highest-paid player at...",
+      "url": "https://football-italia.net/malen-could-become-romas-highest-paid-player/",
+      "publishedAt": "2026-12-23T11:56:02Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+      "summary": "Lazio beat Inter 2-1 to claim the Supercoppa Italiana trophy on Tuesday evening, but the...",
+      "url": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup/",
+      "publishedAt": "2026-12-23T11:29:08Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T11:26:55Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Barton to remain in prison for Christmas as bail application refused",
+      "summary": "Former footballer Joey Barton will remain in prison for Christmas after a bail application was refused.",
+      "url": "https://www.skysports.com/football/news/11095/13627051/joey-barton-former-footballer-to-remain-in-prison-over-christmas-as-bail-application-refused",
+      "publishedAt": "2026-12-23T11:20:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PSG want to tie down Warren Zaire-Emery to new contract to ward off Premier League interest",
+      "summary": "Paris Saint-Germain are looking to tie Warren Zaire-Emery (20) down to a new contract in order to ward off interest from the Premier League, Fabrizio Romano understands. Since the arrival…",
+      "url": "https://www.getfootballnewsfrance.com/2026/psg-want-to-tie-down-warren-zaire-emery-to-new-contract-to-ward-off-premier-league-interest/",
+      "publishedAt": "2026-12-23T11:16:22Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T11:14:22Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A",
+      "summary": "Lazio claimed victory over Inter to win the Supercoppa Italiana in San Siro on Tuesday...",
+      "url": "https://football-italia.net/lazio-win-supercoppa-gattuso-trend-to-reverse/",
+      "publishedAt": "2026-12-23T11:04:25Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Basar Onal one of three forwards who could leave Lille",
+      "summary": "Basar Onal (22), who only joined Lille OSC in the summer for a fee just north of €12m, could leave the club during the January transfer window, as per a…",
+      "url": "https://www.getfootballnewsfrance.com/2026/basar-onal-one-of-three-forwards-who-could-leave-lille/",
+      "publishedAt": "2026-12-23T11:03:01Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "EFL Statement: Burnley FC",
+      "summary": "On 18 December 2026, the Independent Club Financial Review Panel (CFRP) upheld the decision to place Burnley Football Club under a player registration embargo. The Independent Club Financial Reporting Unit (CFRU) imposed the embargo on 3 November because Velocity Capital (UK) Holdings Limited had not filed its annual accounts on time. EFL Regulations requires Clubs to file their own accounts and those of any group company with Companies House by the relevant deadline. Burnley subsequently challe",
+      "url": "https://www.efl.com/news/2026/december/23/efl-statement--burnley-fc/",
+      "publishedAt": "2026-12-23T10:58:01Z",
       "time": "LATEST",
       "source": "EFL"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-      "summary": "Inter 1-2 Lazio (Spence 76; Isaksen 29, 56) Djed Spence scores late on to set up tense finish The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Mandas’ string ⁠of stunning saves at ⁠San ​Siro. Inter won the domestic double last season, with Lazio qualifying for the Supercoppa as Coppa Italia ⁠runners-up after losing to Inter in the final in May. The Supercoppa reverted to a one-off m",
-      "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
-      "publishedAt": "2026-12-22T22:27:36Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
-      "summary": "Gustav Isaksen insists Lazio play with joy and “don’t set objectives” after his double won...",
-      "url": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win/",
-      "publishedAt": "2026-12-22T22:22:54Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
-      "summary": "Gennaro Gattuso is truly relishing his Supercoppa Italiana success at Lazio after beating Inter. ‘God...",
-      "url": "https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach/",
-      "publishedAt": "2026-12-22T22:21:07Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
-      "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:29:19Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Sunderland want Amad return - Wednesday's gossip",
-      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:18:22Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "summary": "Barry closes in on first senior managerial role Gary O’Neil was sacked after 4-0 loss by Brighton Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premier League season. Talks are understood to be ongoing between Ipswich, Barry and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role. Should all parties reach agreement Barry will replac",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "publishedAt": "2026-12-22T20:58:10Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T20:19:51Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly a",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "publishedAt": "2026-12-22T19:00:11Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PL Predictions: How will your team fare on Boxing Day?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "url": "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-      "publishedAt": "2026-12-22T19:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Ipswich latest: England assistant Barry frontrunner to take over",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-22T18:33:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Marseille interested in Manchester United’s Harry Amass",
-      "summary": "Olympique de Marseille are interested in Manchester United defender Harry Amass (19), according to a report from Sky Sports. The defender, handed his debut by Ruben Amorim, has struggled for…",
-      "url": "https://www.getfootballnewsfrance.com/2026/marseille-interested-in-manchester-uniteds-harry-amass/",
-      "publishedAt": "2026-12-22T17:40:53Z",
+      "title": "Three German clubs in for Monaco’s Mika Biereth",
+      "summary": "Three German clubs are in for AS Monaco forward Mika Biereth (23), as per a report from Sky Sports Germany. The Dane has struggled for minutes so far this season.…",
+      "url": "https://www.getfootballnewsfrance.com/2026/three-german-clubs-in-for-monacos-mika-biereth/",
+      "publishedAt": "2026-12-23T10:46:51Z",
       "time": "LATEST",
       "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "PROFILE | OGC Nice already fearing Junior Mandza exit?",
-      "summary": "In December, I asked Olivier Pantaloni a couple of questions about Xavier Mandza, who, following a difficult night against Paris Saint-Germain in late November, had dropped out of OGC Nice’s…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-ogc-nice-already-fearing-junior-mandza-exit/",
-      "publishedAt": "2026-12-22T17:13:03Z",
+      "title": "Auxerre will entertain offers for Kévin Danois in January",
+      "summary": "AJ Auxerre will entertain offers for Kévin Danois (22) in January, as per a report from L’Équipe, however, only if the offer is too good to refuse. Danois has been…",
+      "url": "https://www.getfootballnewsfrance.com/2026/auxerre-will-entertain-offers-for-kevin-danois-in-january/",
+      "publishedAt": "2026-12-23T10:36:21Z",
       "time": "LATEST",
       "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-22T17:00:00Z",
+      "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
+      "summary": "Lazio beat Inter to claim the Supercoppa Italiana thanks to a Gustav Isaksen brace in...",
+      "url": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa/",
+      "publishedAt": "2026-12-23T10:18:31Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:14:32Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham FC now resembles one of those trademark feigned runs towards the back post before a sudden change of direction, after the striker, who has produced some of the best off-the-ball movement th",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "publishedAt": "2026-12-23T10:00:31Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Celtic's Trusty attracting MLS interest - gossip",
+      "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T09:08:01Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Sky Bet Championship: Boxing Day stat pack",
+      "summary": "The festive period is here, and there's a whole host of EFL action to look forward to! Below, Opta have put together a pre-match festive stat pack ahead of all the Boxing Day fixtures in the Sky Bet Championship... null null Bolton Wanderers v Burnley Bolton have lost their last three league games against Burnley, last having a longer run between 1954 and 1956 (four). Burnley have won their last two league visits to Bolton, in 2013-14 and 2015-16. They’ve never won three away in a row against th",
+      "url": "https://www.efl.com/news/2026/december/23/sky-bet-championship--boxing-day-stat-pack/",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Sky Bet League One: Boxing Day stat pack",
+      "summary": "The festive period is here, and there's a whole host of EFL action to look forward to! Below, Opta have put together a pre-match festive stat pack ahead of all the Boxing Day fixtures in Sky Bet League One... null null Bradford City v Stockport County Bradford City won both of their meetings in League one with Stockport County last season, though the Bantams haven’t won three in succession in this fixture since March 1982. Stockport County have failed to score in either of their last two away le",
+      "url": "https://www.efl.com/news/2026/december/23/sky-bet-league-one--boxing-day-stat-pack/",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "OPINION | Bayern Munich end 2026 with questions to answer and reasons for optimism",
+      "summary": "The end of 2026 has been far from ideal for Bayern Munich. Having suffered consecutive defeats in the UEFA Champions League against Lille and Slavia Prague, and surrendered their position…",
+      "url": "https://www.getfootballnewsgermany.com/2026/bayern-munich-end-2026-bundesliga-kane-diaz-olise/",
+      "publishedAt": "2026-12-23T08:11:49Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
+      "summary": "Atlético Madrid beat Celta 2-0 at Balaídos to end a four-game winless run and close 2026 third in LaLiga. The win came days before Diego Simeone's 15th anniversary in charge, with his renewal still unsettled. The post Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved",
+      "publishedAt": "2026-12-23T07:18:28Z",
+      "time": "LATEST",
+      "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab), football’s rule-making body, authorised trials of video refereeing technology. It allowed officials to assess “clear errors in match-changing situations” across four areas: goals, penalties, red cards and c",
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "publishedAt": "2026-12-23T06:00:25Z",
+      "time": "LATEST",
+      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -232,16 +282,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Carabao Cup Semi-Final schedule and TV selections",
-      "summary": "The schedule for the Semi-Finals of the Carabao Cup has been decided. All ties will be broadcast across Sky Sports in the UK, with two legs selected for free-to-air coverage on ITV. The winner of each tie will progress to the final, which will take place at Wembley on Sunday, 21 March 2027. See the full schedule below... Semi-Final First Leg Fixture Date Kick-Off Broadcast Everton v Manchester City Tuesday 12 January 8pm Sky Sports and ITV Liverpool v Crystal Palace Wednesday 13 January 8pm Sky ",
-      "url": "https://www.efl.com/news/2026/december/22/carabao-cup-semi-final-schedule-and-tv-selections/",
-      "publishedAt": "2026-12-22T15:59:00Z",
-      "time": "LATEST",
-      "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Official | Eintracht Frankfurt part company with sporting director Timmo Hardung",
       "summary": "Eintracht Frankfurt have parted company with sporting director Timmo Hardung after five and a half years. New Board Member for Sport Joti Chatzialexiou is reportedly looking to recruit former colleague Michael Bischof from Nürnberg to serve underneath him.",
       "url": "https://www.getfootballnewsgermany.com/2026/timmo-hardung-frankfurt-out/",
@@ -252,42 +292,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Monaco line-up potential replacement for Manchester United target Folarin Balogun",
-      "summary": "There could be movement in AS Monaco’s forward line during the January transfer window. There could be two departures and potentially one arrival, as per a report from L’Équipe. Folarin…",
-      "url": "https://www.getfootballnewsfrance.com/2026/monaco-line-up-potential-replacement-for-manchester-united-target-folarin-balogun/",
-      "publishedAt": "2026-12-22T15:31:27Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Official | German FA hits Borussia Dortmund’s Waldemar Anton with three-match ban",
       "summary": "The DFB has handed Borussia Dortmund defensive linchpin Waldemar Anton a three-match Bundesliga suspension just days after the German international extended his contract with the club.",
       "url": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-3-match-suspension/",
       "publishedAt": "2026-12-22T15:12:00Z",
       "time": "LATEST",
       "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Hoffenheim striker Max Moerstedt set for loan to 2. Bundesliga leaders",
-      "summary": "Hertha BSC are reportedly closing in on a loan deal for underutilized Hoffenheim striker Max Moerstedt,",
-      "url": "https://www.getfootballnewsgermany.com/2026/max-moerstedt-hertha-loan/",
-      "publishedAt": "2026-12-22T14:59:27Z",
-      "time": "LATEST",
-      "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Futures: Academy graduates explore new opportunities on Florida tour",
-      "summary": "Twenty-two academy graduates from across the EFL and the Premier League recently travelled to Florida for a 12-day tour designed to provide new opportunities both on and off the pitch. Taking place between 26 November and 7 December, the trip formed part of the Futures programme, a joint initiative between the EFL, Premier League and League Football Education (LFE), which supports young players as they explore the next steps in their careers. Representing 15 EFL Clubs and seven from the Premier ",
-      "url": "https://www.efl.com/news/2026/december/22/futures--academy-graduates-explore-new-opportunities-on-florida-tour/",
-      "publishedAt": "2026-12-22T14:56:54Z",
-      "time": "LATEST",
-      "source": "EFL"
     },
     {
       "mark": "NEWS",
@@ -308,6 +318,16 @@
       "publishedAt": "2026-12-22T13:53:14Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Boavista FC - B-SAD Live - Primeira Liga: Football Scores & Highlights - 25/10/2021 - TNT Sports",
+      "summary": "Boavista FC - B-SAD Live - Primeira Liga: Football Scores & Highlights - 25/10/2021 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVQxdjFObWdVWlJUWldYVGVYX0QxOGRDWWpFbFdPcl9lMzFqNmhEUGdkYU9kZTRsOHF4aVU1LXc4WmNoV2huWF9zMUM1SktxMkJYcmhtMDF3dDZyclF0dmFsMURtQkRXTDBWdHJFbE5OTzA4a0l3d2pINEczdDE3d0U2WFIyaHRqTkZRa05ncE5UUTBGd0F6N1dFdXU?oc=5",
+      "publishedAt": "2026-12-22T12:43:48Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -342,12 +362,32 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Rio Ave vs Benfica Prediction, Betting Tips, Lineups & Odds | 21 Dec 2026 - Sportsgambler",
+      "summary": "Rio Ave vs Benfica Prediction, Betting Tips, Lineups & Odds | 21 Dec 2026 Sportsgambler",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3FJTmIzMFlNVFJCbUxHSHJ3eGdEZ0tkd2VHYVduWWo5MU5OOTI4QWhOOFZGZFhmRWtzeHl2VncyaS1zTW0zUUNTRFRDaUFFT3VXcW82ZU9xb1RvbzZreUJBZHQ0QXZfRVVfQVdnWUJtTWowQnhUdnRIWnVwQlQ0WkJVbmtPZzhiSHc3YklTQ0I0bVlvYTYwTnNJZl9xQWVMSXBkTkVMTVZoQQ?oc=5",
+      "publishedAt": "2026-12-21T23:44:18Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Man City appeal hearing concludes with outcome expected in January",
       "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T21:09:37Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Benfica Beat Rio Ave 5-2 in Seven-Goal Liga Portugal Match - Football.com",
+      "summary": "Benfica Beat Rio Ave 5-2 in Seven-Goal Liga Portugal Match Football.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fbkdlWjd0eFJnNERVOHRhSVNha1NvVGlRUVo3eVJlckdZeEY2LXBINFFtYjdjc2pNY0szU3VKYXRnSU9WRW1pRk03SGt0RU52?oc=5",
+      "publishedAt": "2026-12-21T20:52:27Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -372,6 +412,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T14:14:15Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "I block critics on social media - Kerkez",
       "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
@@ -392,6 +442,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Rio Ave vs Benfica Preview: Away Win Tip and Prediction - Football.com",
+      "summary": "Rio Ave vs Benfica Preview: Away Win Tip and Prediction Football.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UcG5zcjRrLV82YkFXZWJIYkxnTDY3Mlc0MVpZR1YtQ01DVWdMREE3WExRUGk3Znh6UjVSLVZfakpEZWtMdkVGX2I5YzNxTDZ6?oc=5",
+      "publishedAt": "2026-12-21T01:48:44Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Ipswich sack manager O'Neil after just six months",
       "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
@@ -402,30 +462,10 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T21:30:14Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Ure and Vargas set up Sevilla’s 4-0 win over Racing as Scuri scores on LaLiga debut",
       "summary": "Robbie Ure and Rubén Vargas gave Sevilla a 2-0 half-time lead before substitutes Giorgi Kochorashvili and academy winger Marc Scuri completed the win over Racing Santander. Both Luis García Plaza's recall of Ure and his late substitutions paid off. The post Ure and Vargas set up Sevilla’s 4-0 win over Racing as Scuri scores on LaLiga debut appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/20/vargas-and-ure-put-sevilla-on-course-for-4-0-win-over-racing-santander",
       "publishedAt": "2026-12-20T07:17:51Z",
-      "time": "LATEST",
-      "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "summary": "Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid were also handed away trips to lower-division hosts. The post Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16 appeared first on Football España .",
-      "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
-      "publishedAt": "2026-12-19T09:38:36Z",
       "time": "LATEST",
       "source": "Football España"
     },
@@ -670,7 +710,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
         "homeScore": 3,
         "status": "FINAL",
-        "gameState": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/vgk-vs-ana/2026/12/22/2026020600"
       },
       {
@@ -688,7 +728,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
         "homeScore": 2,
         "status": "FINAL",
-        "gameState": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/sjs-vs-sea/2026/12/22/2026020599"
       }
     ],
@@ -1284,7 +1324,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-23T05:45:59Z",
+    "updatedAt": "2026-12-23T12:45:37Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1349,7 +1389,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-23T05:46:05Z"
+    "newsUpdatedAt": "2026-12-23T12:45:42Z"
   },
   "leagues": {
     "champions": {
@@ -1737,6 +1777,30 @@
           "https://crests.football-data.org/343.png"
         ],
         [
+          "WHU",
+          "West Ham",
+          null,
+          "NOR",
+          "Norwich",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/563.png",
+          "https://crests.football-data.org/68.png"
+        ],
+        [
+          "PNE",
+          "Preston NE",
+          null,
+          "DER",
+          "Derby County",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1081.png",
+          "https://crests.football-data.org/342.png"
+        ],
+        [
           "QPR",
           "QPR",
           null,
@@ -1773,28 +1837,28 @@
           "https://crests.football-data.org/384.png"
         ],
         [
-          "WHU",
-          "West Ham",
+          "LIN",
+          "Lincoln City",
           null,
-          "NOR",
-          "Norwich",
+          "WBA",
+          "West Brom",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/68.png"
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
         ],
         [
-          "PNE",
-          "Preston NE",
+          "WOL",
+          "Wolverhampton",
           null,
-          "DER",
-          "Derby County",
+          "SWA",
+          "Swansea",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1081.png",
-          "https://crests.football-data.org/342.png"
+          "https://crests.football-data.org/76.png",
+          "https://crests.football-data.org/72.png"
         ],
         [
           "CHA",
@@ -1831,30 +1895,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/59.png",
           "https://crests.football-data.org/332.png"
-        ],
-        [
-          "LIN",
-          "Lincoln City",
-          null,
-          "WBA",
-          "West Brom",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
-        ],
-        [
-          "WOL",
-          "Wolverhampton",
-          null,
-          "SWA",
-          "Swansea",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/76.png",
-          "https://crests.football-data.org/72.png"
         ]
       ],
       "recentResults": [],
@@ -3444,7 +3484,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-23T05:46:05Z",
+  "newsUpdatedAt": "2026-12-23T12:45:42Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3526,7 +3566,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-23T05:46:07Z"
+    "updatedAt": "2026-12-23T12:45:46Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3559,11 +3599,11 @@
         "timestamp": "2026-12-23T01:00:00",
         "venue": "WWE Performance Center",
         "city": "Orlando, Florida",
-        "status": "",
+        "status": "FT",
         "summary": "WWE NXT North American Title Match Jackson Drake (c) defeats Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) defeats Mason Rook WWE NXT Women's Title Match Kendal Grey (c) defeats Thea Hail",
-        "image": "",
+        "image": "https://r2.thesportsdb.com/images/media/event/thumb/uaercm1798008585.jpg",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=MdEVPybQJt0"
       }
     ],
     "champions": [
@@ -3664,8 +3704,8 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-23T05:46:07Z",
-    "updatedAt": "2026-12-23T05:46:07Z",
+    "championsUpdatedAt": "2026-12-23T12:45:46Z",
+    "updatedAt": "2026-12-23T12:45:46Z",
     "news": [
       {
         "mark": "WWE",
@@ -3674,7 +3714,7 @@
         "summary": "Cody Rhodes and Zilla Fatu are set to team. The first episode of WWE NXT on The CW in the year 2027 is scheduled for January 5th. During the 12/22 broadcast, NXT General Manager Robert Stone made the announcement that on the 1/5 show, John Cena Classic Men's Champion Zilla Fatu will team with Cody…",
         "url": "https://www.fightful.com/wrestling-news/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027",
         "publishedAt": "2026-12-23T04:16:30Z",
-        "time": "1 HR AGO",
+        "time": "8 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3684,7 +3724,7 @@
         "summary": "A Last Man Standing match is on the bill. The December 29th episode of WWE NXT on The CW is the final slate of NXT programming for the weekly show in 2026. The broadcast will see the conclusion of the 2026 NXT Year End Awards. One of the matches on the show is an NXT…",
         "url": "https://www.fightful.com/wrestling-news/last-man-standing-match-nxt-tag-title-bout-kelani-jordan-appearance-year-end-awards-more-set-for-12-29-wwe-nxt",
         "publishedAt": "2026-12-23T03:44:54Z",
-        "time": "2 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3694,18 +3734,8 @@
         "summary": "New details on the future of the WWE Hall of Fame. WrestleVotes on Fightful Select reports, \"Moving the WWE Hall of Fame to SummerSlam weekend may not resolve the scheduling and logistical challenges associated with the ceremony, particularly with SummerSlam now spanning two nights.\" Full details are available for subscribers. WWE has yet to announce…",
         "url": "https://www.fightful.com/wrestling-news/details-on-the-future-of-the-wwe-hall-of-fame",
         "publishedAt": "2026-12-23T02:42:25Z",
-        "time": "3 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Vanity Project Set For WWE NXT Tag Team Title Match",
-        "summary": "A technicality proved to be the deciding factor in Vanity Project's quest for an NXT Tag Team Championship rematch.",
-        "url": "https://www.wrestlinginc.com/2354950/vanity-project-set-wwe-nxt-tag-team-title-match/",
-        "publishedAt": "2026-12-23T02:39:07Z",
-        "time": "3 HRS AGO",
-        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3714,18 +3744,8 @@
         "summary": "Clint Eastwood has passed away. At the age of 96, actor and filmmaker Clint Eastwood passed away at his home in Carmel, California. A family spokesperson confirmed his passing. Eastwood had been in the acting/directing space for seven decades. He has connections to the pro wrestling world as well. Eastwood was parodied in WWE's WrestleMania…",
         "url": "https://www.fightful.com/wrestling-news/clint-eastwood-passes-away-at-96",
         "publishedAt": "2026-12-23T02:37:10Z",
-        "time": "3 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Kendal Grey Outlasts Thea Hail To Retain WWE NXT Women's Title",
-        "summary": "Kendal Grey defeated Thea Hail to retain the NXT Women's Championship in the main event of \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354949/kendal-grey-outlasts-thea-hail-retain-wwe-nxt-womens-title/",
-        "publishedAt": "2026-12-23T02:29:17Z",
-        "time": "3 HRS AGO",
-        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3734,7 +3754,7 @@
         "summary": "Details on WWE Raw error. WrestleVotes on Fightful Select reports, \"A number of WWE personnel within the production truck and in Stamford were said to be “extremely pissed off” over the production error in 946's WWE Raw segment. The backstage segment involving Adam Pearce, 946, and The Bloodline was never intended to be seen by…",
         "url": "https://www.fightful.com/wrestling-news/internal-reaction-to-wwe-raw-error",
         "publishedAt": "2026-12-23T02:25:14Z",
-        "time": "3 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3744,88 +3764,8 @@
         "summary": "Details on WWE's interest in Leon Slater and Xia Brookside WrestleVotes on Fightful Select reports, \"Leon Slater and Xia Brookside are both garnering significant interest from WWE, with some within the company under the impression that the two could be headed to Orlando in the near future.\" Full details are available for subscribers. Both of…",
         "url": "https://www.fightful.com/wrestling-news/leon-slater-and-xia-brookside-garnering-wwe-interest",
         "publishedAt": "2026-12-23T02:19:32Z",
-        "time": "3 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Charlotte Flair Says Sami Zayn & Kevin Owens Remind Her Of 'Forever' WWE Rivalry",
-        "summary": "After watching Sami Zayn and Kevin Owens' recent clashing, Charlotte Flair says it reminded her of this star, who she calls her \"forever\" WWE rival.",
-        "url": "https://www.wrestlinginc.com/2351437/charlotte-flair-sami-zayn-kevin-owens-forever-wwe-rivalry-becky-lynch/",
-        "publishedAt": "2026-12-23T02:00:00Z",
-        "time": "3 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Grayson Waller Retains WWE NXT Title Over Mason Rook Once Again",
-        "summary": "Mason Rook's second chance at winning the NXT Championship from Grayson Waller proved unsuccessful on this week's \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again/",
-        "publishedAt": "2026-12-23T01:54:32Z",
-        "time": "3 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Jackson Drake Gets Assist In Defending WWE NXT NA Title",
-        "summary": "Jackson Drake had help retaining the North American Championship during \"WWE NXT.\"",
-        "url": "https://www.wrestlinginc.com/2354937/jackson-drake-gets-assist-myka-lockwood-defending-wwe-nxt-na-title/",
-        "publishedAt": "2026-12-23T01:41:54Z",
-        "time": "4 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer Speculates On Leon Slater's Future Ahead Of Reported TNA Exit",
-        "summary": "Dave Meltzer speculates on Leon Slater's future ahead of a reported his reported TNA exit, with Meltzer saying WWE, and maybe AEW, are the likely landing spots",
-        "url": "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit/",
-        "publishedAt": "2026-12-22T22:54:36Z",
-        "time": "6 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE NXT Results 12/22/26 W/ Live Updates: Vanity Project Use Loophole, Title Matches, More",
-        "summary": "This is Wrestling Inc.'s live blog for \"WWE NXT\" on December 22, 2026, with a rematch for the NXT Championship between titleholder Grayson Waller & Mason Rook!",
-        "url": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
-        "publishedAt": "2026-12-22T22:00:00Z",
-        "time": "7 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer Assesses Start Times Of WWE WrestleMania 43 & AEW Revolution 2027",
-        "summary": "Dave Meltzer assesses the start times for WrestleMania 43 and AEW Revolution 2027 as the shows prepare to potentially go head to head on April 10",
-        "url": "https://www.wrestlinginc.com/2354756/wwe-wrestlemania-43-aew-revolution-2027-dave-meltzer-assesses-start-times/",
-        "publishedAt": "2026-12-22T21:44:56Z",
-        "time": "8 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Announces Fight Or Ride Standalone Roblox Game With Orange Comet",
-        "summary": "WWE announces the launch of \"WWE Fight or Ride,\" a new standalone video game they developed with Orange Comet that is available only on Roblox",
-        "url": "https://www.wrestlinginc.com/2354627/wwe-roblox-orange-comet-fight-ride-standalone-game-announces/",
-        "publishedAt": "2026-12-22T20:35:52Z",
-        "time": "9 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "JBL Would Move WWE WrestleMania To Avoid AEW Revolution, Then Counter With AAA Show",
-        "summary": "Though he has doubts about AEW's chances of success, JBL believes WWE should move WrestleMania to avoid going head-to-head against Revolution in April.",
-        "url": "https://www.wrestlinginc.com/2354558/wwe-wrestlemania-43-aew-revolution-2027-aaa-jbl-would-move-avoid-counter/",
-        "publishedAt": "2026-12-22T20:03:48Z",
-        "time": "9 HRS AGO",
-        "source": "Wrestling Inc"
       }
     ],
     "newsSource": "Fightful · Wrestling Inc · last 24 hours"
