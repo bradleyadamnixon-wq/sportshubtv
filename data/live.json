@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-24T11:00:26Z",
-  "tablesUpdatedAt": "2026-12-24T11:00:26Z",
+  "updatedAt": "2026-12-24T17:40:11Z",
+  "tablesUpdatedAt": "2026-12-24T17:40:11Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -12,92 +12,222 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
-      "summary": "La Gazzetta dello Sport reports that Jamie Gittens’ agents are expected to meet Roma over...",
-      "url": "https://football-italia.net/roma-meet-chelsea-winger-gittens-agents/",
-      "publishedAt": "2026-12-24T10:50:12Z",
+      "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+      "summary": "According to Gazzetta, Napoli and Inter are the frontrunners for Monza star Gustavo Varela, but...",
+      "url": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
+      "publishedAt": "2026-12-24T17:00:00Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "The 100 best footballers of 2026: put your questions to our football team",
-      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agr",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "publishedAt": "2026-12-24T10:37:56Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Norwich to appoint Tomasson as interim head coach",
-      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T10:36:58Z",
+      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "summary": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T16:49:14Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Transfer Centre LIVE! Liverpool lead Chelsea in race to sign Camara",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-24T10:30:00Z",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T16:25:39Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-      "summary": "",
-      "url": "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-      "publishedAt": "2026-12-24T10:30:00Z",
+      "title": "PROFILE | Ngal’ayel Mukau left with big shoes to fill at Lille",
+      "summary": "The departure of Ayyoub Bouaddi left a big hole in the centre of Lille’s midfield coming into this campaign. Last season the club were blessed with being able to rely…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-ngalayel-mukau-left-with-big-shoes-to-fill-at-lille/",
+      "publishedAt": "2026-12-24T16:10:00Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "De Bruyne already begins new chapter away from Napoli",
-      "summary": "Kevin De Bruyne will spend Christmas in Limburg, a Dutch province near Eindhoven, and a...",
-      "url": "https://football-italia.net/de-bruyne-new-chapter-away-from-napoli/",
-      "publishedAt": "2026-12-24T10:30:00Z",
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in Septemb",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "publishedAt": "2026-12-24T16:00:27Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Atalanta set asking price for Juventus target Bernasconi",
+      "summary": "La Gazzetta dello Sport reports that Atalanta’s asking price for Juventus target Lorenzo Bernasconi is...",
+      "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
+      "publishedAt": "2026-12-24T16:00:00Z",
       "time": "LATEST",
       "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "'Right place for me' - winger Gassama extends Rangers stay",
-      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T10:04:16Z",
+      "title": "‘It’s a showcase to join a top team’ – Jacobo Ortega on perception of Strasbourg",
+      "summary": "Having joined RC Strasbourg-Alsace from Real Madrid Castilla for a fee of €10m six months ago, Jacobo Ortega (20) has had a mixed start to his time in Alsace. Having…",
+      "url": "https://www.getfootballnewsfrance.com/2026/its-a-showcase-to-join-a-top-team-jacobo-ortega-on-perception-of-strasbourg/",
+      "publishedAt": "2026-12-24T15:56:35Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T15:38:55Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive. Here’s a look at five for the Premier League in 2026. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-      "publishedAt": "2026-12-24T10:00:07Z",
+      "title": "Mancini’s Italy assistant Bonucci offered Lecce job",
+      "summary": "La Gazzetta dello Sport reports that Leonardo Bonucci, one of Roberto Mancini’s assistants, has been...",
+      "url": "https://football-italia.net/mancinis-italy-assistant-bonucci-offered-lecce/",
+      "publishedAt": "2026-12-24T15:38:07Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The big Boxing Day Scottish Premiership questions",
+      "summary": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T15:35:15Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-24T15:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Liverpool have approached Monaco over signing Lamine Camara",
+      "summary": "Liverpool FC are reported to have made initial contact with AS Monaco with a view to exploring a potential transfer for Lamine Camara (22), according to reports from journalist Fabrizio…",
+      "url": "https://www.getfootballnewsfrance.com/2026/liverpool-have-approached-monaco-over-signing-lamine-camara/",
+      "publishedAt": "2026-12-24T15:25:35Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Toulouse’s Guillaume Restes takes big steps in 2026",
+      "summary": "It is often said that in football, a single decision can sometimes be enough to change the course of a career. When he looks back on his own, Guillaume Restes…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-toulouses-guillaume-restes-takes-big-steps-in-2026/",
+      "publishedAt": "2026-12-24T15:24:55Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "publishedAt": "2026-12-24T15:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Tassotti warns Milan’s next signing about competition with Tomori",
+      "summary": "Former Milan defender Mauro Tassotti feels it will be hard for the Rossoneri to replace...",
+      "url": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori/",
+      "publishedAt": "2026-12-24T15:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+      "summary": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
+      "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "publishedAt": "2026-12-24T13:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bundesliga January 2027 Transfer Primers | VfL Borussia Mönchengladbach",
+      "summary": "Get German Football News' January 2027 Transfer Primer series rolls on with a look at Borussia Mönchengladbach.",
+      "url": "https://www.getfootballnewsgermany.com/2026/borussia-monchengladbach-transfers-2027/",
+      "publishedAt": "2026-12-24T12:57:56Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-24T12:20:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two y",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "publishedAt": "2026-12-24T12:17:26Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title. So why does it all feel so underwhelming? Now that the Pep Guardiola and Jürgen Klopp eras in the",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "publishedAt": "2026-12-24T10:00:03Z",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson t",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "publishedAt": "2026-12-24T12:05:55Z",
       "time": "LATEST",
       "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those ",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "publishedAt": "2026-12-24T12:00:26Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "EFL Statement: Fleetwood Town",
+      "summary": "The Independent Club Financial Review Panel (CFRP) has upheld the application of a one window fee restriction and a £2,000 fine on Fleetwood Town Football Club. The fee restriction, originally applied by the Club Financial Reporting Unit (CFRU), will remain in place until the end of the January 2027 transfer window. Under EFL Regulation 52.6, a fee restriction applies automatically if payments are overdue by a total of 30 days or more in the same reporting year, which runs from July to June. The",
+      "url": "https://www.efl.com/news/2026/december/24/efl-statement--fleetwood-town/",
+      "publishedAt": "2026-12-24T11:36:17Z",
+      "time": "LATEST",
+      "source": "EFL"
     },
     {
       "mark": "NEWS",
@@ -112,92 +242,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Everton latest: Moyes looking for transfer boost",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Scot Prem latest: Gassama signs new long-term Rangers deal",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Milan ready to send first offer for Tiago Gabriel",
-      "summary": "La Gazzetta dello Sport reports that Milan are ready to send an opening €20m offer...",
-      "url": "https://football-italia.net/milan-ready-send-first-offer-for-tiago-gabriel/",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fiorentina and Real Madrid weigh up early end to Mastantuono loan",
-      "summary": "Multiple sources claim that Fiorentina and Real Madrid are considering ending Franco Mastantuono’s loan mid-season...",
-      "url": "https://football-italia.net/fiorentina-real-madrid-end-mastantuono-loan/",
-      "publishedAt": "2026-12-24T09:30:31Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Joaquín Panichelli nearing welcome return for Strasbourg",
-      "summary": "It has been a disastrous start to the season for RC Strasbourg Alsace. The club, who have won just four of their first 14 games of the season, have already…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-joaquin-panichelli-nearing-welcome-return-for-strasbourg/",
-      "publishedAt": "2026-12-24T09:30:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Nazinho’s attacking influences show at AS Monaco",
-      "summary": "AS Monaco have missed out on players coming through at Cercle Brugge in the past. The Belgian club share the same owner in the form of Dmitry Rybolovlev, giving the…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-nazinhos-attacking-influences-show-at-as-monaco/",
-      "publishedAt": "2026-12-24T09:14:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Fantasy Team of the Season so far!",
       "summary": "Bayern Munich's Michael Olise has earned more Fantasy Manager points than any other player so far this season, but who else joins him in a Best XI after the first 14 rounds of fixtures?",
       "url": "https://www.bundesliga.com/en/bundesliga/news/fantasy-manager-team-of-the-season-so-far-olise-schick-nusa-39342",
       "publishedAt": "2026-12-24T09:00:00Z",
       "time": "LATEST",
       "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Serie A interest in Hibs forward Elding - gossip",
-      "summary": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move...",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T08:57:43Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Mahamadou Nagida’s form at Rennes has big clubs circling",
-      "summary": "A career builds on pivotal moments. For Mahamadou Nagida, it was less a moment but an entire year. For 2026 will forever be remembered as the one in which he…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-mahamadou-nagidas-form-at-rennes-has-big-clubs-circling/",
-      "publishedAt": "2026-12-24T08:45:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -212,42 +262,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "EFL preview: Boro going up? McClaren going down?",
-      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T08:26:09Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "publishedAt": "2026-12-24T08:00:07Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Bundesliga January 2027 Transfer Primers | FC Augsburg",
       "summary": "Get German Football News is pleased to get our \"Bundesliga January 2027 Transfer Primers Series\" rolling with a look at FC Augsburg.",
       "url": "https://www.getfootballnewsgermany.com/2026/augsburg-transfers-2027/",
       "publishedAt": "2026-12-24T07:53:56Z",
       "time": "LATEST",
       "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Is Davide Ancelotti struggling to get the most out of Hákon Arnar Haraldsson at Lille?",
-      "summary": "It was a surprise that when the summer transfer window came to a close in France, it had ended – to Lille’s great relief – without much discussion over the…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-is-davide-ancelotti-struggling-to-get-the-most-out-of-hakon-arnar-haraldsson-at-lille/",
-      "publishedAt": "2026-12-24T03:45:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -276,16 +296,6 @@
       "summary": "The Independent Club Financial Review Panel (CFRP) has upheld the application of a one window fee restriction on Oxford United Football Club. The fee restriction, originally applied by the Club Financial Reporting Unit (CFRU), will remain in place until the end of the January 2027 transfer window. Under EFL Regulation 52.6, a fee restriction applies automatically if payments are overdue by a total of 30 days or more in the same reporting year, which runs from July to June. The 30 days can come f",
       "url": "https://www.efl.com/news/2026/december/23/efl-statement--oxford-united/",
       "publishedAt": "2026-12-23T14:58:06Z",
-      "time": "LATEST",
-      "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fantasy EFL: Seven picks under 1% to consider: Gameweek 20",
-      "summary": "Fantasy EFL Double Gameweek 20 is finally here, the one we have all been waiting for! All 72 clubs across the Championship, League One, and League Two play twice between December 26 and December 29. That means 72 EFL teams and 72 fixtures, is there anything better? To help you break away from the crowd, we have scoured the data to unearth seven ultra-low-ownership assets (under 1% ownership) with the ceiling, fixtures, and underlying metrics to transform your double Gameweek. Remember, these are",
-      "url": "https://www.efl.com/news/2026/december/23/fantasy-efl--/",
-      "publishedAt": "2026-12-23T14:45:58Z",
       "time": "LATEST",
       "source": "EFL"
     },
@@ -372,20 +382,20 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football",
-      "summary": "Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
-      "url": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
-      "publishedAt": "2026-12-22T16:00:46Z",
+      "title": "Man Utd consider move for England striker Toney",
+      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T19:46:42Z",
       "time": "LATEST",
-      "source": "Get German Football News"
+      "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Official | Eintracht Frankfurt part company with sporting director Timmo Hardung",
-      "summary": "Eintracht Frankfurt have parted company with sporting director Timmo Hardung after five and a half years. New Board Member for Sport Joti Chatzialexiou is reportedly looking to recruit former colleague Michael Bischof from Nürnberg to serve underneath him.",
-      "url": "https://www.getfootballnewsgermany.com/2026/timmo-hardung-frankfurt-out/",
-      "publishedAt": "2026-12-22T15:37:46Z",
+      "title": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football",
+      "summary": "Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
+      "url": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
+      "publishedAt": "2026-12-22T16:00:46Z",
       "time": "LATEST",
       "source": "Get German Football News"
     },
@@ -422,20 +432,20 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T00:07:19Z",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T00:06:14Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T00:06:14Z",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T23:59:48Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -458,16 +468,6 @@
       "publishedAt": "2026-12-21T15:28:15Z",
       "time": "LATEST",
       "source": "Get Belgian & Dutch Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T14:14:15Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
@@ -1251,7 +1251,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-24T11:00:26Z",
+    "updatedAt": "2026-12-24T17:40:11Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1316,7 +1316,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-24T11:00:31Z"
+    "newsUpdatedAt": "2026-12-24T17:40:17Z"
   },
   "leagues": {
     "champions": {
@@ -1704,6 +1704,18 @@
           "https://crests.football-data.org/328.png"
         ],
         [
+          "BLA",
+          "Blackburn",
+          null,
+          "BIR",
+          "Birmingham",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
+        ],
+        [
           "LIN",
           "Lincoln City",
           null,
@@ -1752,16 +1764,16 @@
           "https://crests.football-data.org/404.png"
         ],
         [
-          "BLA",
-          "Blackburn",
+          "CAR",
+          "Cardiff",
           null,
-          "BIR",
-          "Birmingham",
+          "MIL",
+          "Millwall",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
+          "https://crests.football-data.org/715.png",
+          "https://crests.football-data.org/384.png"
         ],
         [
           "WHU",
@@ -1810,18 +1822,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/325.png",
           "https://crests.football-data.org/346.png"
-        ],
-        [
-          "CAR",
-          "Cardiff",
-          null,
-          "MIL",
-          "Millwall",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/715.png",
-          "https://crests.football-data.org/384.png"
         ]
       ],
       "recentResults": [],
@@ -3386,7 +3386,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-24T11:00:31Z",
+  "newsUpdatedAt": "2026-12-24T17:40:17Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3468,7 +3468,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-24T11:00:35Z"
+    "updatedAt": "2026-12-24T17:40:21Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3606,18 +3606,68 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-24T11:00:35Z",
-    "updatedAt": "2026-12-24T11:00:35Z",
+    "championsUpdatedAt": "2026-12-24T17:40:21Z",
+    "updatedAt": "2026-12-24T17:40:21Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Sol Ruca To Compete In Women's IC Title Ladder Match On 1/11 WWE Raw",
-        "summary": "Sol Ruca is looking to become a two-time WWE Women's Intercontinental Champion. On Wednesday's episode of WWE Main Event, Sol Ruca announced that she will compete in the Women's IC Title ladder match on the January 11 episode of WWE Raw. The Women's IC Title was vacated this past Monday on Raw as IYO SKY…",
-        "url": "https://www.fightful.com/wrestling-news/sol-ruca-to-compete-in-womens-ic-title-ladder-match-on-1-11-wwe-raw",
-        "publishedAt": "2026-12-24T01:53:55Z",
-        "time": "9 HRS AGO",
+        "title": "Vic Joseph Recalls Beth Phoenix Gifting Him With Edge's Royal Rumble Elbow Pads Before She Left WWE",
+        "summary": "Vic Joseph recalls receiving a huge gift from Beth Phoenix. Before leaving the commentary booth at the end of 2021, Phoenix spent months calling NXT alongside Vic Joseph and Wade Barrett. When she stepped away from the action, Beth gave Vic a very special piece of memorabilia. “When Beth Phoenix was in NXT, I said,…",
+        "url": "https://www.fightful.com/wrestling-news/vic-joseph-recalls-beth-phoenix-gifting-him-with-edges-royal-rumble-elbow-pads-before-she-left-wwe",
+        "publishedAt": "2026-12-24T17:24:42Z",
+        "time": "15 MIN AGO",
         "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Chelsea Green Says She's Been Working Through A Ruptured Tendon And Torn Ligaments In My Foot And Ankle",
+        "summary": "On Wednesday, Chelsea Green underwent successful ankle surgery. She took to Instagram on Thursday to give fans an update on how she's doing, revealing she's been working through a ruptured tendon and torn ligaments in her foot and ankle. \"In 2026 I broke my ankle, had heart surgery, became WWE Women’s Champion, broke my orbital…",
+        "url": "https://www.fightful.com/wrestling-news/chelsea-green-says-shes-been-working-through-a-ruptured-tendon-and-torn-ligaments-in-my-foot-and-ankle",
+        "publishedAt": "2026-12-24T17:19:48Z",
+        "time": "20 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE's Matt Cardona Shares Update On Wife Chelsea Green Following Surgery",
+        "summary": "Former WWE Women's Champion Chelsea Green underwent surgery on her ankle and her husband, Matt Cardona provided an update after her surgery.",
+        "url": "https://www.wrestlinginc.com/2356269/wwe-matt-cardona-chelsea-green-update-wife-surgery/",
+        "publishedAt": "2026-12-24T16:21:41Z",
+        "time": "1 HR AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Bully Ray Likes The 'PG-13 Feel' He's Getting From This WWE Raw Feud",
+        "summary": "Bully Ray believes that a current personal feud on WWE Raw has an old-school feel, praising one of the stars involved in the rivalry.",
+        "url": "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page/",
+        "publishedAt": "2026-12-24T15:30:00Z",
+        "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "AEW's Austin Creed Reacts To Former WWE Star Tyler Breeze Arriving In ROH",
+        "summary": "AEW star Austin Creed hopes to see former WWE star Tyler Breeze join the promotion following his recent appearance at an ROH taping.",
+        "url": "https://www.wrestlinginc.com/2356112/aew-wwe-roh-austin-creed-tyler-breeze-reacts-arriving/",
+        "publishedAt": "2026-12-24T15:00:00Z",
+        "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Sol Ruca Announces Herself For Women's IC Ladder Match On Upcoming WWE Raw",
+        "summary": "Former Women's Intercontinental Champion Sol Ruca has added herself to the ladder match to crown a new champion on the January 2027 episode of WWE Raw.",
+        "url": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
+        "publishedAt": "2026-12-24T14:30:00Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3626,7 +3676,7 @@
         "summary": "A new backstage report reveals that AEW has significant interest in bringing WWE's Bayley as her contract is reportedly set to expire imminently",
         "url": "https://www.wrestlinginc.com/2355956/aew-wwe-bayley-backstage-report-interest-contract-nears-expiration/",
         "publishedAt": "2026-12-23T22:05:27Z",
-        "time": "12 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3636,57 +3686,7 @@
         "summary": "TNA has announced they have re-signed International Champion AJ Francis, keeping the former WWE star in the promotion he's called home since 2024",
         "url": "https://www.wrestlinginc.com/2355803/tna-aj-francis-re-sign-international-champion/",
         "publishedAt": "2026-12-23T20:05:56Z",
-        "time": "14 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Charlotte Flair: WWE John Cena Classic Made Me Want To Return To Singles Competition",
-        "summary": "Having spent a good amount of time in a tag team, Charlotte Flair explained she recently reignited her passion for singles wrestling.",
-        "url": "https://www.wrestlinginc.com/2355617/charlotte-flair-wwe-john-cena-classic-return-singles-competition/",
-        "publishedAt": "2026-12-23T18:19:21Z",
-        "time": "16 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Bully Ray Says WWE Star Gunther Losing Matches Is Less Of A Concern Than This Prospect",
-        "summary": "Bully Ray is confused over GUNTHER's usage over the last year, but is less concerned about him losing matches than he is about this prospective problem",
-        "url": "https://www.wrestlinginc.com/2355582/wwe-bully-ray-gunther-losing-matches-concern/",
-        "publishedAt": "2026-12-23T17:59:45Z",
-        "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Raw John Cena Classic Ratings & Viewership Report",
-        "summary": "A new report reveals the ratings and the viewership for the John Cena Classic edition of Raw were disappointing, failing to rank in Netflix's global top ten",
-        "url": "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report/",
-        "publishedAt": "2026-12-23T16:30:23Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE NXT Viewership & Ratings Report: 12/15/2026",
-        "summary": "WWE NXT's average viewership and key demographic rating both grew for the post-TLC edition of the show, which aired on December 15.",
-        "url": "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026/",
-        "publishedAt": "2026-12-23T16:30:00Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer Speculates On Matt & Jeff Hardy Opting For TNA Over WWE Return",
-        "summary": "The Hardy Boyz have extended their time with TNA Wrestling, with Dave Meltzer speculating on why the Hall of Fame tag team didn't rejoin WWE.",
-        "url": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
-        "publishedAt": "2026-12-23T15:00:00Z",
-        "time": "20 HRS AGO",
+        "time": "21 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
