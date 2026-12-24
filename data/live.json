@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-24T17:40:11Z",
-  "tablesUpdatedAt": "2026-12-24T17:40:11Z",
+  "updatedAt": "2026-12-24T22:14:09Z",
+  "tablesUpdatedAt": "2026-12-24T22:14:08Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -9,6 +9,76 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Strasbourg’s struggles can be attributed to Ismaël Doukouré’s absence",
+      "summary": "At 23, Ismaël Doukouré has established himself as one of the most versatile young defensive players in Ligue 1. A regular at RC Strasbourg Alsace over several seasons, the French-Ivorian…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-strasbourgs-struggles-can-be-attributed-to-ismael-doukoures-absence/",
+      "publishedAt": "2026-12-24T20:55:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Thomas Jørgensen makes immediate impact as part of Toulouse’s Danish revolution",
+      "summary": "Thomas Jørgensen was the star signing of Toulouse FC’s transfer window. The club rarely get it wrong. Data-informed rather than data-led, their approach is commended across world football. Players who…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-thomas-jorgensen-makes-immediate-impact-as-part-of-toulouses-danish-revolution/",
+      "publishedAt": "2026-12-24T20:49:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Mahdi Camara an unflashy but reliable option for Rennes",
+      "summary": "When Rennes signed Mahdi Camara in exchange for €8m in 2025, the Martigues-born midfielder was already a known quantity in Ligue 1. After coming through at Saint-Étienne and making 115…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-mahdi-camara-an-unflashy-but-reliable-option-for-rennes/",
+      "publishedAt": "2026-12-24T20:07:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack. Dominic Calvert-Lewin, who scored twice against Fulham , is in the best form of his career. Nicola",
+      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "publishedAt": "2026-12-24T20:00:32Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T18:59:18Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest",
+      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "publishedAt": "2026-12-24T18:00:30Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Merry Christmas from Football Italia!",
+      "summary": "The Football Italia team wishes all our readers a very Merry Christmas and a wonderful...",
+      "url": "https://football-italia.net/merry-christmas-from-football-italia-2026/",
+      "publishedAt": "2026-12-24T18:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -72,16 +142,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "‘It’s a showcase to join a top team’ – Jacobo Ortega on perception of Strasbourg",
-      "summary": "Having joined RC Strasbourg-Alsace from Real Madrid Castilla for a fee of €10m six months ago, Jacobo Ortega (20) has had a mixed start to his time in Alsace. Having…",
-      "url": "https://www.getfootballnewsfrance.com/2026/its-a-showcase-to-join-a-top-team-jacobo-ortega-on-perception-of-strasbourg/",
-      "publishedAt": "2026-12-24T15:56:35Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
       "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
@@ -102,16 +162,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "The big Boxing Day Scottish Premiership questions",
-      "summary": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T15:35:15Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
       "summary": "",
       "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -122,42 +172,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liverpool have approached Monaco over signing Lamine Camara",
-      "summary": "Liverpool FC are reported to have made initial contact with AS Monaco with a view to exploring a potential transfer for Lamine Camara (22), according to reports from journalist Fabrizio…",
-      "url": "https://www.getfootballnewsfrance.com/2026/liverpool-have-approached-monaco-over-signing-lamine-camara/",
-      "publishedAt": "2026-12-24T15:25:35Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Toulouse’s Guillaume Restes takes big steps in 2026",
-      "summary": "It is often said that in football, a single decision can sometimes be enough to change the course of a career. When he looks back on his own, Guillaume Restes…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-toulouses-guillaume-restes-takes-big-steps-in-2026/",
-      "publishedAt": "2026-12-24T15:24:55Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "WATCH: 25 moments from 2026 you need to see again",
       "summary": "",
       "url": "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
       "publishedAt": "2026-12-24T15:00:00Z",
       "time": "LATEST",
       "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Tassotti warns Milan’s next signing about competition with Tomori",
-      "summary": "Former Milan defender Mauro Tassotti feels it will be hard for the Rossoneri to replace...",
-      "url": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori/",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
     },
     {
       "mark": "NEWS",
@@ -196,26 +216,6 @@
       "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two y",
       "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
       "publishedAt": "2026-12-24T12:17:26Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson t",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "publishedAt": "2026-12-24T12:05:55Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those ",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "publishedAt": "2026-12-24T12:00:26Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
@@ -1251,7 +1251,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-24T17:40:11Z",
+    "updatedAt": "2026-12-24T22:14:09Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1316,7 +1316,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-24T17:40:17Z"
+    "newsUpdatedAt": "2026-12-24T22:14:16Z"
   },
   "leagues": {
     "champions": {
@@ -1343,16 +1343,16 @@
           "https://crests.football-data.org/341.png"
         ],
         [
-          "FUL",
-          "Fulham",
+          "IPS",
+          "Ipswich Town",
           null,
-          "BHA",
-          "Brighton Hove",
+          "BRE",
+          "Brentford",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/63.png",
-          "https://crests.football-data.org/397.png"
+          "https://crests.football-data.org/349.png",
+          "https://crests.football-data.org/402.png"
         ],
         [
           "TOT",
@@ -1379,16 +1379,16 @@
           "https://crests.football-data.org/71.png"
         ],
         [
-          "IPS",
-          "Ipswich Town",
+          "FUL",
+          "Fulham",
           null,
-          "BRE",
-          "Brentford",
+          "BHA",
+          "Brighton Hove",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/349.png",
-          "https://crests.football-data.org/402.png"
+          "https://crests.football-data.org/63.png",
+          "https://crests.football-data.org/397.png"
         ],
         [
           "HUL",
@@ -1680,18 +1680,6 @@
       "emblem": "https://crests.football-data.org/ELC.png",
       "scores": [
         [
-          "SHE",
-          "Sheffield Utd",
-          null,
-          "MID",
-          "Middlesbrough",
-          null,
-          "Sat 26 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/356.png",
-          "https://crests.football-data.org/343.png"
-        ],
-        [
           "BOL",
           "Bolton",
           null,
@@ -1704,64 +1692,40 @@
           "https://crests.football-data.org/328.png"
         ],
         [
-          "BLA",
-          "Blackburn",
+          "SHE",
+          "Sheffield Utd",
           null,
-          "BIR",
-          "Birmingham",
+          "MID",
+          "Middlesbrough",
           null,
-          "Sat 26 · KO 15:00",
+          "Sat 26 · KO 12:30",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
+          "https://crests.football-data.org/356.png",
+          "https://crests.football-data.org/343.png"
         ],
         [
-          "LIN",
-          "Lincoln City",
+          "QPR",
+          "QPR",
           null,
-          "WBA",
-          "West Brom",
+          "BRI",
+          "Bristol City",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
+          "https://crests.football-data.org/69.png",
+          "https://crests.football-data.org/387.png"
         ],
         [
-          "WOL",
-          "Wolverhampton",
+          "POR",
+          "Portsmouth",
           null,
-          "SWA",
-          "Swansea",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/76.png",
-          "https://crests.football-data.org/72.png"
-        ],
-        [
-          "CHA",
-          "Charlton",
-          null,
-          "SOU",
-          "Southampton",
+          "WAT",
+          "Watford",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/348.png",
-          "https://crests.football-data.org/340.png"
-        ],
-        [
-          "STK",
-          "Stoke",
-          null,
-          "WRE",
-          "Wrexham",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/70.png",
-          "https://crests.football-data.org/404.png"
+          "https://crests.football-data.org/325.png",
+          "https://crests.football-data.org/346.png"
         ],
         [
           "CAR",
@@ -1800,28 +1764,64 @@
           "https://crests.football-data.org/342.png"
         ],
         [
-          "QPR",
-          "QPR",
+          "CHA",
+          "Charlton",
           null,
-          "BRI",
-          "Bristol City",
+          "SOU",
+          "Southampton",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/69.png",
-          "https://crests.football-data.org/387.png"
+          "https://crests.football-data.org/348.png",
+          "https://crests.football-data.org/340.png"
         ],
         [
-          "POR",
-          "Portsmouth",
+          "STK",
+          "Stoke",
           null,
-          "WAT",
-          "Watford",
+          "WRE",
+          "Wrexham",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/325.png",
-          "https://crests.football-data.org/346.png"
+          "https://crests.football-data.org/70.png",
+          "https://crests.football-data.org/404.png"
+        ],
+        [
+          "BLA",
+          "Blackburn",
+          null,
+          "BIR",
+          "Birmingham",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
+        ],
+        [
+          "LIN",
+          "Lincoln City",
+          null,
+          "WBA",
+          "West Brom",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
+        ],
+        [
+          "WOL",
+          "Wolverhampton",
+          null,
+          "SWA",
+          "Swansea",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/76.png",
+          "https://crests.football-data.org/72.png"
         ]
       ],
       "recentResults": [],
@@ -3386,7 +3386,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-24T17:40:17Z",
+  "newsUpdatedAt": "2026-12-24T22:14:16Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3468,7 +3468,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-24T17:40:21Z"
+    "updatedAt": "2026-12-24T22:14:19Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3606,9 +3606,49 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-24T17:40:21Z",
-    "updatedAt": "2026-12-24T17:40:21Z",
+    "championsUpdatedAt": "2026-12-24T22:14:19Z",
+    "updatedAt": "2026-12-24T22:14:19Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Kazuchika Okada In Final Months Of AEW Contract",
+        "summary": "Details on the future of Kazuchika Okada. Fightful Select reports, \"Kazuchika Okada’s AEW contract is in its final months. So far, we’ve not learned whether there have been any contract extension talks. AEW hopes that he remains with the company. WWE is expected to show interest if he hits a re-negotiation point or free agency.\"…",
+        "url": "https://www.fightful.com/wrestling-news/kazuchika-okada-in-final-months-of-aew-contract",
+        "publishedAt": "2026-12-24T20:53:52Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Maki Itoh Wants To Join The Death Riders, AEW Dynamite Holiday Bash Highlights, More | Fight Size",
+        "summary": "Here's your fight size update for Thursday, December 24, 2026. - Maki Itoh is calling to join the Death Riders: https://x.com/maki_itoh/status/2136104955358671096 - Here are the top highlights from AEW Dynamite: https://www.youtube.com/watch?v=sredimFGmh0&pp=ygUDYWV3 https://www.youtube.com/watch?v=Ub1AjCI9mts&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=G67M0o5eXSU&pp=ygUDYWV3 https://www.youtube.com/watch?v=53sjCiQ3KIw&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=Zt7kZbRKYjU&pp=ygUDYWV3 https://www.youtube.com/watch?v=km9OEoSRIOw&pp=ygUDYWV3 - John Cena's advice of the day: https://x.com/JohnCena/status/2136149029990060082 - Happy birthday, Pat Buck! - Happy birthday, Kyle Fletcher! -…",
+        "url": "https://www.fightful.com/wrestling-news/maki-itoh-wants-to-join-the-death-riders-aew-dynamite-holiday-bash-highlights-more-fight-size",
+        "publishedAt": "2026-12-24T18:00:00Z",
+        "time": "4 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Former WWE Star KAIRI Set To Compete In STARDOM Legend's Retirement",
+        "summary": "Ex-WWE star KAIRI returned to STARDOM to announce her in-ring comeback starting in the new year.",
+        "url": "https://www.wrestlinginc.com/2356315/former-wwe-star-kairi-set-compete-stardom-legend-retirement-natsupoi/",
+        "publishedAt": "2026-12-24T17:36:24Z",
+        "time": "4 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Natalya Reacts To Seth Rollins & CM Punk Sharing Kiss During WWE Live Event",
+        "summary": "WWE's CM Punk and Seth Rollins surprised everyone with a brief kiss after their Wrestlepalooza match. Natalya weighed in on the moment on \"Busted Open\".",
+        "url": "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event/",
+        "publishedAt": "2026-12-24T17:28:19Z",
+        "time": "4 HRS AGO",
+        "source": "Wrestling Inc"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -3616,7 +3656,7 @@
         "summary": "Vic Joseph recalls receiving a huge gift from Beth Phoenix. Before leaving the commentary booth at the end of 2021, Phoenix spent months calling NXT alongside Vic Joseph and Wade Barrett. When she stepped away from the action, Beth gave Vic a very special piece of memorabilia. “When Beth Phoenix was in NXT, I said,…",
         "url": "https://www.fightful.com/wrestling-news/vic-joseph-recalls-beth-phoenix-gifting-him-with-edges-royal-rumble-elbow-pads-before-she-left-wwe",
         "publishedAt": "2026-12-24T17:24:42Z",
-        "time": "15 MIN AGO",
+        "time": "4 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3626,8 +3666,18 @@
         "summary": "On Wednesday, Chelsea Green underwent successful ankle surgery. She took to Instagram on Thursday to give fans an update on how she's doing, revealing she's been working through a ruptured tendon and torn ligaments in her foot and ankle. \"In 2026 I broke my ankle, had heart surgery, became WWE Women’s Champion, broke my orbital…",
         "url": "https://www.fightful.com/wrestling-news/chelsea-green-says-shes-been-working-through-a-ruptured-tendon-and-torn-ligaments-in-my-foot-and-ankle",
         "publishedAt": "2026-12-24T17:19:48Z",
-        "time": "20 MIN AGO",
+        "time": "4 HRS AGO",
         "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE NXT GM Robert Stone On Whether Zilla Fatu Has Lived Up To The Hype",
+        "summary": "WWE NXT GM Robert Stone has assessed Zilla Fatu's time on the brand and discussed whether the young star has lived up to expectations.",
+        "url": "https://www.wrestlinginc.com/2356178/wwe-nxt-robert-stone-zilla-fatu-hype/",
+        "publishedAt": "2026-12-24T16:30:00Z",
+        "time": "5 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -3636,7 +3686,7 @@
         "summary": "Former WWE Women's Champion Chelsea Green underwent surgery on her ankle and her husband, Matt Cardona provided an update after her surgery.",
         "url": "https://www.wrestlinginc.com/2356269/wwe-matt-cardona-chelsea-green-update-wife-surgery/",
         "publishedAt": "2026-12-24T16:21:41Z",
-        "time": "1 HR AGO",
+        "time": "5 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3646,7 +3696,7 @@
         "summary": "Bully Ray believes that a current personal feud on WWE Raw has an old-school feel, praising one of the stars involved in the rivalry.",
         "url": "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page/",
         "publishedAt": "2026-12-24T15:30:00Z",
-        "time": "2 HRS AGO",
+        "time": "6 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3656,7 +3706,7 @@
         "summary": "AEW star Austin Creed hopes to see former WWE star Tyler Breeze join the promotion following his recent appearance at an ROH taping.",
         "url": "https://www.wrestlinginc.com/2356112/aew-wwe-roh-austin-creed-tyler-breeze-reacts-arriving/",
         "publishedAt": "2026-12-24T15:00:00Z",
-        "time": "2 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3666,27 +3716,7 @@
         "summary": "Former Women's Intercontinental Champion Sol Ruca has added herself to the ladder match to crown a new champion on the January 2027 episode of WWE Raw.",
         "url": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
         "publishedAt": "2026-12-24T14:30:00Z",
-        "time": "3 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Backstage Report On AEW Interest In Bayley As WWE Contract Nears Expiration",
-        "summary": "A new backstage report reveals that AEW has significant interest in bringing WWE's Bayley as her contract is reportedly set to expire imminently",
-        "url": "https://www.wrestlinginc.com/2355956/aew-wwe-bayley-backstage-report-interest-contract-nears-expiration/",
-        "publishedAt": "2026-12-23T22:05:27Z",
-        "time": "19 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "TNA Announces Its Re-Signed International Champion AJ Francis",
-        "summary": "TNA has announced they have re-signed International Champion AJ Francis, keeping the former WWE star in the promotion he's called home since 2024",
-        "url": "https://www.wrestlinginc.com/2355803/tna-aj-francis-re-sign-international-champion/",
-        "publishedAt": "2026-12-23T20:05:56Z",
-        "time": "21 HRS AGO",
+        "time": "7 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
