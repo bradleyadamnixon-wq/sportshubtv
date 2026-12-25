@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-25T16:50:42Z",
-  "tablesUpdatedAt": "2026-12-25T16:50:42Z",
+  "updatedAt": "2026-12-25T21:43:47Z",
+  "tablesUpdatedAt": "2026-12-25T21:43:47Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -9,6 +9,76 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
+      "summary": "Some of the biggest names in Serie A are heading into the final six months...",
+      "url": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/",
+      "publishedAt": "2026-12-25T19:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+      "summary": "With Serie A on its Christmas break, there is plenty of time for festive films...",
+      "url": "https://football-italia.net/serie-a-as-christmas-films/",
+      "publishedAt": "2026-12-25T18:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Himad Abdelli’s rediscovers his swagger at Marseille",
+      "summary": "In an ordinary world, Himad Abdelli’s dream would have briefly flashed before his eyes. At SCO Angers, the Algerian’s technical quality, confidence, ease on the ball, borderline arrogance distinguished him…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-himad-abdellis-rediscovers-his-swagger-at-marseille/",
+      "publishedAt": "2026-12-25T17:40:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bundesliga January 2027 Transfer Primers | TSG 1899 Hoffenheim",
+      "summary": "Get German Football News' \"Bundesliga January 2027 Transfer Primer\" series continues with a look at TSG 1899 Hoffenheim.",
+      "url": "https://www.getfootballnewsgermany.com/2026/hoffenheim-transfers-2027/",
+      "publishedAt": "2026-12-25T17:34:54Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Jakob Breum takes one step down but two steps forward at Saint-Étienne",
+      "summary": "Some might consider the idea of leaving a top-flight side at the end of a European campaign to join a second-tier club, one that had just missed out on promotion,…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-jakob-breum-takes-one-step-down-but-two-steps-forward-at-saint-etienne/",
+      "publishedAt": "2026-12-25T17:00:24Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest football clubs in the world. Manchester United are bottom of the top flight at Christmas . It has been a stunning decline after finishing third last season. The last 10 teams to occ",
+      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Enjoy your Panettone: The Serie A coaches still under pressure",
+      "summary": "They might have made it to Christmas, but how much further can they actually go?...",
+      "url": "https://football-italia.net/enjoy-panettone-serie-a-coaches-pressure/",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -62,16 +132,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Serie A clean sheets: Who leads the race at the Winter break?",
-      "summary": "Guglielmo Vicario has opened up a clear lead in the race for the most clean...",
-      "url": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race/",
-      "publishedAt": "2026-12-25T14:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Bundesliga January 2027 Transfer Primers | SC Paderborn 07",
       "summary": "Get German Football News' \"January 2027 Bundesliga Transfer Primer\" series continues with a look at newly promoted outfit SC Paderborn 07.",
       "url": "https://www.getfootballnewsgermany.com/2026/paderborn-2027-transfers/",
@@ -82,20 +142,10 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
-      "summary": "Donyell Malen has scored a staggering 28 goals from 33 appearances in Serie A over...",
-      "url": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year/",
-      "publishedAt": "2026-12-25T13:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
       "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUFRzQkdoV3FsSzRKZGt5eHhRUzNHbU1fdHhKZWVTaWg0OGVraUxvWlFQbXBfSTlzNDNrcDRGQXF1SUEzdFRwb1B4c0hpWU8xek5STjdyVWtmbVN3dkhLZ3JCOGE3aWRGcUdhd183QUNydzJRcGRHYlVZSmFJdFhjYWZCQldESVF4dl9oTjlKS1p4NG9tSVZGNzZ5VHdWM1hnUmpGWmU3NHZhWXVhaWV4WnpOYmVYYnFnZnU4?oc=5",
-      "publishedAt": "2026-12-25T12:19:47Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmFucGQ3SDVBZHFOWnRNSXVsRmNISUR0VkhUc1dsbXBMaTFld3o1dDRGWGktbjlEWXZsRzU2VDFVQk90X1h6WUM4d1VQZ2prUURrekwzcjhVMmtUTmRxTWhhMzV4aWNCaDJndVU3TXpsOTlubmd2LWxQTDl4Q1o0azJ1QUR2dkF0R0liVnBRTzY5aGVQU3FOeW9lMmhJY1B0WkF1RmJzanNuOHU1SHhGTzY3Z2Y?oc=5",
+      "publishedAt": "2026-12-25T13:49:42Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
@@ -132,42 +182,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "PROFILE | Irvin Cardona’s excellent start to the season leaves Saint-Étienne on course for promotion",
-      "summary": "Irvin Cardona enjoyed a significant year in 2026, re-establishing himself as one of the most influential attacking players in Ligue 2 and becoming an increasingly important figure for AS Saint-Étienne.…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-irvin-cardonas-excellent-start-to-the-season-leaves-saint-etienne-on-course-for-promotion/",
-      "publishedAt": "2026-12-25T11:20:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Rasmus Nicolaisen the everpresent in Toulouse’s revolving door",
-      "summary": "The faces alongside Rasmus Nicolaisen come and go, but the Dane remains. Before it was the likes of Logan Costa, Christian Mawissa, and Jaydee Canvot, then it was Charlie Cresswell,…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-rasmus-nicolaisen-the-everpresent-in-toulouses-revolving-door/",
-      "publishedAt": "2026-12-25T11:17:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
       "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. “In the South and East most of the holiday period will be mild during the day with a chance of slight frost and fog at night,” we wrote. Readers went to bed that night reassured. T",
       "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
       "publishedAt": "2026-12-25T11:00:51Z",
       "time": "LATEST",
       "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
-      "summary": "Lazio are sitting pretty at the top of the Serie A table on Christmas day,...",
-      "url": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio/",
-      "publishedAt": "2026-12-25T11:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
     },
     {
       "mark": "NEWS",
@@ -196,16 +216,6 @@
       "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United to second in League One in his first full-time management post since retiring as a player. The former Arsenal midfielder, who turns 36 on Boxing Day, also had a three-game spell in ",
       "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
       "publishedAt": "2026-12-25T08:00:49Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are",
-      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-      "publishedAt": "2026-12-25T08:00:48Z",
       "time": "LATEST",
       "source": "The Guardian"
     },
@@ -308,16 +318,6 @@
       "publishedAt": "2026-12-24T08:28:46Z",
       "time": "LATEST",
       "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bundesliga January 2027 Transfer Primers | FC Augsburg",
-      "summary": "Get German Football News is pleased to get our \"Bundesliga January 2027 Transfer Primers Series\" rolling with a look at FC Augsburg.",
-      "url": "https://www.getfootballnewsgermany.com/2026/augsburg-transfers-2027/",
-      "publishedAt": "2026-12-24T07:53:56Z",
-      "time": "LATEST",
-      "source": "Get German Football News"
     },
     {
       "mark": "NEWS",
@@ -1042,7 +1042,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-25T16:50:42Z",
+    "updatedAt": "2026-12-25T21:43:47Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1107,7 +1107,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-25T16:50:49Z"
+    "newsUpdatedAt": "2026-12-25T21:43:55Z"
   },
   "leagues": {
     "champions": {
@@ -1134,16 +1134,16 @@
           "https://crests.football-data.org/341.png"
         ],
         [
-          "TOT",
-          "Tottenham",
+          "FUL",
+          "Fulham",
           null,
-          "BOU",
-          "Bournemouth",
+          "BHA",
+          "Brighton Hove",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/73.png",
-          "https://crests.football-data.org/bournemouth.png"
+          "https://crests.football-data.org/63.png",
+          "https://crests.football-data.org/397.png"
         ],
         [
           "EVE",
@@ -1170,16 +1170,16 @@
           "https://crests.football-data.org/402.png"
         ],
         [
-          "FUL",
-          "Fulham",
+          "TOT",
+          "Tottenham",
           null,
-          "BHA",
-          "Brighton Hove",
+          "BOU",
+          "Bournemouth",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/63.png",
-          "https://crests.football-data.org/397.png"
+          "https://crests.football-data.org/73.png",
+          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "HUL",
@@ -1471,18 +1471,6 @@
       "emblem": "https://crests.football-data.org/ELC.png",
       "scores": [
         [
-          "BOL",
-          "Bolton",
-          null,
-          "BUR",
-          "Burnley",
-          null,
-          "Sat 26 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/60.png",
-          "https://crests.football-data.org/328.png"
-        ],
-        [
           "SHE",
           "Sheffield Utd",
           null,
@@ -1495,16 +1483,76 @@
           "https://crests.football-data.org/343.png"
         ],
         [
-          "QPR",
-          "QPR",
+          "BOL",
+          "Bolton",
           null,
-          "BRI",
-          "Bristol City",
+          "BUR",
+          "Burnley",
+          null,
+          "Sat 26 · KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/60.png",
+          "https://crests.football-data.org/328.png"
+        ],
+        [
+          "STK",
+          "Stoke",
+          null,
+          "WRE",
+          "Wrexham",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/69.png",
-          "https://crests.football-data.org/387.png"
+          "https://crests.football-data.org/70.png",
+          "https://crests.football-data.org/404.png"
+        ],
+        [
+          "BLA",
+          "Blackburn",
+          null,
+          "BIR",
+          "Birmingham",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
+        ],
+        [
+          "LIN",
+          "Lincoln City",
+          null,
+          "WBA",
+          "West Brom",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
+        ],
+        [
+          "WOL",
+          "Wolverhampton",
+          null,
+          "SWA",
+          "Swansea",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/76.png",
+          "https://crests.football-data.org/72.png"
+        ],
+        [
+          "CHA",
+          "Charlton",
+          null,
+          "SOU",
+          "Southampton",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/348.png",
+          "https://crests.football-data.org/340.png"
         ],
         [
           "POR",
@@ -1555,64 +1603,16 @@
           "https://crests.football-data.org/342.png"
         ],
         [
-          "CHA",
-          "Charlton",
+          "QPR",
+          "QPR",
           null,
-          "SOU",
-          "Southampton",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/348.png",
-          "https://crests.football-data.org/340.png"
-        ],
-        [
-          "STK",
-          "Stoke",
-          null,
-          "WRE",
-          "Wrexham",
+          "BRI",
+          "Bristol City",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/70.png",
-          "https://crests.football-data.org/404.png"
-        ],
-        [
-          "BLA",
-          "Blackburn",
-          null,
-          "BIR",
-          "Birmingham",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
-        ],
-        [
-          "LIN",
-          "Lincoln City",
-          null,
-          "WBA",
-          "West Brom",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
-        ],
-        [
-          "WOL",
-          "Wolverhampton",
-          null,
-          "SWA",
-          "Swansea",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/76.png",
-          "https://crests.football-data.org/72.png"
+          "https://crests.football-data.org/69.png",
+          "https://crests.football-data.org/387.png"
         ]
       ],
       "recentResults": [],
@@ -3177,7 +3177,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-25T16:50:49Z",
+  "newsUpdatedAt": "2026-12-25T21:43:55Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3259,7 +3259,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-25T16:50:55Z"
+    "updatedAt": "2026-12-25T21:43:59Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3397,9 +3397,19 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-25T16:50:55Z",
-    "updatedAt": "2026-12-25T16:50:55Z",
+    "championsUpdatedAt": "2026-12-25T21:43:59Z",
+    "updatedAt": "2026-12-25T21:43:59Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Oba Femi Return, John Cena To Make Special Announcement On 1/11 WWE Raw",
+        "summary": "Oba Femi and John Cena will appear. The January 11th edition of WWE Monday Night Raw on Netflix will take place at the United Center in Chicago, Illinois. WWE announced on its social and digital platforms that the Oba Femi is making his return. It’ll be Femi’s first appearance since November 2026. He has been…",
+        "url": "https://www.fightful.com/wrestling-news/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw",
+        "publishedAt": "2026-12-25T17:27:07Z",
+        "time": "4 HRS AGO",
+        "source": "Fightful"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -3407,7 +3417,7 @@
         "summary": "Viewership information and lineup for the December 25, 2026, episode of WWE SmackDown. WWE SmackDown (December 25, 2026) Venue: Capital One Arena City: Washington, DC Time: 8 pm ET (US) How To Watch: USA Network (US), Netflix (International) Lineup Very Naughty, Very Nice Street Fight: Danhausen vs. Ricky Saints Fightful will have live coverage of…",
         "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-preview-start-time-how-to-watch-location-12-25",
         "publishedAt": "2026-12-25T13:18:09Z",
-        "time": "3 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3417,7 +3427,7 @@
         "summary": "The latest update on Logan Paul. On the latest episode of IMPAULSIVE, Logan Paul shared that he and WWE's medical team have been at odds for the last six months. He added that the medical team is not clearing him to compete. “I’ve been just making sure I still got it, flowing around the ring…",
         "url": "https://www.fightful.com/wrestling-news/logan-paul-wwes-medical-team-has-been-telling-me-im-not-ready-to-return",
         "publishedAt": "2026-12-25T07:55:53Z",
-        "time": "8 HRS AGO",
+        "time": "13 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3427,7 +3437,7 @@
         "summary": "According to Paul \"Triple H\" Levesque, Vince McMahon asked him to work WWE WrestleMania 37 months before he learned about his genetic heart issue.",
         "url": "https://www.wrestlinginc.com/2352357/triple-h-late-career-health-issues-wwe-wrestlemania-37-vince-mcmahon/",
         "publishedAt": "2026-12-25T02:00:00Z",
-        "time": "14 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3437,46 +3447,6 @@
         "summary": "WWE legend Tommy Dreamer believes the 2027 Royal Rumble event would be an ideal stage for a championship match involving two of \"Raw's\" top stars.",
         "url": "https://www.wrestlinginc.com/2356473/wwe-raw-tommy-dreamer-rumble-matchliv-morgan-bayley/",
         "publishedAt": "2026-12-24T22:07:34Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Kazuchika Okada In Final Months Of AEW Contract",
-        "summary": "Details on the future of Kazuchika Okada. Fightful Select reports, \"Kazuchika Okada’s AEW contract is in its final months. So far, we’ve not learned whether there have been any contract extension talks. AEW hopes that he remains with the company. WWE is expected to show interest if he hits a re-negotiation point or free agency.\"…",
-        "url": "https://www.fightful.com/wrestling-news/kazuchika-okada-in-final-months-of-aew-contract",
-        "publishedAt": "2026-12-24T20:53:52Z",
-        "time": "19 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Maki Itoh Wants To Join The Death Riders, AEW Dynamite Holiday Bash Highlights, More | Fight Size",
-        "summary": "Here's your fight size update for Thursday, December 24, 2026. - Maki Itoh is calling to join the Death Riders: https://x.com/maki_itoh/status/2136104955358671096 - Here are the top highlights from AEW Dynamite: https://www.youtube.com/watch?v=sredimFGmh0&pp=ygUDYWV3 https://www.youtube.com/watch?v=Ub1AjCI9mts&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=G67M0o5eXSU&pp=ygUDYWV3 https://www.youtube.com/watch?v=53sjCiQ3KIw&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=Zt7kZbRKYjU&pp=ygUDYWV3 https://www.youtube.com/watch?v=km9OEoSRIOw&pp=ygUDYWV3 - John Cena's advice of the day: https://x.com/JohnCena/status/2136149029990060082 - Happy birthday, Pat Buck! - Happy birthday, Kyle Fletcher! -…",
-        "url": "https://www.fightful.com/wrestling-news/maki-itoh-wants-to-join-the-death-riders-aew-dynamite-holiday-bash-highlights-more-fight-size",
-        "publishedAt": "2026-12-24T18:00:00Z",
-        "time": "22 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Former WWE Star KAIRI Set To Compete In STARDOM Legend's Retirement",
-        "summary": "Ex-WWE star KAIRI returned to STARDOM to announce her in-ring comeback starting in the new year.",
-        "url": "https://www.wrestlinginc.com/2356315/former-wwe-star-kairi-set-compete-stardom-legend-retirement-natsupoi/",
-        "publishedAt": "2026-12-24T17:36:24Z",
-        "time": "23 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Natalya Reacts To Seth Rollins & CM Punk Sharing Kiss During WWE Live Event",
-        "summary": "WWE's CM Punk and Seth Rollins surprised everyone with a brief kiss after their Wrestlepalooza match. Natalya weighed in on the moment on \"Busted Open\".",
-        "url": "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event/",
-        "publishedAt": "2026-12-24T17:28:19Z",
         "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
