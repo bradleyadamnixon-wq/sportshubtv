@@ -1,14 +1,94 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-25T02:40:08Z",
-  "tablesUpdatedAt": "2026-12-25T02:40:08Z",
+  "updatedAt": "2026-12-25T09:32:17Z",
+  "tablesUpdatedAt": "2026-12-25T09:32:17Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bundesliga January 2027 Transfer Primers | 1. FC Union Berlin",
+      "summary": "Get German Football News' \"January 2027 Bundesliga Transfer Primer\" series rolls on with a look at relegation favorites 1. FC Union Berlin.",
+      "url": "https://www.getfootballnewsgermany.com/2026/union-berlin-2027-transfers/",
+      "publishedAt": "2026-12-25T09:08:04Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Berke Ozer was Ligue 1’s best goalkeeper last season; he deserves a Turkiye recall",
+      "summary": "There was a strong case to be made that Berke Özer was the best goalkeeper in France last season. After all, the Turkish international kept the most clean sheets in…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-berke-ozer-was-ligue-1s-best-goalkeeper-last-season-he-deserves-a-turkiye-recall/",
+      "publishedAt": "2026-12-25T08:34:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United to second in League One in his first full-time management post since retiring as a player. The former Arsenal midfielder, who turns 36 on Boxing Day, also had a three-game spell in ",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "publishedAt": "2026-12-25T08:00:49Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "publishedAt": "2026-12-25T08:00:48Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The stories that defined sport in 2026",
+      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+      "url": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Could OGC Nice’s Jonathan Clauss be a viable option for Zinédine Zidane?",
+      "summary": "Jonathan Clauss’ last appearance for the France national team came in September 2024; he hasn’t been called up at all since March 2025. In May 2026, he was one game…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-could-ogc-nices-jonathan-clauss-be-a-viable-option-for-zinedine-zidane/",
+      "publishedAt": "2026-12-25T07:49:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Denis Zakaria no longer the determining factor in Monaco’s success?",
+      "summary": "For the past couple of seasons, no player has been more important to AS Monaco than Denis Zakaria. He was the driver of performance. He played well, Monaco played well;…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-denis-zakaria-no-longer-the-determining-factor-in-monacos-success/",
+      "publishedAt": "2026-12-25T07:35:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | RC Lens’ Samson Baidoo sees stock sink in 2026",
+      "summary": "This time last year, Samson Baidoo’s stock was far, far higher. The Austrian centre-back was on the rise after slotting smoothly into Pierre Sage’s Lens side following a move from…",
+      "url": "https://www.getfootballnewsfrance.com/2026/profile-rc-lens-samson-baidoo-sees-stock-sink-in-2026/",
+      "publishedAt": "2026-12-25T07:15:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -92,16 +172,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in Septemb",
-      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
-      "publishedAt": "2026-12-24T16:00:27Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Atalanta set asking price for Juventus target Bernasconi",
       "summary": "La Gazzetta dello Sport reports that Atalanta’s asking price for Juventus target Lorenzo Bernasconi is...",
       "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
@@ -158,26 +228,6 @@
       "publishedAt": "2026-12-24T12:57:56Z",
       "time": "LATEST",
       "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-24T12:20:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two y",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "publishedAt": "2026-12-24T12:17:26Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -258,6 +308,16 @@
       "publishedAt": "2026-12-23T14:58:06Z",
       "time": "LATEST",
       "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Top Eredivisie targets for Premier League clubs in the 2027 winter transfer window",
+      "summary": "The Eredivisie is renowned for producing players who subsequently make their mark in one of Europe’s top-five leagues. Premier League clubs have previously had plenty of success with players bought…",
+      "url": "https://getfootballnewsbene.com/top-eredivisie-targets-for-premier-league-clubs-in-the-2027-winter-transfer-window/",
+      "publishedAt": "2026-12-23T14:42:14Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -352,16 +412,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football",
-      "summary": "Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
-      "url": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
-      "publishedAt": "2026-12-22T16:00:46Z",
-      "time": "LATEST",
-      "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
       "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
@@ -392,12 +442,42 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "‘You play for the points, not to entertain people’: PEC Zwolle head coach defends defensive tactics after narrow lost to PSV",
+      "summary": "As reported by VI, PEC Zwolle head coach Alex Pastoor defended how his side played away to PSV this past weekend. The struggling side travelled to Eindhoven and ended the…",
+      "url": "https://getfootballnewsbene.com/you-play-for-the-points-not-to-entertain-people-pec-zwolle-head-coach-defends-defensive-tactics-after-narrow-lost-to-psv/",
+      "publishedAt": "2026-12-21T15:36:38Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Blow for Lommel as former Hibs and Bristol City manager set to depart for New York City FC",
+      "summary": "Lommel have been dealt a blow with the news that Lee Johnson, formerly of Hibs and Bristol City, will be leaving the club at the end of 2026 to take…",
+      "url": "https://getfootballnewsbene.com/blow-for-lommel-as-former-hibs-and-bristol-city-manager-set-to-depart-for-new-york-city-fc/",
+      "publishedAt": "2026-12-21T15:28:15Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
       "summary": "Kylian Mbappé scored twice and set up Jude Bellingham as Real Madrid won 3-0 at Riazor. Thibaut Courtois kept a lively Deportivo out before the game was decided, and the win keeps Madrid second in LaLiga. The post Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
       "publishedAt": "2026-12-21T07:12:52Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Belgian FA set to take legal action as FIFA continues to avoid answers over Folarin Balogun case",
+      "summary": "FIFA were certainly naïve if they thought that the passage of time would cause the Belgian FA (KBVB) to forget about the Folarin Balogun incident at the 2026 World Cup.…",
+      "url": "https://getfootballnewsbene.com/belgian-fa-set-to-take-legal-action-as-fifa-continues-to-avoid-answers-over-folarin-balogun-case/",
+      "publishedAt": "2026-12-17T15:57:54Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -962,69 +1042,9 @@
         }
       ]
     },
-    "updatedAt": "2026-12-25T02:40:08Z",
+    "updatedAt": "2026-12-25T09:32:17Z",
     "source": "NHL.com public Web API",
     "news": [
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "A new coach? A new arena? A hamster wheel? Wyshynski gives gifts to all 32 NHL teams",
-        "summary": "It's the time of year to brighten spirits and be merry. We take the stress out of shopping for your favorite team.",
-        "url": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break",
-        "publishedAt": "2026-12-24T02:13:35Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Schaefer's 2 goals in 2 shifts for Islanders sets multiple defenseman marks",
-        "summary": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
-        "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
-        "publishedAt": "2026-12-24T02:13:29Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "U.S., Canada to wear generic jerseys at world junior championship",
-        "summary": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
-        "url": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
-        "publishedAt": "2026-12-24T02:13:29Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Rangers' Kartye agrees to four-year extension",
-        "summary": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
-        "url": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
-        "publishedAt": "2026-12-24T02:13:29Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Hiller benches Nylander after 'egregious' play, says Leafs' woes 'getting old'",
-        "summary": "Toronto coach Jim Hiller criticized the floundering Maple Leafs -- and star William Nylander -- after their latest loss Monday.",
-        "url": "https://www.espn.com/nhl/story/_/id/50852332/maple-leafs-jim-hiller-benches-william-nylander-error",
-        "publishedAt": "2026-12-24T02:13:29Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
-        "summary": "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43.",
-        "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-        "publishedAt": "2026-12-24T02:13:29Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
       {
         "mark": "NHL",
         "category": "NHL news",
@@ -1086,8 +1106,8 @@
         "source": "CBS Sports NHL"
       }
     ],
-    "newsSource": "ESPN NHL · CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-25T02:40:13Z"
+    "newsSource": "CBS Sports NHL",
+    "newsUpdatedAt": "2026-12-25T09:32:22Z"
   },
   "leagues": {
     "champions": {
@@ -1114,16 +1134,16 @@
           "https://crests.football-data.org/341.png"
         ],
         [
-          "IPS",
-          "Ipswich Town",
+          "FUL",
+          "Fulham",
           null,
-          "BRE",
-          "Brentford",
+          "BHA",
+          "Brighton Hove",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/349.png",
-          "https://crests.football-data.org/402.png"
+          "https://crests.football-data.org/63.png",
+          "https://crests.football-data.org/397.png"
         ],
         [
           "TOT",
@@ -1150,16 +1170,16 @@
           "https://crests.football-data.org/71.png"
         ],
         [
-          "FUL",
-          "Fulham",
+          "IPS",
+          "Ipswich Town",
           null,
-          "BHA",
-          "Brighton Hove",
+          "BRE",
+          "Brentford",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/63.png",
-          "https://crests.football-data.org/397.png"
+          "https://crests.football-data.org/349.png",
+          "https://crests.football-data.org/402.png"
         ],
         [
           "HUL",
@@ -1451,18 +1471,6 @@
       "emblem": "https://crests.football-data.org/ELC.png",
       "scores": [
         [
-          "BOL",
-          "Bolton",
-          null,
-          "BUR",
-          "Burnley",
-          null,
-          "Sat 26 · KO 12:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/60.png",
-          "https://crests.football-data.org/328.png"
-        ],
-        [
           "SHE",
           "Sheffield Utd",
           null,
@@ -1475,16 +1483,76 @@
           "https://crests.football-data.org/343.png"
         ],
         [
-          "WHU",
-          "West Ham",
+          "BOL",
+          "Bolton",
           null,
-          "NOR",
-          "Norwich",
+          "BUR",
+          "Burnley",
+          null,
+          "Sat 26 · KO 12:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/60.png",
+          "https://crests.football-data.org/328.png"
+        ],
+        [
+          "WOL",
+          "Wolverhampton",
+          null,
+          "SWA",
+          "Swansea",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/68.png"
+          "https://crests.football-data.org/76.png",
+          "https://crests.football-data.org/72.png"
+        ],
+        [
+          "CHA",
+          "Charlton",
+          null,
+          "SOU",
+          "Southampton",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/348.png",
+          "https://crests.football-data.org/340.png"
+        ],
+        [
+          "STK",
+          "Stoke",
+          null,
+          "WRE",
+          "Wrexham",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/70.png",
+          "https://crests.football-data.org/404.png"
+        ],
+        [
+          "BLA",
+          "Blackburn",
+          null,
+          "BIR",
+          "Birmingham",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
+        ],
+        [
+          "LIN",
+          "Lincoln City",
+          null,
+          "WBA",
+          "West Brom",
+          null,
+          "Sat 26 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
         ],
         [
           "PNE",
@@ -1535,64 +1603,16 @@
           "https://crests.football-data.org/384.png"
         ],
         [
-          "LIN",
-          "Lincoln City",
+          "WHU",
+          "West Ham",
           null,
-          "WBA",
-          "West Brom",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
-        ],
-        [
-          "WOL",
-          "Wolverhampton",
-          null,
-          "SWA",
-          "Swansea",
+          "NOR",
+          "Norwich",
           null,
           "Sat 26 · KO 15:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/76.png",
-          "https://crests.football-data.org/72.png"
-        ],
-        [
-          "CHA",
-          "Charlton",
-          null,
-          "SOU",
-          "Southampton",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/348.png",
-          "https://crests.football-data.org/340.png"
-        ],
-        [
-          "STK",
-          "Stoke",
-          null,
-          "WRE",
-          "Wrexham",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/70.png",
-          "https://crests.football-data.org/404.png"
-        ],
-        [
-          "BLA",
-          "Blackburn",
-          null,
-          "BIR",
-          "Birmingham",
-          null,
-          "Sat 26 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
+          "https://crests.football-data.org/563.png",
+          "https://crests.football-data.org/68.png"
         ]
       ],
       "recentResults": [],
@@ -2641,7 +2661,7 @@
           "W",
           "D",
           "L",
-          "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+          "https://crests.football-data.org/535.png"
         ],
         [
           "Troyes",
@@ -3157,7 +3177,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-25T02:40:13Z",
+  "newsUpdatedAt": "2026-12-25T09:32:22Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3239,7 +3259,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-25T02:40:18Z"
+    "updatedAt": "2026-12-25T09:32:27Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -3249,15 +3269,15 @@
     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
     "events": [
       {
-        "id": "2624428",
-        "title": "RAW #1753",
-        "date": "2026-12-28",
-        "time": "00:00",
-        "timestamp": "2026-12-28T00:00:00",
-        "venue": "Benchmark International Arena",
-        "city": "Tampa, Florida",
-        "status": "",
-        "summary": "Singles Match Ethan Page vs. Joe Hendry WWE World Tag Team Title Match Je'Von Evans & Penta (c) vs. The 946 (Carmelo Hayes & Cruz Montana)",
+        "id": "2646980",
+        "title": "SmackDown #1427",
+        "date": "2026-12-25",
+        "time": "20:00",
+        "timestamp": "2026-12-26T01:00:00",
+        "venue": "Capital One Arena",
+        "city": "Washington, District Of Columbia",
+        "status": "FT",
+        "summary": "Singles Match Tatum Paxley (w/Charlotte Flair) defeats Nia Jax (w/Lash Legend) WWE Women's Title Match Tiffany Stratton (c) defeats Paige Very Naughty, Very Nice Street Fight Danhausen defeats Ricky Saints 12 Man Tag Team Match Cody Rhodes, Finn Balor, Kevin Owens, The Street Profits (Angelo Dawkins & Montez Ford) & Trick Williams defeat Baron Corbin, Damian Priest, Gunther, Johnny Gargano & The War Raiders (Erik & Ivar)",
         "image": "",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
         "url": ""
@@ -3265,18 +3285,18 @@
     ],
     "results": [
       {
-        "id": "2646980",
-        "title": "SmackDown #1427",
-        "date": "2026-12-25",
-        "time": "00:00",
-        "timestamp": "2026-12-25T00:00:00",
-        "venue": "Capital One Arena",
-        "city": "Washington, District Of Columbia",
-        "status": "",
-        "summary": "Singles Match Tatum Paxley (w/Charlotte Flair) defeats Nia Jax (w/Lash Legend) WWE Women's Title Match Tiffany Stratton (c) defeats Paige Very Naughty, Very Nice Street Fight Danhausen defeats Ricky Saints 12 Man Tag Team Match Cody Rhodes, Finn Balor, Kevin Owens, The Street Profits (Angelo Dawkins & Montez Ford) & Trick Williams defeat Baron Corbin, Damian Priest, Gunther, Johnny Gargano & The War Raiders (Erik & Ivar)",
-        "image": "",
+        "id": "2653273",
+        "title": "NXT #869",
+        "date": "2026-12-22",
+        "time": "20:00",
+        "timestamp": "2026-12-23T01:00:00",
+        "venue": "WWE Performance Center",
+        "city": "Orlando, Florida",
+        "status": "FT",
+        "summary": "WWE NXT North American Title Match Jackson Drake (c) defeats Zilla Fatu Mixed Christmas Chaos Tag Team Match Lizzy Rain & Shiloh Hill vs. The Culling (Izzi Dame & Niko Vance) WWE NXT Title Match Grayson Waller (c) defeats Mason Rook WWE NXT Women's Title Match Kendal Grey (c) defeats Thea Hail",
+        "image": "https://r2.thesportsdb.com/images/media/event/thumb/uaercm1798008585.jpg",
         "leagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/ywtxyv1453504109.png",
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=MdEVPybQJt0"
       }
     ],
     "champions": [
@@ -3377,9 +3397,29 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-25T02:40:18Z",
-    "updatedAt": "2026-12-25T02:40:18Z",
+    "championsUpdatedAt": "2026-12-25T09:32:27Z",
+    "updatedAt": "2026-12-25T09:32:27Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Logan Paul: WWE's Medical Team Has Been Telling Me I'm Not Ready To Return",
+        "summary": "The latest update on Logan Paul. On the latest episode of IMPAULSIVE, Logan Paul shared that he and WWE's medical team have been at odds for the last six months. He added that the medical team is not clearing him to compete. “I’ve been just making sure I still got it, flowing around the ring…",
+        "url": "https://www.fightful.com/wrestling-news/logan-paul-wwes-medical-team-has-been-telling-me-im-not-ready-to-return",
+        "publishedAt": "2026-12-25T07:55:53Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Triple H Talks Late Career Health Issues, Was Asked To Work WWE WrestleMania 37",
+        "summary": "According to Paul \"Triple H\" Levesque, Vince McMahon asked him to work WWE WrestleMania 37 months before he learned about his genetic heart issue.",
+        "url": "https://www.wrestlinginc.com/2352357/triple-h-late-career-health-issues-wwe-wrestlemania-37-vince-mcmahon/",
+        "publishedAt": "2026-12-25T02:00:00Z",
+        "time": "7 HRS AGO",
+        "source": "Wrestling Inc"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -3387,7 +3427,7 @@
         "summary": "WWE legend Tommy Dreamer believes the 2027 Royal Rumble event would be an ideal stage for a championship match involving two of \"Raw's\" top stars.",
         "url": "https://www.wrestlinginc.com/2356473/wwe-raw-tommy-dreamer-rumble-matchliv-morgan-bayley/",
         "publishedAt": "2026-12-24T22:07:34Z",
-        "time": "4 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3397,7 +3437,7 @@
         "summary": "Details on the future of Kazuchika Okada. Fightful Select reports, \"Kazuchika Okada’s AEW contract is in its final months. So far, we’ve not learned whether there have been any contract extension talks. AEW hopes that he remains with the company. WWE is expected to show interest if he hits a re-negotiation point or free agency.\"…",
         "url": "https://www.fightful.com/wrestling-news/kazuchika-okada-in-final-months-of-aew-contract",
         "publishedAt": "2026-12-24T20:53:52Z",
-        "time": "5 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3407,7 +3447,7 @@
         "summary": "Here's your fight size update for Thursday, December 24, 2026. - Maki Itoh is calling to join the Death Riders: https://x.com/maki_itoh/status/2136104955358671096 - Here are the top highlights from AEW Dynamite: https://www.youtube.com/watch?v=sredimFGmh0&pp=ygUDYWV3 https://www.youtube.com/watch?v=Ub1AjCI9mts&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=G67M0o5eXSU&pp=ygUDYWV3 https://www.youtube.com/watch?v=53sjCiQ3KIw&pp=ygUDYWV30gcJCfMIAYcqIYzv https://www.youtube.com/watch?v=Zt7kZbRKYjU&pp=ygUDYWV3 https://www.youtube.com/watch?v=km9OEoSRIOw&pp=ygUDYWV3 - John Cena's advice of the day: https://x.com/JohnCena/status/2136149029990060082 - Happy birthday, Pat Buck! - Happy birthday, Kyle Fletcher! -…",
         "url": "https://www.fightful.com/wrestling-news/maki-itoh-wants-to-join-the-death-riders-aew-dynamite-holiday-bash-highlights-more-fight-size",
         "publishedAt": "2026-12-24T18:00:00Z",
-        "time": "8 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3417,7 +3457,7 @@
         "summary": "Ex-WWE star KAIRI returned to STARDOM to announce her in-ring comeback starting in the new year.",
         "url": "https://www.wrestlinginc.com/2356315/former-wwe-star-kairi-set-compete-stardom-legend-retirement-natsupoi/",
         "publishedAt": "2026-12-24T17:36:24Z",
-        "time": "9 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3427,7 +3467,7 @@
         "summary": "WWE's CM Punk and Seth Rollins surprised everyone with a brief kiss after their Wrestlepalooza match. Natalya weighed in on the moment on \"Busted Open\".",
         "url": "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event/",
         "publishedAt": "2026-12-24T17:28:19Z",
-        "time": "9 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3437,17 +3477,7 @@
         "summary": "Vic Joseph recalls receiving a huge gift from Beth Phoenix. Before leaving the commentary booth at the end of 2021, Phoenix spent months calling NXT alongside Vic Joseph and Wade Barrett. When she stepped away from the action, Beth gave Vic a very special piece of memorabilia. “When Beth Phoenix was in NXT, I said,…",
         "url": "https://www.fightful.com/wrestling-news/vic-joseph-recalls-beth-phoenix-gifting-him-with-edges-royal-rumble-elbow-pads-before-she-left-wwe",
         "publishedAt": "2026-12-24T17:24:42Z",
-        "time": "9 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Chelsea Green Says She's Been Working Through A Ruptured Tendon And Torn Ligaments In My Foot And Ankle",
-        "summary": "On Wednesday, Chelsea Green underwent successful ankle surgery. She took to Instagram on Thursday to give fans an update on how she's doing, revealing she's been working through a ruptured tendon and torn ligaments in her foot and ankle. \"In 2026 I broke my ankle, had heart surgery, became WWE Women’s Champion, broke my orbital…",
-        "url": "https://www.fightful.com/wrestling-news/chelsea-green-says-shes-been-working-through-a-ruptured-tendon-and-torn-ligaments-in-my-foot-and-ankle",
-        "publishedAt": "2026-12-24T17:19:48Z",
-        "time": "9 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -3457,7 +3487,7 @@
         "summary": "WWE NXT GM Robert Stone has assessed Zilla Fatu's time on the brand and discussed whether the young star has lived up to expectations.",
         "url": "https://www.wrestlinginc.com/2356178/wwe-nxt-robert-stone-zilla-fatu-hype/",
         "publishedAt": "2026-12-24T16:30:00Z",
-        "time": "10 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3467,7 +3497,7 @@
         "summary": "Former WWE Women's Champion Chelsea Green underwent surgery on her ankle and her husband, Matt Cardona provided an update after her surgery.",
         "url": "https://www.wrestlinginc.com/2356269/wwe-matt-cardona-chelsea-green-update-wife-surgery/",
         "publishedAt": "2026-12-24T16:21:41Z",
-        "time": "10 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3477,7 +3507,7 @@
         "summary": "Bully Ray believes that a current personal feud on WWE Raw has an old-school feel, praising one of the stars involved in the rivalry.",
         "url": "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page/",
         "publishedAt": "2026-12-24T15:30:00Z",
-        "time": "11 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3487,7 +3517,7 @@
         "summary": "AEW star Austin Creed hopes to see former WWE star Tyler Breeze join the promotion following his recent appearance at an ROH taping.",
         "url": "https://www.wrestlinginc.com/2356112/aew-wwe-roh-austin-creed-tyler-breeze-reacts-arriving/",
         "publishedAt": "2026-12-24T15:00:00Z",
-        "time": "11 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -3497,7 +3527,7 @@
         "summary": "Former Women's Intercontinental Champion Sol Ruca has added herself to the ladder match to crown a new champion on the January 2027 episode of WWE Raw.",
         "url": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
         "publishedAt": "2026-12-24T14:30:00Z",
-        "time": "12 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
