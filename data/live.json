@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-27T02:02:00Z",
-  "tablesUpdatedAt": "2026-12-27T02:01:59Z",
+  "updatedAt": "2026-12-27T08:41:42Z",
+  "tablesUpdatedAt": "2026-12-27T08:41:42Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -9,6 +9,96 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Chiakha ready for move amid links to Celtic - gossip",
+      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T08:40:07Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
+      "summary": "La Gazzetta dello Sport Inter, Gigio temptation Donnarumma is not at ease: the Nerazzurri and...",
+      "url": "https://football-italia.net/todays-papers-yildiz-psg-roma-juve-man-united/",
+      "publishedAt": "2026-12-27T08:31:53Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-27T08:26:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+      "summary": "⚽ Latest news and interviews ahead of the action ⚽ Get in touch | Premier League table | Top scorers Here’s the Premier League table following the Boxing Day action. And the Golden Boot, too. Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+      "publishedAt": "2026-12-27T08:19:53Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
+      "summary": "Barcelona's year-end review shows Lamine Yamal scored 30 goals and made 22 assists in 2026 while winning LaLiga, the Spanish Super Cup and the World Cup. He is now working to recover from a hamstring injury in time for the 2 January derby at Espanyol. The post Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid appeared first on Football España .",
+      "url": "https://www.football-espana.net/2026/12/27/lamine-yamals-2026-30-goals-22-assists-and-three-trophies-before-espanyol-return-bid",
+      "publishedAt": "2026-12-27T07:18:20Z",
+      "time": "LATEST",
+      "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+      "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "publishedAt": "2026-12-27T07:10:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+      "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "publishedAt": "2026-12-27T07:06:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+      "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "publishedAt": "2026-12-27T07:05:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T06:21:42Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -32,42 +122,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:41:23Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "'You have to think to change something' - Maresca on Donnarumma error",
-      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:02:03Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
       "summary": "Newcastle United manager Matthias Jaissle reacts to his side's 2-1 defeat to Manchester City at St James' Park in the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T22:44:28Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Man City latest: Donnarumma deserves more respect, says Redknapp",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-26T22:42:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -88,36 +148,6 @@
       "publishedAt": "2026-12-26T22:30:00Z",
       "time": "LATEST",
       "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "publishedAt": "2026-12-26T22:24:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "publishedAt": "2026-12-26T22:15:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
-      "url": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "publishedAt": "2026-12-26T22:15:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
     },
     {
       "mark": "NEWS",
@@ -158,16 +188,6 @@
       "publishedAt": "2026-12-26T19:44:08Z",
       "time": "LATEST",
       "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-      "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since April 2009. There was heavy controversy over Egan’s goal, scored when Joe Gomez was off the field. The referee, Darren England, had followed this season’s new injury stoppage rule that ",
-      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-      "publishedAt": "2026-12-26T19:41:09Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -272,16 +292,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Why the 2027 Serie A winter transfer window opens earlier than usual",
-      "summary": "The Serie A winter transfer window will open earlier than usual this season, with clubs...",
-      "url": "https://football-italia.net/why-the-2027-serie-a-winter-transfer-window/",
-      "publishedAt": "2026-12-26T15:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Feyenoord announce Pascal Jansen as new boss with 18-month contract",
       "summary": "In something of a festive announcement, Pascal Jansen has been declared the new Feyenoord boss.",
       "url": "https://getfootballnewsbene.com/feyenoord-announce-pascal-jansen-as-new-boss-with-18-month-contract/",
@@ -302,10 +312,10 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liga Portugal Bwin results 2011/12: all fixtures and scores - www.footballtransfers.com",
-      "summary": "Liga Portugal Bwin results 2011/12: all fixtures and scores www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVc2aEllUzVKNWsyNTczMGFDZDhOUnRhektkV3NYN1NoQ1FJaDJPNnlyUkxyeUw5NFhNZTRZMDJaM1Rrdk5pSW05bmNNTzNtYnNkM3ZfUHFQMXV4QVlQZFNoQldVRXRRNU9QS3R4dXdEeGFQQ0FRYV84Nm1SblphT1lYUXMwOTN2VW9vSjZsclFfVDAwZXQ5cWkxWVlEb0k?oc=5",
-      "publishedAt": "2026-12-26T11:00:03Z",
+      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
+      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1JUR29Sem9fcXc1cWZJZk1NQ1FZaE5KYmt3bFRlN3lPVmtQelJQWEdTLUxleG5QMFMtcFo2WS13OFRXVWZXZTBoUk1BWkdIckVibWdnUW9QUW9sb1ppeC05Y1VTR1pia3psNjNacEVhS3FmbHp2Wl82dkREUjluY3hob3FxSnRPUGt4SGh5d1ZKNEprTmxkT241Q0pmWFU3V2FJOEtiRHkwUlhILXI0?oc=5",
+      "publishedAt": "2026-12-26T09:26:04Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
@@ -372,16 +382,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
-      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa3Iwb2V0eTdEX2EzR2FHUHM4aVNmMUxSMDRqa25OWDBvaFdaRUlrektHSE5YNlNZZnRSTmplNUlYbi0wSW5OQS1Ta193NjlDNUhBWGNwMEJBa1FHZ0pIeHY3X1ZIamRZWjI4NE5RbFBJa1M4anJjd2hENWdvXzQ0UUVhaE9wTm82Qk1MaEdjMWNWRkdaLVdIME1VXzdtanh6QmsxTlJYRE8yZ3JW?oc=5",
-      "publishedAt": "2026-12-25T13:42:56Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Estoril Praia - FC Alverca Live - Primeira Liga: Football Scores & Highlights - 30/12/2026 - TNT Sports",
       "summary": "Estoril Praia - FC Alverca Live - Primeira Liga: Football Scores & Highlights - 30/12/2026 TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGxkUDFsQTRNbFo3cEl6T1J6d2ZHdWk4RlVGLUhYSEFrQS15cUE4ZkZOcFM3Z3NRTXc2YkhSU2ZzSEtGcm9EVVFrbWw3UzMtLUxhQmNDcHFCU3FlZlJ2Q1lMYno4ZU05bVdQRllGOW9iZVZWdGZiQ0VnaXdCNmltdGpGMTk0a180M3A2RW9yMmZaUXhuZVo3ZUpfRlVLZC1kdGk2VnpTWFRueGVB?oc=5",
@@ -412,6 +412,16 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Casa Pia AC - FC Famalicão Live - Primeira Liga: Football Scores & Highlights - 29/12/2026 - TNT Sports",
+      "summary": "Casa Pia AC - FC Famalicão Live - Primeira Liga: Football Scores & Highlights - 29/12/2026 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN29qU2RxaHQ0SjlIRDE0cDNNcVJBT2x0bnd3VHpuZGNuX3VwczRUeXM3QndrRUtucnUyV2VMbmIxUFduOGpaWDBZT182X2lzcG05WnVTY3BFMU9FS2xjUWZ1VlNBZWhPOUplVUlhY2FsMWJGWjloVFNRU0lsTWJJN1pwc0JKbUt1Mk9rX0pyZi14MWFkak1QWFctOGQzQ3lwc2lDVkpEb2ZQbGRG?oc=5",
+      "publishedAt": "2026-12-25T08:25:25Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Barcelona extend Marc Bernal’s contract to 2031 during Flick’s longest winning run",
       "summary": "Barcelona have agreed to keep La Masia midfielder Marc Bernal until 30 June 2031, two years beyond his previous deal. The move secures a 19-year-old who returned from a serious knee injury, while Deco continues renewal talks with Brian Fariñas and Gerard Martín. The post Barcelona extend Marc Bernal’s contract to 2031 during Flick’s longest winning run appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/24/barcelona-extend-marc-bernals-contract-to-2031-during-flicks-longest-winning-run",
@@ -428,16 +438,6 @@
       "publishedAt": "2026-12-23T14:42:14Z",
       "time": "LATEST",
       "source": "Get Belgian & Dutch Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
-      "summary": "Atlético Madrid beat Celta 2-0 at Balaídos to end a four-game winless run and close 2026 third in LaLiga. The win came days before Diego Simeone's 15th anniversary in charge, with his renewal still unsettled. The post Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved appeared first on Football España .",
-      "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved",
-      "publishedAt": "2026-12-23T07:18:28Z",
-      "time": "LATEST",
-      "source": "Football España"
     },
     {
       "mark": "NEWS",
@@ -518,7 +518,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
         "homeScore": 4,
         "status": "FINAL",
-        "gameState": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/tbl-vs-fla/2026/12/26/2026020601"
       },
       {
@@ -529,14 +529,14 @@
         "awayFull": "Islanders",
         "awayAbbrev": "NYI",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "awayScore": 1,
+        "awayScore": 2,
         "home": "Bruins",
         "homeFull": "Bruins",
         "homeAbbrev": "BOS",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P3 · 20:00",
-        "gameState": "LIVE",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/nyi-vs-bos/2026/12/26/2026020602"
       },
       {
@@ -552,9 +552,9 @@
         "homeFull": "Sabres",
         "homeAbbrev": "BUF",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P3 · 15:01",
-        "gameState": "LIVE",
+        "homeScore": 5,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/njd-vs-buf/2026/12/26/2026020603"
       },
       {
@@ -565,14 +565,14 @@
         "awayFull": "Maple Leafs",
         "awayAbbrev": "TOR",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "awayScore": 1,
+        "awayScore": 2,
         "home": "Canadiens",
         "homeFull": "Canadiens",
         "homeAbbrev": "MTL",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "homeScore": 2,
-        "status": "LIVE · P2 · 14:37",
-        "gameState": "LIVE",
+        "homeScore": 3,
+        "status": "FINAL / OT",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/tor-vs-mtl/2026/12/26/2026020604"
       },
       {
@@ -588,9 +588,9 @@
         "homeFull": "Hurricanes",
         "homeAbbrev": "CAR",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "homeScore": 3,
-        "status": "LIVE · P3 · 16:24",
-        "gameState": "LIVE",
+        "homeScore": 8,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/pit-vs-car/2026/12/26/2026020606"
       },
       {
@@ -601,14 +601,14 @@
         "awayFull": "Red Wings",
         "awayAbbrev": "DET",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "awayScore": 0,
+        "awayScore": 1,
         "home": "Predators",
         "homeFull": "Predators",
         "homeAbbrev": "NSH",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "homeScore": 0,
-        "status": "LIVE · P3 · 17:08",
-        "gameState": "LIVE",
+        "homeScore": 3,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/det-vs-nsh/2026/12/26/2026020607"
       },
       {
@@ -619,14 +619,14 @@
         "awayFull": "Jets",
         "awayAbbrev": "WPG",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "awayScore": 2,
+        "awayScore": 3,
         "home": "Wild",
         "homeFull": "Wild",
         "homeAbbrev": "MIN",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "homeScore": 2,
-        "status": "LIVE · P2 · 07:39",
-        "gameState": "LIVE",
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/wpg-vs-min/2026/12/26/2026020608"
       },
       {
@@ -637,14 +637,14 @@
         "awayFull": "Blue Jackets",
         "awayAbbrev": "CBJ",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "awayScore": 3,
+        "awayScore": 4,
         "home": "Capitals",
         "homeFull": "Capitals",
         "homeAbbrev": "WSH",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "homeScore": 1,
-        "status": "LIVE · P2 · 20:00",
-        "gameState": "LIVE",
+        "homeScore": 6,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/cbj-vs-wsh/2026/12/26/2026020605"
       },
       {
@@ -655,14 +655,14 @@
         "awayFull": "Canucks",
         "awayAbbrev": "VAN",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "awayScore": null,
+        "awayScore": 1,
         "home": "Flames",
         "homeFull": "Flames",
         "homeAbbrev": "CGY",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "homeScore": null,
-        "status": "Sun · 03:00",
-        "gameState": "FUT",
+        "homeScore": 2,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/van-vs-cgy/2026/12/26/2026020609"
       },
       {
@@ -673,14 +673,14 @@
         "awayFull": "Mammoth",
         "awayAbbrev": "UTA",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "awayScore": null,
+        "awayScore": 0,
         "home": "Kings",
         "homeFull": "Kings",
         "homeAbbrev": "LAK",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "homeScore": null,
-        "status": "Sun · 03:00",
-        "gameState": "FUT",
+        "homeScore": 4,
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/uta-vs-lak/2026/12/26/2026020610"
       },
       {
@@ -691,14 +691,14 @@
         "awayFull": "Golden Knights",
         "awayAbbrev": "VGK",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "awayScore": null,
+        "awayScore": 3,
         "home": "Sharks",
         "homeFull": "Sharks",
         "homeAbbrev": "SJS",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "homeScore": null,
-        "status": "Sun · 03:00",
-        "gameState": "FUT",
+        "homeScore": 4,
+        "status": "FINAL / SO",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/vgk-vs-sjs/2026/12/26/2026020611"
       },
       {
@@ -844,7 +844,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
         "homeScore": 4,
         "status": "FINAL",
-        "gameState": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/tbl-vs-fla/2026/12/26/2026020601"
       }
     ],
@@ -858,12 +858,12 @@
           "divisionName": "Metropolitan",
           "divisionRank": 1,
           "conferenceRank": 1,
-          "gamesPlayed": 36,
-          "wins": 27,
+          "gamesPlayed": 37,
+          "wins": 28,
           "losses": 6,
           "otLosses": 3,
-          "points": 57,
-          "streakCode": "L",
+          "points": 59,
+          "streakCode": "W",
           "streakCount": 1
         },
         {
@@ -874,13 +874,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 2,
           "conferenceRank": 2,
-          "gamesPlayed": 38,
+          "gamesPlayed": 39,
           "wins": 27,
-          "losses": 11,
+          "losses": 12,
           "otLosses": 0,
           "points": 54,
           "streakCode": "L",
-          "streakCount": 2
+          "streakCount": 3
         },
         {
           "name": "Ottawa Senators",
@@ -915,35 +915,35 @@
           "streakCount": 1
         },
         {
+          "name": "Montréal Canadiens",
+          "abbrev": "MTL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+          "divisionAbbrev": "A",
+          "divisionName": "Atlantic",
+          "divisionRank": 3,
+          "conferenceRank": 5,
+          "gamesPlayed": 39,
+          "wins": 19,
+          "losses": 12,
+          "otLosses": 8,
+          "points": 46,
+          "streakCode": "W",
+          "streakCount": 1
+        },
+        {
           "name": "Tampa Bay Lightning",
           "abbrev": "TBL",
           "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
           "divisionAbbrev": "A",
           "divisionName": "Atlantic",
-          "divisionRank": 3,
-          "conferenceRank": 5,
+          "divisionRank": 4,
+          "conferenceRank": 6,
           "gamesPlayed": 38,
           "wins": 20,
           "losses": 13,
           "otLosses": 5,
           "points": 45,
           "streakCode": "L",
-          "streakCount": 1
-        },
-        {
-          "name": "Montréal Canadiens",
-          "abbrev": "MTL",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-          "divisionAbbrev": "A",
-          "divisionName": "Atlantic",
-          "divisionRank": 4,
-          "conferenceRank": 6,
-          "gamesPlayed": 38,
-          "wins": 18,
-          "losses": 12,
-          "otLosses": 8,
-          "points": 44,
-          "streakCode": "OT",
           "streakCount": 1
         },
         {
@@ -954,13 +954,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 5,
           "conferenceRank": 7,
-          "gamesPlayed": 37,
-          "wins": 19,
+          "gamesPlayed": 38,
+          "wins": 20,
           "losses": 13,
           "otLosses": 5,
-          "points": 43,
+          "points": 45,
           "streakCode": "W",
-          "streakCount": 6
+          "streakCount": 7
         },
         {
           "name": "New York Islanders",
@@ -970,13 +970,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 3,
           "conferenceRank": 8,
-          "gamesPlayed": 37,
+          "gamesPlayed": 38,
           "wins": 18,
-          "losses": 12,
+          "losses": 13,
           "otLosses": 7,
           "points": 43,
-          "streakCode": "W",
-          "streakCount": 3
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "New York Rangers",
@@ -1002,13 +1002,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 6,
           "conferenceRank": 10,
-          "gamesPlayed": 37,
-          "wins": 19,
+          "gamesPlayed": 38,
+          "wins": 20,
           "losses": 17,
           "otLosses": 1,
-          "points": 39,
-          "streakCode": "L",
-          "streakCount": 4
+          "points": 41,
+          "streakCode": "W",
+          "streakCount": 1
         },
         {
           "name": "Washington Capitals",
@@ -1018,13 +1018,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 5,
           "conferenceRank": 11,
-          "gamesPlayed": 34,
-          "wins": 19,
+          "gamesPlayed": 35,
+          "wins": 20,
           "losses": 15,
           "otLosses": 0,
-          "points": 38,
+          "points": 40,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Columbus Blue Jackets",
@@ -1034,13 +1034,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 6,
           "conferenceRank": 12,
-          "gamesPlayed": 36,
+          "gamesPlayed": 37,
           "wins": 18,
-          "losses": 17,
+          "losses": 18,
           "otLosses": 1,
           "points": 37,
-          "streakCode": "W",
-          "streakCount": 4
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "Philadelphia Flyers",
@@ -1066,13 +1066,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 7,
           "conferenceRank": 14,
-          "gamesPlayed": 37,
+          "gamesPlayed": 38,
           "wins": 14,
-          "losses": 18,
+          "losses": 19,
           "otLosses": 5,
           "points": 33,
-          "streakCode": "W",
-          "streakCount": 2
+          "streakCode": "L",
+          "streakCount": 1
         },
         {
           "name": "Pittsburgh Penguins",
@@ -1082,13 +1082,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 8,
           "conferenceRank": 15,
-          "gamesPlayed": 37,
+          "gamesPlayed": 38,
           "wins": 15,
-          "losses": 19,
+          "losses": 20,
           "otLosses": 3,
           "points": 33,
           "streakCode": "L",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Toronto Maple Leafs",
@@ -1098,13 +1098,13 @@
           "divisionName": "Atlantic",
           "divisionRank": 8,
           "conferenceRank": 16,
-          "gamesPlayed": 39,
+          "gamesPlayed": 40,
           "wins": 12,
           "losses": 21,
-          "otLosses": 6,
-          "points": 30,
-          "streakCode": "L",
-          "streakCount": 4
+          "otLosses": 7,
+          "points": 31,
+          "streakCode": "OT",
+          "streakCount": 1
         }
       ],
       "west": [
@@ -1132,12 +1132,28 @@
           "divisionName": "Central",
           "divisionRank": 1,
           "conferenceRank": 2,
-          "gamesPlayed": 39,
+          "gamesPlayed": 40,
           "wins": 24,
-          "losses": 8,
+          "losses": 9,
           "otLosses": 7,
           "points": 55,
           "streakCode": "L",
+          "streakCount": 2
+        },
+        {
+          "name": "Vegas Golden Knights",
+          "abbrev": "VGK",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+          "divisionAbbrev": "P",
+          "divisionName": "Pacific",
+          "divisionRank": 2,
+          "conferenceRank": 3,
+          "gamesPlayed": 39,
+          "wins": 20,
+          "losses": 9,
+          "otLosses": 10,
+          "points": 50,
+          "streakCode": "OT",
           "streakCount": 1
         },
         {
@@ -1147,7 +1163,7 @@
           "divisionAbbrev": "C",
           "divisionName": "Central",
           "divisionRank": 2,
-          "conferenceRank": 3,
+          "conferenceRank": 4,
           "gamesPlayed": 36,
           "wins": 22,
           "losses": 9,
@@ -1157,19 +1173,19 @@
           "streakCount": 1
         },
         {
-          "name": "Vegas Golden Knights",
-          "abbrev": "VGK",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-          "divisionAbbrev": "P",
-          "divisionName": "Pacific",
-          "divisionRank": 2,
-          "conferenceRank": 4,
+          "name": "Nashville Predators",
+          "abbrev": "NSH",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 3,
+          "conferenceRank": 5,
           "gamesPlayed": 38,
           "wins": 20,
-          "losses": 9,
-          "otLosses": 9,
-          "points": 49,
-          "streakCode": "L",
+          "losses": 10,
+          "otLosses": 8,
+          "points": 48,
+          "streakCode": "W",
           "streakCount": 1
         },
         {
@@ -1178,8 +1194,8 @@
           "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
           "divisionAbbrev": "C",
           "divisionName": "Central",
-          "divisionRank": 3,
-          "conferenceRank": 5,
+          "divisionRank": 4,
+          "conferenceRank": 6,
           "gamesPlayed": 36,
           "wins": 22,
           "losses": 12,
@@ -1187,22 +1203,6 @@
           "points": 46,
           "streakCode": "W",
           "streakCount": 2
-        },
-        {
-          "name": "Nashville Predators",
-          "abbrev": "NSH",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-          "divisionAbbrev": "C",
-          "divisionName": "Central",
-          "divisionRank": 4,
-          "conferenceRank": 6,
-          "gamesPlayed": 37,
-          "wins": 19,
-          "losses": 10,
-          "otLosses": 8,
-          "points": 46,
-          "streakCode": "OT",
-          "streakCount": 1
         },
         {
           "name": "St. Louis Blues",
@@ -1221,36 +1221,36 @@
           "streakCount": 4
         },
         {
-          "name": "Utah Mammoth",
-          "abbrev": "UTA",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-          "divisionAbbrev": "C",
-          "divisionName": "Central",
-          "divisionRank": 6,
-          "conferenceRank": 8,
-          "gamesPlayed": 39,
-          "wins": 20,
-          "losses": 14,
-          "otLosses": 5,
-          "points": 45,
-          "streakCode": "L",
-          "streakCount": 1
-        },
-        {
           "name": "Winnipeg Jets",
           "abbrev": "WPG",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
           "divisionAbbrev": "C",
           "divisionName": "Central",
-          "divisionRank": 7,
-          "conferenceRank": 9,
-          "gamesPlayed": 39,
-          "wins": 19,
+          "divisionRank": 6,
+          "conferenceRank": 8,
+          "gamesPlayed": 40,
+          "wins": 20,
           "losses": 15,
           "otLosses": 5,
-          "points": 43,
+          "points": 45,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
+        },
+        {
+          "name": "Utah Mammoth",
+          "abbrev": "UTA",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+          "divisionAbbrev": "C",
+          "divisionName": "Central",
+          "divisionRank": 7,
+          "conferenceRank": 9,
+          "gamesPlayed": 40,
+          "wins": 20,
+          "losses": 15,
+          "otLosses": 5,
+          "points": 45,
+          "streakCode": "L",
+          "streakCount": 2
         },
         {
           "name": "San Jose Sharks",
@@ -1260,13 +1260,13 @@
           "divisionName": "Pacific",
           "divisionRank": 3,
           "conferenceRank": 10,
-          "gamesPlayed": 40,
-          "wins": 19,
+          "gamesPlayed": 41,
+          "wins": 20,
           "losses": 18,
           "otLosses": 3,
-          "points": 41,
+          "points": 43,
           "streakCode": "W",
-          "streakCount": 5
+          "streakCount": 6
         },
         {
           "name": "Anaheim Ducks",
@@ -1308,13 +1308,13 @@
           "divisionName": "Pacific",
           "divisionRank": 6,
           "conferenceRank": 13,
-          "gamesPlayed": 35,
-          "wins": 15,
+          "gamesPlayed": 36,
+          "wins": 16,
           "losses": 17,
           "otLosses": 3,
-          "points": 33,
+          "points": 35,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Calgary Flames",
@@ -1324,13 +1324,13 @@
           "divisionName": "Pacific",
           "divisionRank": 7,
           "conferenceRank": 14,
-          "gamesPlayed": 38,
-          "wins": 14,
+          "gamesPlayed": 39,
+          "wins": 15,
           "losses": 20,
           "otLosses": 4,
-          "points": 32,
-          "streakCode": "L",
-          "streakCount": 2
+          "points": 34,
+          "streakCode": "W",
+          "streakCount": 1
         },
         {
           "name": "Chicago Blackhawks",
@@ -1356,17 +1356,17 @@
           "divisionName": "Pacific",
           "divisionRank": 8,
           "conferenceRank": 16,
-          "gamesPlayed": 39,
+          "gamesPlayed": 40,
           "wins": 8,
-          "losses": 29,
+          "losses": 30,
           "otLosses": 2,
           "points": 18,
-          "streakCode": "W",
+          "streakCode": "L",
           "streakCount": 1
         }
       ]
     },
-    "updatedAt": "2026-12-27T02:02:00Z",
+    "updatedAt": "2026-12-27T08:41:42Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1431,7 +1431,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-27T02:02:05Z"
+    "newsUpdatedAt": "2026-12-27T08:41:47Z"
   },
   "leagues": {
     "champions": {
@@ -1520,6 +1520,18 @@
           "https://crests.football-data.org/397.png"
         ],
         [
+          "TOT",
+          "Tottenham",
+          1,
+          "BOU",
+          "Bournemouth",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/73.png",
+          "https://crests.football-data.org/bournemouth.png"
+        ],
+        [
           "EVE",
           "Everton",
           0,
@@ -1542,18 +1554,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/349.png",
           "https://crests.football-data.org/402.png"
-        ],
-        [
-          "TOT",
-          "Tottenham",
-          1,
-          "BOU",
-          "Bournemouth",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/73.png",
-          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "AVL",
@@ -1808,6 +1808,18 @@
           "https://crests.football-data.org/59.png"
         ],
         [
+          "SWA",
+          "Swansea",
+          null,
+          "QPR",
+          "QPR",
+          null,
+          "Tue 29 · KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/69.png"
+        ],
+        [
           "WBA",
           "West Brom",
           null,
@@ -1842,18 +1854,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/328.png",
           "https://crests.football-data.org/1126.png"
-        ],
-        [
-          "SWA",
-          "Swansea",
-          null,
-          "QPR",
-          "QPR",
-          null,
-          "Tue 29 · KO 19:45",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/69.png"
         ],
         [
           "WAT",
@@ -1942,6 +1942,18 @@
       ],
       "recentResults": [
         [
+          "WHU",
+          "West Ham",
+          1,
+          "NOR",
+          "Norwich",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/563.png",
+          "https://crests.football-data.org/68.png"
+        ],
+        [
           "PNE",
           "Preston NE",
           1,
@@ -1990,16 +2002,16 @@
           "https://crests.football-data.org/384.png"
         ],
         [
-          "WHU",
-          "West Ham",
-          1,
-          "NOR",
-          "Norwich",
-          1,
+          "LIN",
+          "Lincoln City",
+          0,
+          "WBA",
+          "West Brom",
+          0,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/68.png"
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
         ],
         [
           "WOL",
@@ -2048,18 +2060,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/59.png",
           "https://crests.football-data.org/332.png"
-        ],
-        [
-          "LIN",
-          "Lincoln City",
-          0,
-          "WBA",
-          "West Brom",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
         ],
         [
           "BOL",
@@ -3240,7 +3240,7 @@
           "",
           "W",
           "D",
-          "https://crests.football-data.org/535.png"
+          "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
         ],
         [
           "Troyes",
@@ -3986,7 +3986,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-27T02:02:05Z",
+  "newsUpdatedAt": "2026-12-27T08:41:47Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4068,7 +4068,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-27T02:02:09Z"
+    "updatedAt": "2026-12-27T08:41:50Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4206,17 +4206,67 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-27T02:02:09Z",
-    "updatedAt": "2026-12-27T02:02:09Z",
+    "championsUpdatedAt": "2026-12-27T08:41:50Z",
+    "updatedAt": "2026-12-27T08:41:50Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Main Event Results (12/23)",
-        "summary": "WWE aired the latest episode of WWE Main Event on December 23. The event aired on Rumble. Full results are below. WWE Main Event Results (12/23) Tatum Paxley def. Nia Jax Big Cass def. Joe Hendry Bakusai (Shinsuke Nakamura & Kyoki) def. Fraxiom (Axiom & Nathan Frazer) Sol Ruca announces she will compete in the…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-main-event-results-12-23",
-        "publishedAt": "2026-12-27T00:26:52Z",
-        "time": "1 HR AGO",
+        "title": "WWE's Zilla Fatu Opens Up About Connection With 'Father Figure' Booker T",
+        "summary": "The son of the late Umaga said that Booker T has long been a friend of the family and supported him after his release from prison.",
+        "url": "https://www.wrestlinginc.com/2355820/wwe-zilla-fatu-connection-father-figure-booker-t/",
+        "publishedAt": "2026-12-27T04:59:00Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE Holiday Live Tour At Madison Square Garden Results (12/26)",
+        "summary": "WWE held a live event on December 26 from Madison Square Garden in New York City, New York. Full results (courtesy of Wrestling Bodyslam) are below. WWE Holiday Live Tour At MSG Results (12/26) WWE Intercontinental Championship: Chad Gable def. Ethan Page WWE World Tag Team Championships: Penta & Je'Von Evans (c) def. The Usos…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-holiday-live-tour-at-msg-results-12-26",
+        "publishedAt": "2026-12-27T03:38:32Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Titus O'Neil Talks About 2016 WWE Suspension, Relationship With Vince McMahon: 'He's Not Racist. Like, My Relationship With Him Has Always Been Good'",
+        "summary": "Titus O’Neil comments on Vince McMahon. Back in February 2016, Titus O’Neil was suspended by WWE for 90 days after an incident with Vince McMahon on camera on the night Daniel Bryan bid farewell to the fans. His suspension was later reduced to 60 days. Speaking on the What’s Your Story with Steph McMahon podcast,…",
+        "url": "https://www.fightful.com/wrestling-news/titus-oneil-talks-about-2016-wwe-suspension-relationship-with-vince-mcmahon-hes-not-racist-like-my-relationship-with-him-has-always-been-good",
+        "publishedAt": "2026-12-27T03:37:36Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "The Rock Shares That Jumanji: Open World Had The Biggest Christmas Day Opening In Movie History",
+        "summary": "Dwayne ‘The Rock’ Johnson shares a message with his fans. Johnson’s latest movie, Jumanji: Open World, opened in theaters on Christmas Day, December 25, in the United States. On social media, The Rock shared that the movie had the biggest Christmas Day opening in movie history along with the biggest day in the franchise’s history.…",
+        "url": "https://www.fightful.com/wrestling-news/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history",
+        "publishedAt": "2026-12-27T03:30:14Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Rusev, Rey Mysterio To Appear On 1/2 AAA On FOX",
+        "summary": "Rusev is set to appear following his arrival at Guerra de Titanes. Headlining week one of Lucha Libre AAA's Guerra de Titanes was a Lumberjack Match between Dominik Mysterio and AAA Mega Champion El Grande Americano. After Americano retained the title, he was ambushed by Rusev, who last wrestled on WWE television in July. He…",
+        "url": "https://www.fightful.com/wrestling-news/rusev-rey-mysterio-to-appear-on-1-2-aaa-on-fox",
+        "publishedAt": "2026-12-27T03:15:21Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry 'Prioritizes Megalomaniacal Thots'",
+        "summary": "Wrestlers react to Tamyra Mensah Stock recent claims. In a recent social media post, Tamyra Mensah Stock (known in WWE as Tyra Mae Steele) shared her reaction to her departure from pro-wrestling. In her post, Stock claimed that “the industry prioritizes megalomaniacal thots,” which led to numerous wrestlers sharing their reactions. Her full comments are…",
+        "url": "https://www.fightful.com/wrestling-news/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots",
+        "publishedAt": "2026-12-27T03:08:44Z",
+        "time": "5 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -4226,7 +4276,7 @@
         "summary": "The recently returned big man credited a former WWE star for saving his life by getting him to stay in rehab for alcoholism.",
         "url": "https://www.wrestlinginc.com/2355808/big-cass-wwe-shannon-moore-drove-rehab-saved-life/",
         "publishedAt": "2026-12-26T21:00:00Z",
-        "time": "5 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4236,28 +4286,8 @@
         "summary": "Wrestling legend Tommy Dreamer believes this \"WWE Raw\" star deserves a career boost.",
         "url": "https://www.wrestlinginc.com/2356830/wwe-raw-tommy-dreamer-joe-hendry-shot/",
         "publishedAt": "2026-12-26T20:54:21Z",
-        "time": "5 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Raj Dhesi: Every Wrestler Should Build Their Own Personal Brand For Outside Of WWE",
-        "summary": "Raj Dhesi says every wrestler should work to build their personal brand. In recent months, Dhesi has shared numerous videos on social media explaining how certain things work in the wrestling business. He believes other wrestlers should also build their personal brand. Dhesi was recently interviewed by David Otunga. During the conversation, Otunga said that…",
-        "url": "https://www.fightful.com/wrestling-news/raj-dhesi-every-wrestler-should-build-their-own-personal-brand-for-outside-of-wwe",
-        "publishedAt": "2026-12-26T20:13:44Z",
-        "time": "5 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Raj Dhesi Comments On Celebrity Involvement In WWE: 'I Think Business-Wise, It's A Great Move. It's Not Going To Stop'",
-        "summary": "Raj Dhesi shares his thoughts on celebrity involvement in WWE. In recent years, numerous celebrities have gotten involved in major storylines in WWE. Just this year, both Jelly Roll and Pat McAfee were featured during the Randy Orton vs. Cody Rhodes rivalry for WrestleMania 42. Speaking with David Otunga recently, Raj Dhesi was asked about…",
-        "url": "https://www.fightful.com/wrestling-news/raj-dhesi-comments-on-celebrity-involvement-in-wwe-i-think-business-wise-its-a-great-move-its-not-going-to-stop",
-        "publishedAt": "2026-12-26T20:06:26Z",
-        "time": "5 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -4266,7 +4296,7 @@
         "summary": "The former multi-time Intercontinental Champion has some questions about WWE's most recent Big Four event.",
         "url": "https://www.wrestlinginc.com/2355782/aew-jeff-jarrett-logic-wwe-survivor-series-2026-pacing-rock-appearance/",
         "publishedAt": "2026-12-26T19:30:00Z",
-        "time": "6 HRS AGO",
+        "time": "13 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4276,7 +4306,7 @@
         "summary": "Hall of Famer Bully Ray can't help but see Gollum from \"The Lord of the Rings\" in this WWE main roster star.",
         "url": "https://www.wrestlinginc.com/2356797/wwe-raw-bully-ray-ethan-page-gollum-lotr/",
         "publishedAt": "2026-12-26T19:14:12Z",
-        "time": "6 HRS AGO",
+        "time": "13 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4286,7 +4316,7 @@
         "summary": "Since making his WWE return earlier this year, Big Cass has been positioned as a singles wrestler, and he'd like it to stay that way for the time being.",
         "url": "https://www.wrestlinginc.com/2354445/wwe-big-cass-singles-wrestler-enzo-amore-reunion/",
         "publishedAt": "2026-12-26T18:00:00Z",
-        "time": "8 HRS AGO",
+        "time": "14 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4296,7 +4326,7 @@
         "summary": "WWE HOFer JBL looks back on the infamous fight between two former World Heavyweight Champions.",
         "url": "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight/",
         "publishedAt": "2026-12-26T17:00:00Z",
-        "time": "9 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4306,7 +4336,7 @@
         "summary": "WWE HOFer JBL thinks that The Hardy Boys have one final WWE run in them.",
         "url": "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers/",
         "publishedAt": "2026-12-26T15:30:00Z",
-        "time": "10 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4316,17 +4346,7 @@
         "summary": "When Shiloh Hill first arrived in the WWE developmental system, he found the environment to be somewhat different from what he expected.",
         "url": "https://www.wrestlinginc.com/2353253/wwe-nxt-shiloh-hill-backstage-environment-surprise/",
         "publishedAt": "2026-12-26T13:30:00Z",
-        "time": "12 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE SmackDown - 12/25/2026: 3 Things We Hated & 3 Things We Loved",
-        "summary": "The best and the worst of the Christmas edition of SmackDown.",
-        "url": "https://www.wrestlinginc.com/2356673/wwe-smackdown-december-25-2026-3-things-hated-loved-opinion-review/",
-        "publishedAt": "2026-12-26T07:25:05Z",
-        "time": "18 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
