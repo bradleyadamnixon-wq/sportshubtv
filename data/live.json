@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-27T15:42:38Z",
-  "tablesUpdatedAt": "2026-12-27T15:42:37Z",
+  "updatedAt": "2026-12-27T20:08:12Z",
+  "tablesUpdatedAt": "2026-12-27T20:08:12Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -12,82 +12,212 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "FC Porto vs Nacional Prediction: The Dragons will face no issues - Telecom Asia Sport",
-      "summary": "FC Porto vs Nacional Prediction: The Dragons will face no issues Telecom Asia Sport",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0R3S1pBdEx5ejR2Q3Y4Uk9oc0JzS2dBajlBNzFHN3BNNG1OYm9ZU01VZXFoWlFpV3NXdUkzdF9DYzVuTm12SlRPc0kyX0NDaEJlalZmUll5cTBnWHdMWkEyak1oVEhBaUlDTzZybklVQkZxR2ZkdTB5Y1cwLWNSX25sUWlQSV9lSGZOUkFIUkhHQzJzVk9sRkEtRy1EMzRibmlfLXduZWlyNEIzQUNOM2RFcmVuWFliN0YwLVNwVlVFSTZ4eDdRTzYyUGptMVJF?oc=5",
-      "publishedAt": "2026-12-27T15:32:03Z",
+      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott The teams are out! After a brief pyro party at Selhurst, the players emerge from the tunnel. Palace in their retro Team of the Eighties white shirts with red-and-blue sash, Arsenal in first-choice red with white sleeves. We’ll be up and running in a couple of minutes! Pre-match postbag. “Welcome to Manchester United’s most important game of the season so far” – Dave Estherby Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "publishedAt": "2026-12-27T20:02:32Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Galliani tells Mancini: ‘You must think about winning Euro 2028 from morning to night’",
+      "summary": "New FIGC president Adriano Galliani has told Roberto Mancini that his only focus must be...",
+      "url": "https://football-italia.net/galliani-tells-mancini-you-must-think-italy/",
+      "publishedAt": "2026-12-27T19:56:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United fans have been subjected to in recent times. Amid a background of protest against the club’s owners, it is often difficult to see where joy can come for fans of the team that started the day bottom of the Premier League. Prior to the visi",
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "publishedAt": "2026-12-27T19:37:18Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Report: Roma renew interest in Chelsea winger Garnacho",
+      "summary": "Roma have renewed their interest in Alejandro Garnacho, with the Chelsea winger expected to cut...",
+      "url": "https://football-italia.net/report-roma-renew-interest-in-chelsea-garnacho/",
+      "publishedAt": "2026-12-27T19:35:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Pochettino 'so happy' with win over Forest",
+      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T19:14:52Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T19:13:56Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
+      "summary": "Walter Zenga has criticised Enzo Maresca for publicly suggesting Gianluigi Donnarumma needs a rest after...",
+      "url": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma/",
+      "publishedAt": "2026-12-27T19:10:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd latest: Pochettino makes Rashford stance clear amid Bayern links",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Forest latest: Glasner takes blame for Man Utd defeat",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+      "summary": "Giorgio Chiellini has backed Milan chairman Paolo Scaroni’s call for Italian football to stop looking...",
+      "url": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking/",
+      "publishedAt": "2026-12-27T18:45:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+      "summary": "Marcus Rashford’s first goal for Manchester United for more than two years came on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom. The last time the forward from Wythenshawe scored was in a 4-0 win against Everton here when Ruben Amorim was in charge, on 1 December 2024. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "publishedAt": "2026-12-27T18:40:31Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+      "summary": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
+      "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
+      "publishedAt": "2026-12-27T18:31:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "publishedAt": "2026-12-27T18:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T18:24:04Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T18:07:23Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+      "summary": "Chelsea head coach Xabi Alonso reacts following his side's much needed win away at Coventry to close the gap on the top four.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T16:45:56Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Frank Lampard post-match interview - Coventry v Chelsea",
+      "summary": "Frank Lampard post match reaction to his side loss against Chelsea leaving the just above the relegation zone ahead of the new year.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T16:45:54Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bayern Munich loan watch: 5 stars shining in the Bundesliga and beyond",
+      "summary": "From club legends Philipp Lahm, David Alaba and Toni Kroos to more recent title winners Josip Stanišić and Serge Gnabry, plenty of Bayern Munich stars have benefited from loan spells elsewhere. But how are the current crop of loanees faring? Let's find out...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-loan-watch-find-out-who-s-shining-away-from-germany-s-record-champions-40563",
+      "publishedAt": "2026-12-27T16:30:01Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian had put on a clinic in finishing, scoring with all three of his shots on target – but given how sorely he was missed during two months on the sidelines, concerns accompanied a com",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "publishedAt": "2026-12-27T16:07:39Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "FC Felgueiras 1932 v Academica de Coimbra Match Stats, Betting Odds & Form - Andy's Bet Club",
+      "summary": "FC Felgueiras 1932 v Academica de Coimbra Match Stats, Betting Odds & Form Andy's Bet Club",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2dUUHo1UldxTVlUYThldWZYaWN4ZkFaRk42Smc4Mnl5amswN0stU0lNRnhUZVVZdXBObmRLaGZ2ZjBWaDR3QjJuTHVDb2VENllaUG92R3pEU0FvRWtsb3BRRkNTaDJzUV9QT0dyb0M4ZWxBTlJYMmJNT0tDUTNHWEw2WXF1Qmc2YXN3WXZVbUJDX1hUeDU1eXNaS2RZTXgwZk1NR1NlQXZ5bVk?oc=5",
+      "publishedAt": "2026-12-27T15:50:51Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Manchester United v Nottingham Forest: Premier League – live",
-      "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim Just the one change for Forest as Oliver Glasner adjusts his back three, bringing Murillo back in place of Nikola Milenkovic, who is on the bench. Mauricio Pochettino’s switch to a back five at half-time improved United at Arsenal, but he’s going back to 4-2-3-1 today. Noussair Mazraoui again starts at right-back, while on the other side Diogo Dalot gives way to Patrick Dorgu. Luke Shaw continues",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-      "publishedAt": "2026-12-27T15:27:17Z",
+      "title": "FC Porto vs Nacional Prediction: The Dragons will face no issues - Telecom Asia Sport",
+      "summary": "FC Porto vs Nacional Prediction: The Dragons will face no issues Telecom Asia Sport",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0R3S1pBdEx5ejR2Q3Y4Uk9oc0JzS2dBajlBNzFHN3BNNG1OYm9ZU01VZXFoWlFpV3NXdUkzdF9DYzVuTm12SlRPc0kyX0NDaEJlalZmUll5cTBnWHdMWkEyak1oVEhBaUlDTzZybklVQkZxR2ZkdTB5Y1cwLWNSX25sUWlQSV9lSGZOUkFIUkhHQzJzVk9sRkEtRy1EMzRibmlfLXduZWlyNEIzQUNOM2RFcmVuWFliN0YwLVNwVlVFSTZ4eDdRTzYyUGptMVJF?oc=5",
+      "publishedAt": "2026-12-27T15:32:03Z",
       "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Coventry City v Chelsea: Premier League – live",
-      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on in the summer and he took a big bang on that at Bournemouth which gave him some bone bruising. Unfortunately he can’t start. It’s a loss for us. There is always an emotional attachment [to facing Chelsea]. The club looks",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-      "publishedAt": "2026-12-27T15:27:05Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PSV close in on Napoli’s De Bruyne with improved offer",
-      "summary": "PSV Eindhoven have raised their offer for Kevin De Bruyne again, bringing them close to...",
-      "url": "https://football-italia.net/psv-close-in-on-napolis-de-bruyne/",
-      "publishedAt": "2026-12-27T15:25:50Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-      "summary": "Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
-      "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
-      "publishedAt": "2026-12-27T15:23:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Joao Pedro and Palmer combine for Chelsea's second",
-      "summary": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
-      "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
-      "publishedAt": "2026-12-27T15:21:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Inter open door to Stones exit as Everton talks continue",
-      "summary": "Inter are prepared to let John Stones leave in January, with Everton continuing talks to...",
-      "url": "https://football-italia.net/inter-open-door-to-stones-exit-everton/",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
-      "publishedAt": "2026-12-27T14:55:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -102,42 +232,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-      "summary": "Win keeps Hearts in third as Hibs stay joint-bottom Saturday: Rangers win takes advantage of Celtic slip Jordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to city rivals Hibernian. The Dutch right-back notched the only goal midway through the second half after teammate Claudio Braga missed a penalty just before the break. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-      "publishedAt": "2026-12-27T14:47:35Z",
+      "title": "How the Bundesliga stars are spending their 2026/27 winter holidays",
+      "summary": "Whether courtside, on the slopes, or exploring the city, here's how the likes of Michael Olise, Alphonso Davies, and David Raum are spending their winter break ahead of the season's restart...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560",
+      "publishedAt": "2026-12-27T13:28:00Z",
       "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Liverpool outcast Chiesa eyes Serie A return as Roma circle",
-      "summary": "Federico Chiesa could return to Serie A in January after making only his second Premier...",
-      "url": "https://football-italia.net/liverpool-outcast-chiesa-eyes-serie-a-return/",
-      "publishedAt": "2026-12-27T14:30:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-      "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-      "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-      "publishedAt": "2026-12-27T14:12:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Juventus drop ‘untouchable’ tag on Yildiz as PSG circle",
-      "summary": "Juventus are no longer ruling out the sale of Kenan Yildiz, with Paris Saint-Germain preparing...",
-      "url": "https://football-italia.net/juventus-open-door-to-yildiz-sale-psg/",
-      "publishedAt": "2026-12-27T13:45:25Z",
-      "time": "LATEST",
-      "source": "Football Italia"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -162,52 +262,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Chiakha ready for move amid links to Celtic - gossip",
-      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:40:07Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Five WSL players we should all know about for 2027",
-      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:35:14Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
       "summary": "Barcelona's year-end review shows Lamine Yamal scored 30 goals and made 22 assists in 2026 while winning LaLiga, the Spanish Super Cup and the World Cup. He is now working to recover from a hamstring injury in time for the 2 January derby at Espanyol. The post Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/27/lamine-yamals-2026-30-goals-22-assists-and-three-trophies-before-espanyol-return-bid",
       "publishedAt": "2026-12-27T07:18:20Z",
       "time": "LATEST",
       "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T06:21:42Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Is the injury time out law flawed?",
-      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:10:58Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
@@ -222,40 +282,10 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November against Hull – a run of eight matches in all competitions. A watertight defence that conceded 27 league goals last season was the foundation of them being crowned champions for the",
-      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
-      "publishedAt": "2026-12-26T22:30:33Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Andrews post-match interview - Ipswich Town 0-0 Brentford",
-      "summary": "Keith Andrews says he is \"slightly disappointed\" with his side in possession and believes they lacked quality and composure, as Brentford are forced to settle for a goalless draw at Ipswich Town.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6qjjlxyzkepo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:20:02Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Rose post-match interview - Tottenham Hotspur 1-0 Bournemouth",
-      "summary": "Marco Rose reacts as Bournemouth's winless run extends to seven games, thanks to a 1-0 defeat away to Tottenham in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmjww354457no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T17:56:16Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Le Bris post-match interview - Everton 0-2 Sunderland",
-      "summary": "Regis Le Bris shares his thoughts on Sunderland's 2-0 away win over Everton, as the Black Cats move four points clear of the relegation zone in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx229kyypnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T17:41:58Z",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:34:43Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -322,16 +352,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
-      "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1JUR29Sem9fcXc1cWZJZk1NQ1FZaE5KYmt3bFRlN3lPVmtQelJQWEdTLUxleG5QMFMtcFo2WS13OFRXVWZXZTBoUk1BWkdIckVibWdnUW9QUW9sb1ppeC05Y1VTR1pia3psNjNacEVhS3FmbHp2Wl82dkREUjluY3hob3FxSnRPUGt4SGh5d1ZKNEprTmxkT241Q0pmWFU3V2FJOEtiRHkwUlhILXI0?oc=5",
-      "publishedAt": "2026-12-26T09:26:04Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Rodrygo trains with group in December as return against Getafe on 3 January comes into view",
       "summary": "Rodrygo has trained with Real Madrid's group three times in December and could return against Getafe, the side he faced when he tore his right ACL and lateral meniscus. The club has not announced his medical clearance, and the plan is to have him at full fitness for the Spanish Super Cup in Istanbul. The post Rodrygo trains with group in December as return against Getafe on 3 January comes into view appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/26/rodrygo-trains-with-group-in-december-as-return-against-getafe-on-3-january-comes-into-view",
@@ -358,16 +378,6 @@
       "publishedAt": "2026-12-25T14:00:00Z",
       "time": "LATEST",
       "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "How the Bundesliga stars are spending their 2026/27 winter holidays",
-      "summary": "Whether courtside, on the slopes, or exploring the city, here's how the likes of Michael Olise, Alphonso Davies, and David Raum are spending their winter break ahead of the season's restart...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560",
-      "publishedAt": "2026-12-25T10:00:33Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -636,7 +646,7 @@
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "homeScore": null,
         "status": "Sun · 20:00",
-        "gameState": "FUT",
+        "gameState": "PRE",
         "url": "https://www.nhl.com/gamecenter/phi-vs-chi/2026/12/27/2026020612"
       },
       {
@@ -746,6 +756,24 @@
         "status": "Mon · 01:00",
         "gameState": "FUT",
         "url": "https://www.nhl.com/gamecenter/col-vs-ana/2026/12/27/2026020618"
+      },
+      {
+        "id": "2026020619",
+        "date": "2026-12-28",
+        "timestamp": "2026-12-28T19:00:00Z",
+        "away": "Golden Knights",
+        "awayFull": "Golden Knights",
+        "awayAbbrev": "VGK",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "awayScore": null,
+        "home": "Wild",
+        "homeFull": "Wild",
+        "homeAbbrev": "MIN",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "homeScore": null,
+        "status": "Mon · 19:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/vgk-vs-min/2026/12/28/2026020619"
       }
     ],
     "recentResults": [
@@ -1286,16 +1314,26 @@
         }
       ]
     },
-    "updatedAt": "2026-12-27T15:42:38Z",
+    "updatedAt": "2026-12-27T20:08:12Z",
     "source": "NHL.com public Web API",
     "news": [
       {
         "mark": "NHL",
         "category": "NHL news",
+        "title": "Blackhawks activate Kane (lower body) from injured reserve",
+        "summary": "Patrick Kane has been activated by the Blackhawks ahead of Sunday's game against the Flyers after missing over a month with a lower-body injury.",
+        "url": "https://www.espn.com/nhl/story/_/id/50892444/blackhawks-activate-patrick-kane-lower-body-ir",
+        "publishedAt": "2026-12-27T18:07:28Z",
+        "time": "LATEST",
+        "source": "ESPN NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
         "title": "'Lucky to have him': Tuch powers Capitals past Jackets with hat trick",
-        "summary": "Washington veteran forward Alex Tuch authored a hat trick on Saturday night in a 6-4 win over the Columbus Blue Jackets, his fifth multigoal game since joining the Capitals in the offseason.",
+        "summary": "Capitals veteran forward Alex Tuch authored a hat trick in a 6-4 win over the Blue Jackets, his fifth multigoal game since joining Washington in the offseason.",
         "url": "https://www.espn.com/nhl/story/_/id/50889697/alex-tuch-authors-fifth-multi-goal-game-capitals-victory",
-        "publishedAt": "2026-12-27T14:50:48Z",
+        "publishedAt": "2026-12-27T18:07:28Z",
         "time": "LATEST",
         "source": "ESPN NHL"
       },
@@ -1305,7 +1343,7 @@
         "title": "Schaefer's 2 goals in 2 shifts for Islanders sets multiple defenseman marks",
         "summary": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
         "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
-        "publishedAt": "2026-12-27T14:50:48Z",
+        "publishedAt": "2026-12-27T18:07:28Z",
         "time": "LATEST",
         "source": "ESPN NHL"
       },
@@ -1315,17 +1353,7 @@
         "title": "Stars forward Robertson exits win in first period with lower-body injury",
         "summary": "Stars forward Jason Robertson, the team's leading scorer with 19 goals and 45 points, left a 5-2 victory over the Flames late in the first period because of a lower-body injury.",
         "url": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
-        "publishedAt": "2026-12-27T14:50:48Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "U.S., Canada to wear generic jerseys at world junior championship",
-        "summary": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
-        "url": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
-        "publishedAt": "2026-12-27T14:50:48Z",
+        "publishedAt": "2026-12-27T18:07:28Z",
         "time": "LATEST",
         "source": "ESPN NHL"
       },
@@ -1335,7 +1363,7 @@
         "title": "Rangers' Kartye agrees to four-year extension",
         "summary": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
         "url": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
-        "publishedAt": "2026-12-27T14:50:48Z",
+        "publishedAt": "2026-12-27T18:07:28Z",
         "time": "LATEST",
         "source": "ESPN NHL"
       },
@@ -1345,7 +1373,7 @@
         "title": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
         "summary": "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43.",
         "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-        "publishedAt": "2026-12-27T14:50:48Z",
+        "publishedAt": "2026-12-27T18:07:28Z",
         "time": "LATEST",
         "source": "ESPN NHL"
       },
@@ -1411,7 +1439,7 @@
       }
     ],
     "newsSource": "ESPN NHL · CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-27T15:42:41Z"
+    "newsUpdatedAt": "2026-12-27T20:08:18Z"
   },
   "leagues": {
     "champions": {
@@ -1428,11 +1456,11 @@
         [
           "COV",
           "Coventry City",
-          0,
+          1,
           "CHE",
           "Chelsea",
           3,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1076.png",
           "https://crests.football-data.org/61.png"
@@ -1440,11 +1468,11 @@
         [
           "MUN",
           "Man United",
-          null,
+          2,
           "NOT",
           "Nottingham",
-          null,
-          "KO 16:30",
+          0,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/66.png",
           "https://crests.football-data.org/351.png"
@@ -1452,11 +1480,11 @@
         [
           "CRY",
           "Crystal Palace",
-          null,
+          0,
           "ARS",
           "Arsenal",
-          null,
-          "KO 19:00",
+          0,
+          "LIVE",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/354.png",
           "https://crests.football-data.org/57.png"
@@ -1551,8 +1579,8 @@
       "table": [
         [
           "Arsenal",
-          16,
-          37,
+          17,
+          38,
           "D",
           "D",
           "D",
@@ -1683,7 +1711,7 @@
         ],
         [
           "Nottingham",
-          16,
+          17,
           18,
           "L",
           "W",
@@ -1726,6 +1754,17 @@
           "https://crests.football-data.org/1076.png"
         ],
         [
+          "Man United",
+          17,
+          14,
+          "",
+          "L",
+          "W",
+          "L",
+          "L",
+          "https://crests.football-data.org/66.png"
+        ],
+        [
           "Fulham",
           17,
           13,
@@ -1737,6 +1776,17 @@
           "https://crests.football-data.org/63.png"
         ],
         [
+          "Crystal Palace",
+          17,
+          13,
+          "L",
+          "L",
+          "D",
+          "W",
+          "D",
+          "https://crests.football-data.org/354.png"
+        ],
+        [
           "Ipswich Town",
           17,
           13,
@@ -1746,28 +1796,6 @@
           "L",
           "D",
           "https://crests.football-data.org/349.png"
-        ],
-        [
-          "Crystal Palace",
-          16,
-          12,
-          "L",
-          "L",
-          "D",
-          "W",
-          "D",
-          "https://crests.football-data.org/354.png"
-        ],
-        [
-          "Man United",
-          16,
-          11,
-          "",
-          "L",
-          "W",
-          "L",
-          "L",
-          "https://crests.football-data.org/66.png"
         ]
       ]
     },
@@ -1786,30 +1814,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/404.png",
           "https://crests.football-data.org/59.png"
-        ],
-        [
-          "DER",
-          "Derby County",
-          null,
-          "SHE",
-          "Sheffield Utd",
-          null,
-          "Tue 29 · KO 19:45",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/342.png",
-          "https://crests.football-data.org/356.png"
-        ],
-        [
-          "MIL",
-          "Millwall",
-          null,
-          "POR",
-          "Portsmouth",
-          null,
-          "Tue 29 · KO 19:45",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/384.png",
-          "https://crests.football-data.org/325.png"
         ],
         [
           "WAT",
@@ -1848,28 +1852,28 @@
           "https://crests.football-data.org/348.png"
         ],
         [
-          "BUR",
-          "Burnley",
+          "DER",
+          "Derby County",
           null,
-          "LIN",
-          "Lincoln City",
+          "SHE",
+          "Sheffield Utd",
           null,
           "Tue 29 · KO 19:45",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/328.png",
-          "https://crests.football-data.org/1126.png"
+          "https://crests.football-data.org/342.png",
+          "https://crests.football-data.org/356.png"
         ],
         [
-          "SWA",
-          "Swansea",
+          "MIL",
+          "Millwall",
           null,
-          "QPR",
-          "QPR",
+          "POR",
+          "Portsmouth",
           null,
           "Tue 29 · KO 19:45",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/69.png"
+          "https://crests.football-data.org/384.png",
+          "https://crests.football-data.org/325.png"
         ],
         [
           "WBA",
@@ -1894,6 +1898,30 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/387.png",
           "https://crests.football-data.org/70.png"
+        ],
+        [
+          "BUR",
+          "Burnley",
+          null,
+          "LIN",
+          "Lincoln City",
+          null,
+          "Tue 29 · KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/328.png",
+          "https://crests.football-data.org/1126.png"
+        ],
+        [
+          "SWA",
+          "Swansea",
+          null,
+          "QPR",
+          "QPR",
+          null,
+          "Tue 29 · KO 19:45",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/69.png"
         ],
         [
           "BIR",
@@ -1921,30 +1949,6 @@
         ]
       ],
       "recentResults": [
-        [
-          "BLA",
-          "Blackburn",
-          0,
-          "BIR",
-          "Birmingham",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/59.png",
-          "https://crests.football-data.org/332.png"
-        ],
-        [
-          "LIN",
-          "Lincoln City",
-          0,
-          "WBA",
-          "West Brom",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1126.png",
-          "https://crests.football-data.org/74.png"
-        ],
         [
           "WOL",
           "Wolverhampton",
@@ -1982,28 +1986,28 @@
           "https://crests.football-data.org/404.png"
         ],
         [
-          "CAR",
-          "Cardiff",
+          "BLA",
+          "Blackburn",
           0,
-          "MIL",
-          "Millwall",
-          1,
+          "BIR",
+          "Birmingham",
+          2,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/715.png",
-          "https://crests.football-data.org/384.png"
+          "https://crests.football-data.org/59.png",
+          "https://crests.football-data.org/332.png"
         ],
         [
-          "WHU",
-          "West Ham",
-          1,
-          "NOR",
-          "Norwich",
-          1,
+          "LIN",
+          "Lincoln City",
+          0,
+          "WBA",
+          "West Brom",
+          0,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/563.png",
-          "https://crests.football-data.org/68.png"
+          "https://crests.football-data.org/1126.png",
+          "https://crests.football-data.org/74.png"
         ],
         [
           "PNE",
@@ -2040,6 +2044,30 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/325.png",
           "https://crests.football-data.org/346.png"
+        ],
+        [
+          "CAR",
+          "Cardiff",
+          0,
+          "MIL",
+          "Millwall",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/715.png",
+          "https://crests.football-data.org/384.png"
+        ],
+        [
+          "WHU",
+          "West Ham",
+          1,
+          "NOR",
+          "Norwich",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/563.png",
+          "https://crests.football-data.org/68.png"
         ],
         [
           "SHE",
@@ -2340,11 +2368,11 @@
         [
           "CD ",
           "Santa Clara",
-          0,
+          4,
           "AMA",
           "Amadora",
           0,
-          "LIVE",
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/5530.png",
           "https://crests.football-data.org/9136.png"
@@ -2388,7 +2416,7 @@
         [
           "Santa Clara",
           16,
-          27,
+          29,
           "",
           "",
           "W",
@@ -2474,17 +2502,6 @@
           "https://crests.football-data.org/5529.png"
         ],
         [
-          "Amadora",
-          16,
-          16,
-          "",
-          "D",
-          "W",
-          "L",
-          "D",
-          "https://crests.football-data.org/9136.png"
-        ],
-        [
           "Moreirense",
           15,
           16,
@@ -2505,6 +2522,17 @@
           "W",
           "D",
           "https://crests.football-data.org/5543.png"
+        ],
+        [
+          "Amadora",
+          16,
+          15,
+          "",
+          "D",
+          "W",
+          "L",
+          "D",
+          "https://crests.football-data.org/9136.png"
         ],
         [
           "Rio Ave",
@@ -2993,6 +3021,18 @@
           "https://crests.football-data.org/532.png"
         ],
         [
+          "ASM",
+          "Monaco",
+          null,
+          "NIC",
+          "Nice",
+          null,
+          "Sat 02 · KO 20:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/548.png",
+          "https://crests.football-data.org/522.png"
+        ],
+        [
           "FCL",
           "Lorient",
           null,
@@ -3017,18 +3057,6 @@
           "https://crests.football-data.org/529.png"
         ],
         [
-          "ASM",
-          "Monaco",
-          null,
-          "NIC",
-          "Nice",
-          null,
-          "Sat 02 · KO 20:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/548.png",
-          "https://crests.football-data.org/522.png"
-        ],
-        [
           "LMF",
           "Le Mans",
           null,
@@ -3041,18 +3069,6 @@
           "https://crests.football-data.org/523.png"
         ],
         [
-          "LIL",
-          "Lille",
-          null,
-          "RC ",
-          "Strasbourg",
-          null,
-          "Sun 03 · KO 16:15",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/521.png",
-          "https://crests.football-data.org/576.png"
-        ],
-        [
           "PFC",
           "Paris FC",
           null,
@@ -3063,6 +3079,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/1045.png",
           "https://crests.football-data.org/533.png"
+        ],
+        [
+          "LIL",
+          "Lille",
+          null,
+          "RC ",
+          "Strasbourg",
+          null,
+          "Sun 03 · KO 16:15",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/521.png",
+          "https://crests.football-data.org/576.png"
         ],
         [
           "RCL",
@@ -3220,7 +3248,7 @@
           "",
           "W",
           "D",
-          "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+          "https://crests.football-data.org/535.png"
         ],
         [
           "Troyes",
@@ -3966,7 +3994,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-27T15:42:41Z",
+  "newsUpdatedAt": "2026-12-27T20:08:18Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4048,7 +4076,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-27T15:42:44Z"
+    "updatedAt": "2026-12-27T20:08:24Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4186,38 +4214,98 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-27T15:42:44Z",
-    "updatedAt": "2026-12-27T15:42:44Z",
+    "championsUpdatedAt": "2026-12-27T20:08:24Z",
+    "updatedAt": "2026-12-27T20:08:24Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Cody Rhodes Crashes And Burns From The Top Of A Steel Cage At 12/26 WWE Live Event From Wilkes-Barre, Pennsylvania",
-        "summary": "Cody Rhodes took a chance during a WWE Holiday Tour live event on December 26th, crashing and burning from the top of a cage. Rhodes is no stranger to taking a chance from the top of a steel cage structure, as his career features several of the matches where he has done a dive from…",
-        "url": "https://www.fightful.com/wrestling-news/cody-rhodes-crashes-and-burns-from-the-top-of-a-steel-cage-at-12-26-wwe-live-event-from-wilkes-barre-pennsylvania",
-        "publishedAt": "2026-12-27T14:20:55Z",
+        "title": "Michelle McCool Says She Doesn't Know When And Where Royal Rumble 2027 Is, 'But I Do Stay Ready'",
+        "summary": "Michelle McCool addresses Royal Rumble 2027 speculation. Next year’s Royal Rumble premium live event takes place at State Farm Stadium in Glendale, Arizona, on February 6. On Instagram Stories, WWE Hall of Famer Michelle McCool responded to a post that speculated she could be making her return on the show. She said, “Real talk….I don’t…",
+        "url": "https://www.fightful.com/wrestling-news/michelle-mccool-says-she-doesnt-know-when-and-where-royal-rumble-2027-is-but-i-do-stay-ready",
+        "publishedAt": "2026-12-27T19:53:27Z",
+        "time": "14 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Michael Cole Says 80-90% Of His Best Calls Have Been Ones That Come Off The Top Of His Head",
+        "summary": "Michael Cole breaks down some of his best calls in WWE. Cole has been the voice of WWE for almost three decades. Over the course of his career, he’s called some of the biggest matches in wrestling history. Speaking on WWE Break it Down, Michael Cole recalled the night Brock Lesnar ended The Undertaker’s streak.…",
+        "url": "https://www.fightful.com/wrestling-news/michael-cole-says-80-90-of-his-best-calls-have-been-ones-that-come-off-the-top-of-his-head",
+        "publishedAt": "2026-12-27T19:08:33Z",
+        "time": "59 MIN AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Cruz Montana Reflects On ‘Full Circle Moment’ Working At Madison Square Garden",
+        "summary": "Cruz Montana has reflected on working at Madison Square Garden during the WWE Holiday Tour 2026. On 12/26, Cruz Montana teamed up with Carmelo Hayes against Je’Von Evans and Penta and The Usos (Jey Uso and Jimmy Uso) for a WWE World Tag Team Title triple threat match. On social media, Montana reflected on being…",
+        "url": "https://www.fightful.com/wrestling-news/cruz-montana-reflects-on-full-circle-moment-working-at-madison-square-garden",
+        "publishedAt": "2026-12-27T18:13:15Z",
         "time": "1 HR AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Holiday Tour Results From Wilkes-Barre, PA (12/26): Cody Rhodes vs Baron Corbin In A Steel Cage",
-        "summary": "WWE hosted their Holiday Tour event from Wilkes-Barre, Pennsylvania on December 26th from theMohegan Arena at Casey Plaza. You can check out the full results (courtesy of Wrestling Bodyslam and @TheDailyRoyals) below. WWE Holiday Tour, Wilkes-Barre, Pennsylvania (12/26) Results Kevin Owens defeated Shiloh Hill WWE United States Championship: Damian Priest (c) defeated Trick Williams WWE Tag…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-holiday-tour-results-from-wilkes-barre-pa-12-26-cody-rhodes-vs-baron-corbin-in-a-steel-cage",
-        "publishedAt": "2026-12-27T13:57:34Z",
-        "time": "1 HR AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Liv Morgan Reacts To WWE Women's World Title Match With Bayley Being Changed To A Six Woman Tag At Madison Square Garden",
-        "summary": "Liv Morgan has reacted to her WWE Women's World Title match with Bayley being changed at Madison Square Garden this weekend. On December 26th, Morgan was originally scheduled to defend the WWE Women's World Championship in a singles match against Bayley, who earned her number one contendership earlier this month. However, the match would not…",
-        "url": "https://www.fightful.com/wrestling-news/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden",
-        "publishedAt": "2026-12-27T13:31:28Z",
+        "title": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run",
+        "summary": "The reigning AEW world champ has seemingly softened on the idea of one day working for his current competition.",
+        "url": "https://www.wrestlinginc.com/2355721/aew-wwe-mjf-focused-never-say/",
+        "publishedAt": "2026-12-27T18:00:00Z",
         "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Bully Ray Has Lingering Question About WWE's 946 Faction",
+        "summary": "Hall of Famer Bully Ray still has questions regarding the formation of WWE's 946.",
+        "url": "https://www.wrestlinginc.com/2357005/wwe-bully-ray-946-carmelo-hayes-cruz-montana-lingering-question/",
+        "publishedAt": "2026-12-27T17:30:11Z",
+        "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Cody Rhodes Names WWE Star Who Is The Best Ever At Giving The Crowd What They Want",
+        "summary": "Cody Rhodes thinks this former WWE Champion is dedicated to sending the fans home happy.",
+        "url": "https://www.wrestlinginc.com/2356353/wwe-cody-rhodes-cm-punk-best-ever-giving-crowd-what-they-want/",
+        "publishedAt": "2026-12-27T17:00:00Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Two Women's Bouts Added To 12/28 WWE Raw",
+        "summary": "New matches added to the December 28 episode of WWE Raw. Raw general manager Adam Pearce announced that Bayley will take on Roxanne Perez on the December 28 episode of Raw. Plus, Sol Ruca will battle Raquel Rodriguez. https://x.com/ScrapDaddyAP/status/2137219938469527917?Dk=2XM___Pp0X3yJB5doBQ&s=20 Here is the current lineup for Monday's Raw, which has a special start time of 7…",
+        "url": "https://www.fightful.com/wrestling-news/two-womens-bouts-added-to-12-28-wwe-raw",
+        "publishedAt": "2026-12-27T16:36:58Z",
+        "time": "3 HRS AGO",
         "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Bully Ray Pitches WWE Raw Storyline Involving 946 & Adam Pearce",
+        "summary": "Bully Ray tackles a lingering question surrounding the 946 storyline: how will WWE eventually get the World Heavyweight Championship away from Royce Keys?",
+        "url": "https://www.wrestlinginc.com/2356994/wwe-raw-bully-ray-946-royce-keys-adam-pearce-pitches-storyline/",
+        "publishedAt": "2026-12-27T16:32:10Z",
+        "time": "3 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Cody Rhodes Believes Chad Gable Is Earning Himself A 'Job For Life' In WWE",
+        "summary": "Cody Rhodes thinks that Chad Gable will be a WWE lifer.",
+        "url": "https://www.wrestlinginc.com/2356310/wwe-cody-rhodes-chad-gable-earning-himself-job-life/",
+        "publishedAt": "2026-12-27T15:30:00Z",
+        "time": "4 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -4226,7 +4314,7 @@
         "summary": "Zilla Fatu knows that he comes from a wrestling dynasty, but still wants to be his own man in WWE.",
         "url": "https://www.wrestlinginc.com/2356273/wwe-zilla-fatu-separating-bloodline-evolving-umaga-legacy-father/",
         "publishedAt": "2026-12-27T13:30:00Z",
-        "time": "2 HRS AGO",
+        "time": "6 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4236,38 +4324,8 @@
         "summary": "The son of the late Umaga said that Booker T has long been a friend of the family and supported him after his release from prison.",
         "url": "https://www.wrestlinginc.com/2355820/wwe-zilla-fatu-connection-father-figure-booker-t/",
         "publishedAt": "2026-12-27T04:59:00Z",
-        "time": "10 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Holiday Live Tour At Madison Square Garden Results (12/26)",
-        "summary": "WWE held a live event on December 26 from Madison Square Garden in New York City, New York. Full results (courtesy of Wrestling Bodyslam) are below. WWE Holiday Live Tour At MSG Results (12/26) WWE Intercontinental Championship: Chad Gable def. Ethan Page WWE World Tag Team Championships: Penta & Je'Von Evans (c) def. The Usos…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-holiday-live-tour-at-msg-results-12-26",
-        "publishedAt": "2026-12-27T03:38:32Z",
-        "time": "12 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Titus O'Neil Talks About 2016 WWE Suspension, Relationship With Vince McMahon: 'He's Not Racist. Like, My Relationship With Him Has Always Been Good'",
-        "summary": "Titus O’Neil comments on Vince McMahon. Back in February 2016, Titus O’Neil was suspended by WWE for 90 days after an incident with Vince McMahon on camera on the night Daniel Bryan bid farewell to the fans. His suspension was later reduced to 60 days. Speaking on the What’s Your Story with Steph McMahon podcast,…",
-        "url": "https://www.fightful.com/wrestling-news/titus-oneil-talks-about-2016-wwe-suspension-relationship-with-vince-mcmahon-hes-not-racist-like-my-relationship-with-him-has-always-been-good",
-        "publishedAt": "2026-12-27T03:37:36Z",
-        "time": "12 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "The Rock Shares That Jumanji: Open World Had The Biggest Christmas Day Opening In Movie History",
-        "summary": "Dwayne ‘The Rock’ Johnson shares a message with his fans. Johnson’s latest movie, Jumanji: Open World, opened in theaters on Christmas Day, December 25, in the United States. On social media, The Rock shared that the movie had the biggest Christmas Day opening in movie history along with the biggest day in the franchise’s history.…",
-        "url": "https://www.fightful.com/wrestling-news/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history",
-        "publishedAt": "2026-12-27T03:30:14Z",
-        "time": "12 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -4276,7 +4334,7 @@
         "summary": "The recently returned big man credited a former WWE star for saving his life by getting him to stay in rehab for alcoholism.",
         "url": "https://www.wrestlinginc.com/2355808/big-cass-wwe-shannon-moore-drove-rehab-saved-life/",
         "publishedAt": "2026-12-26T21:00:00Z",
-        "time": "18 HRS AGO",
+        "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4286,47 +4344,7 @@
         "summary": "Wrestling legend Tommy Dreamer believes this \"WWE Raw\" star deserves a career boost.",
         "url": "https://www.wrestlinginc.com/2356830/wwe-raw-tommy-dreamer-joe-hendry-shot/",
         "publishedAt": "2026-12-26T20:54:21Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "AEW's Jeff Jarrett Questions Logic Of WWE Survivor Series 2026 Pacing, Rock Appearance",
-        "summary": "The former multi-time Intercontinental Champion has some questions about WWE's most recent Big Four event.",
-        "url": "https://www.wrestlinginc.com/2355782/aew-jeff-jarrett-logic-wwe-survivor-series-2026-pacing-rock-appearance/",
-        "publishedAt": "2026-12-26T19:30:00Z",
-        "time": "20 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Bully Ray Says This WWE Raw Star Reminds Him Of Gollum From Lord The Rings",
-        "summary": "Hall of Famer Bully Ray can't help but see Gollum from \"The Lord of the Rings\" in this WWE main roster star.",
-        "url": "https://www.wrestlinginc.com/2356797/wwe-raw-bully-ray-ethan-page-gollum-lotr/",
-        "publishedAt": "2026-12-26T19:14:12Z",
-        "time": "20 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE's Big Cass Insists He's A Singles Wrestler, Isn't Focused On Enzo Amore Reunion",
-        "summary": "Since making his WWE return earlier this year, Big Cass has been positioned as a singles wrestler, and he'd like it to stay that way for the time being.",
-        "url": "https://www.wrestlinginc.com/2354445/wwe-big-cass-singles-wrestler-enzo-amore-reunion/",
-        "publishedAt": "2026-12-26T18:00:00Z",
-        "time": "21 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE HOFer JBL Recalls Backstage Fight Between Batista & Booker T",
-        "summary": "WWE HOFer JBL looks back on the infamous fight between two former World Heavyweight Champions.",
-        "url": "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight/",
-        "publishedAt": "2026-12-26T17:00:00Z",
-        "time": "22 HRS AGO",
+        "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
