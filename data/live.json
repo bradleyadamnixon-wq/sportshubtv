@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-30T16:37:51Z",
-  "tablesUpdatedAt": "2026-12-30T16:37:51Z",
+  "updatedAt": "2026-12-30T22:30:14Z",
+  "tablesUpdatedAt": "2026-12-30T22:30:14Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -12,42 +12,212 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Juventus injury news: Thuram targets mid-January return to training",
-      "summary": "Juventus are hoping to have Khéphren Thuram back in team training by the middle of...",
-      "url": "https://football-italia.net/juventus-injury-news-thuram-targets-return/",
-      "publishedAt": "2026-12-30T16:12:41Z",
+      "title": "Aston Villa 2-5 Liverpool: Premier League – live reaction",
+      "summary": "⚽️ Premier League updates from Villa Park | Clockwatch ⚽️ Live scores | Latest table | Top scorers | And email Scott Today’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a dark time. Almost hard to remember that Villa followed it up with a 5-0. Disgusting behaviour. As exciting as these games have been, I’d settle for a scrappy 0-1 (Isak 72’). Frimpong is always a worry, but Araujo has been one of the players of the season, and Nyoni is going from strength to strength. ",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "publishedAt": "2026-12-30T22:18:01Z",
       "time": "LATEST",
-      "source": "Football Italia"
+      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "72+: The EFL Podcast",
-      "summary": "What was the greatest EFL story of the year?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:07:00Z",
+      "title": "Chelsea rampage past managerless Ipswich",
+      "summary": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich.",
+      "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+      "publishedAt": "2026-12-30T22:15:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Sunderland latest: Le Bris hoping for January 'reinforcements'",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-30T22:13:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd latest: Poch wants new signings 'as soon as possible' despite wins",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-30T22:06:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary": "Manchester United are up to 15th after registering a second ­consecutive league win for the first time this term, their hero again Marcus ­Rashford who, after scoring in Sunday’s 2-0 ­victory over Nottingham ­Forest, scored Wednesday’s opener and assisted Bruno Fernandes’ second. Mauricio Pochettino’s ­impressive unit could even afford a missed ­Fernandes’ penalty against Sunderland who, like Forest, were held in a chokehold for large swathes of the contest. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+      "publishedAt": "2026-12-30T22:03:33Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bournemouth end winless run to push Palace deeper into relegation trouble",
+      "summary": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat to a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half before David Brooks – player Palace tried to sign in the summer off 2025 – eventually delivered the hammer blow. A late penalty from Justin Kluivert only rubbed salt in Frank’s wounds. The h",
+      "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+      "publishedAt": "2026-12-30T22:01:00Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary": "Igor Thiago scored from the penalty spot and set up the goals that bookended this victory as Brentford’s surge towards European football continued apace. Keith Andrews’s side have now lost only once in eight league games. Coventry have conceded 12 goals in three consecutive home defeats despite Jack Rudoni scoring an equaliser and striking a post shortly afterwards when Frank Lampard’s team were in the ascendancy. But a disputed penalty just before half-time and a red card for Frank Onyeka, the ",
+      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "publishedAt": "2026-12-30T21:58:37Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Incredible scenes! Chiesa scores with FIRST touch to put Liverpool ahead",
+      "summary": "Federico Chiesa scores to put Liverpool ahead in their Premier League clash with Aston Villa.",
+      "url": "https://www.skysports.com/watch/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
+      "publishedAt": "2026-12-30T21:55:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Benfica 3-1 Sporting Lisbon - Liga Portugal highlights - Sky Sports",
+      "summary": "Benfica 3-1 Sporting Lisbon - Liga Portugal highlights Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnVHbHNSNWN0WU1fVkkzd1JDTW50UXdMazhGUVJPX1lQTE95ckRDMzNQRGZueGV3MkhqOXlUNGNKcGRZOUJaRGhvdTEta0RDR0RvaTdmNXpkUHEyRmNmeU4zSndwZms5SlpUdlRkY3lNVC1Belh5d0pvZ3pRdDVnV0c4UWxmT0ZMS3Y5RFhtQlRMR3BFMHc4Uy1LOVFIZWZVWEFOcw?oc=5",
+      "publishedAt": "2026-12-30T20:43:22Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T20:08:01Z",
       "time": "LATEST",
       "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Man Utd latest: Squad arrives hours early for Sunderland match",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-30T16:01:00Z",
+      "title": "Como chief: ‘Big clubs chased Fabregas but he chose to stay’",
+      "summary": "Como’s head of development Osian Roberts believes Cesc Fabregas is already among the best coaches...",
+      "url": "https://football-italia.net/como-chief-big-clubs-chased-fabregas/",
+      "publishedAt": "2026-12-30T19:53:36Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Football Italia"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "A huge year of women's sport awaits in 2027! The key storylines to follow",
-      "summary": "From the Women's Football World Cup to the first-ever Women's British and Irish Lions Women's tour, take a look at the biggest women's sporting events coming up in 2027.",
-      "url": "https://www.skysports.com/football/story-telling/11095/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
-      "publishedAt": "2026-12-30T16:00:00Z",
+      "title": "Besiktas close in on deal for Napoli defender Rrahmani",
+      "summary": "Besiktas are closing in on a deal for Amir Rrahmani, with the fee for the...",
+      "url": "https://football-italia.net/besiktas-close-in-on-deal-for-napoli-rrahmani/",
+      "publishedAt": "2026-12-30T19:35:00Z",
       "time": "LATEST",
-      "source": "Sky Sports"
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+      "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T19:11:08Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Official: Genoa sign Lucca from Napoli",
+      "summary": "Genoa have completed the loan signing of striker Lorenzo Lucca from Napoli, with an option...",
+      "url": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/",
+      "publishedAt": "2026-12-30T19:10:36Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manchester United in talks to sign Paris FC’s Mohamed Sylla",
+      "summary": "Manchester United are in talks to sign Paris FC’s Mohamed Sylla (17), as per a report from L’Équipe. The defender is seen as the most promising player coming out of…",
+      "url": "https://www.getfootballnewsfrance.com/2026/manchester-united-in-talks-to-sign-paris-fcs-mohamed-sylla/",
+      "publishedAt": "2026-12-30T18:51:55Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
+      "summary": "Former Napoli midfielder Massimo Mauro believes Massimiliano Allegri has been let down by his most...",
+      "url": "https://football-italia.net/former-napoli-midfielder-defends-allegri/",
+      "publishedAt": "2026-12-30T18:39:17Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bundesliga January 2027 Transfer Primers | Bayern Munich",
+      "summary": "The penultimate entry in our 18-part \"January 2027 Bundesliga Transfer Primer\" series will take on record champions Bayern Munich.",
+      "url": "https://www.getfootballnewsgermany.com/2026/bayern-munich-2027-transfers/",
+      "publishedAt": "2026-12-30T18:36:04Z",
+      "time": "LATEST",
+      "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "WhoScored's EFL Team of the Week",
+      "summary": "Bottom of the Championship at kick-off, Preston North End went to third-placed West Bromwich Albion and won 6-0. That result alone would have defined most rounds, but the EFL’s final fixtures of 2026 had far more to offer. Jack Moylan scored a hat-trick as ten-man Cardiff City beat Birmingham City 4-3, taking his league tally to 19 and earning a perfect 10.0 WhoScored rating. Sheffield Wednesday ended a six-game wait for a win by putting five past Mansfield Town, while Burnley, also down to ten,",
+      "url": "https://www.efl.com/news/2026/december/30/whoscored-s-efl-team-of-the-week/",
+      "publishedAt": "2026-12-30T18:20:42Z",
+      "time": "LATEST",
+      "source": "EFL"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Four Ligue 1 clubs interested in signing Bayer Leverkusen forward Eliesse Ben Seghir",
+      "summary": "Stade Rennais FC, RC Strasbourg-Alsace and Paris FC are reportedly interested in signing Bayer Leverkusen’s Eliesse Ben Seghir (21), according to Sport Bild. RC Lens, which also have their sights…",
+      "url": "https://www.getfootballnewsfrance.com/2026/four-ligue-1-clubs-interested-in-signing-bayer-leverkusen-forward-eliesse-ben-seghir/",
+      "publishedAt": "2026-12-30T18:10:23Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Manager ins and outs - 2026-27",
+      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T17:07:32Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T17:00:58Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
@@ -62,46 +232,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Camarda favours Serie A as Milan face decision time over young striker",
-      "summary": "Francesco Camarda is more likely to stay in Serie A than move abroad as Milan...",
-      "url": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision/",
-      "publishedAt": "2026-12-30T15:45:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also claimed the lives of his 11-month-old son, ⁠Miguel Vinicius, the player’s mother, Vilma Maria Silva, and the ​child’s nanny, Katia Regina ‌Nunes. “It is with immeasurable pain that S",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "publishedAt": "2026-12-30T15:43:44Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Aldershot Town sack player after second red card in a month for wild tackles",
-      "summary": "Tyrese Dyce’s lunge led to a brawl against Worthing Defender also dismissed in game with Forest Green Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National League rivals Worthing. The Jamaican defender was let go the day after he scythed down striker Charley Kendall in the 72nd minute, with the Shots trailing 3-1 at the Sussex Transport Community Stadium on Monday. That challenge mirrored his tackle ",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
-      "publishedAt": "2026-12-30T15:41:34Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fulham latest: Last chance for Arbeloa? Why he is under big pressure",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-30T15:34:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "PROFILE | PSG’s Désiré Doué fleetingly enters the elite before cruel blow",
       "summary": "The enduring image of Désiré Doué in 2026 won’t be a positive one. It will be of an image, one of him, mouth guard exposed, pain scrawled across his face,…",
       "url": "https://www.getfootballnewsfrance.com/2026/profile-psgs-desire-doue-fleetingly-enters-the-elite-before-cruel-blow/",
@@ -112,42 +242,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-30T15:29:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Napoli injury news: Buongiorno close to long-awaited return",
-      "summary": "Alessandro Buongiorno is closing in on his long-awaited return for Napoli after more than five...",
-      "url": "https://football-italia.net/napoli-injury-news-buongiorno-close-return/",
-      "publishedAt": "2026-12-30T15:20:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "EFL Festive fixtures trivia!",
-      "summary": "Think you know the EFL? It's time to put your knowledge to the test. Welcome to our series of weekly EFL trivia! Every Monday we'll test your knowledge with six questions following all the weekend's action! It's time to put your knowledge of the weekend's action to the test! Can you get all six correct? 0/6 - Maybe find a new sport, sorry. 1/6 - Leave the football before the football leaves you. 2/6 - You're better than that. 3/6 - Midtable. We go again next week. 4/6 - You've got a Play-Offs sp",
+      "summary": "Think you know the EFL? It's time to put your knowledge to the test. Welcome to our weekly EFL trivia! It's time to put your knowledge of the festive fixtures to the test! Can you get all six correct? 0/6 - Maybe find a new sport, sorry. 1/6 - Leave the football before the football leaves you. 2/6 - You're better than that. 3/6 - Midtable. We go again next week. 4/6 - You've got a Play-Offs spot! 5/6 - Automatic promotion, congratulations, you know your stuff! 6/6 - YOU'RE GOING UP AS LEAGUE CHA",
       "url": "https://www.efl.com/news/2026/december/30/festive-fixtures-efl-trivia-/",
       "publishedAt": "2026-12-30T15:16:59Z",
       "time": "LATEST",
       "source": "EFL"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
-      "summary": "Gianluigi Buffon has admitted he is losing sleep over his studies after going back to...",
-      "url": "https://football-italia.net/buffon-on-juventus-and-calciopoli/",
-      "publishedAt": "2026-12-30T14:50:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
     },
     {
       "mark": "NEWS",
@@ -162,26 +262,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most succes",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "publishedAt": "2026-12-30T14:36:14Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Why Monaco will try to fend off Liverpool’s interest in Lamine Camara just a little longer",
-      "summary": "When Denis Zakaria plays well, AS Monaco play well: that has been the maxim for the past couple of years, but it has definitively changed this season. It is instead…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-why-monaco-will-try-to-fend-off-liverpools-interest-in-lamine-camara-just-a-little-longer/",
-      "publishedAt": "2026-12-30T14:18:17Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Official | Union Berlin terminate contract with Josip Juranovic",
       "summary": "Union Berlin have officially confirmed Croatian international Josip Juranovic's contract termination.",
       "url": "https://www.getfootballnewsgermany.com/2026/josip-juranovic-union-berlin-contract-termination/",
@@ -192,52 +272,22 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Toulouse submit offer for Lorient’s Montassar Talbi",
-      "summary": "Toulouse FC are set to lose Mark McKenzie, who has already played his final game for the club ahead of his return to the US. Rasmus Nicolaisen missed the end…",
-      "url": "https://www.getfootballnewsfrance.com/2026/toulouse-submit-offer-for-lorients-montassar-talbi/",
-      "publishedAt": "2026-12-30T13:28:44Z",
+      "title": "How Manuel Baum got Augsburg hitting new heights",
+      "summary": "Quietly going about his business at Augsburg, Manuel Baum has transformed the Bavarians from relegation candidates into European contenders in his 12 months in the job, with his team just five points behind fifth-placed RB Leipzig heading into 2027.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/augsburg-hitting-new-heights-under-manuel-baum-40576",
+      "publishedAt": "2026-12-30T13:52:35Z",
       "time": "LATEST",
-      "source": "Get French Football News"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-      "summary": "A forward who has hit 30 goals this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular league – just like the one in Spain” and said: “So why not? Right now, I see myself at Espanyol this Christmas. We’ll have to see what happens after that.” It has not taken long for suitor",
-      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
-      "publishedAt": "2026-12-30T13:04:08Z",
+      "title": "Official Bundesliga transfer centre: January 2027",
+      "summary": "Clubs in Germany have from 1 January until 2 February 2027 (8pm CET) to complete their winter business. Find out who has joined and who has left the Bundesliga…",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-january-2027-40434",
+      "publishedAt": "2026-12-30T13:00:00Z",
       "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
-      "summary": "From Scotland's World Cup return to the Commonwealth Games in Glasgow, here are the pictures that tell the story of 2026 in Scottish sport.",
-      "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T12:27:57Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Quiz: How well do you remember the Championship in 2026?",
-      "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T12:18:13Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Freedman leaves role amid Premier League return links",
-      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T11:47:56Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -262,12 +312,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Benfica 3-1 Sporting Lisbon - Liga Portugal highlights - Sky Sports",
-      "summary": "Benfica 3-1 Sporting Lisbon - Liga Portugal highlights Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnVHbHNSNWN0WU1fVkkzd1JDTW50UXdMazhGUVJPX1lQTE95ckRDMzNQRGZueGV3MkhqOXlUNGNKcGRZOUJaRGhvdTEta0RDR0RvaTdmNXpkUHEyRmNmeU4zSndwZms5SlpUdlRkY3lNVC1Belh5d0pvZ3pRdDVnV0c4UWxmT0ZMS3Y5RFhtQlRMR3BFMHc4Uy1LOVFIZWZVWEFOcw?oc=5",
-      "publishedAt": "2026-12-30T09:02:37Z",
+      "title": "Official Bundesliga 2 transfer centre: January 2027",
+      "summary": "The winter transfer window is open from 1 January to 2 February 2027 (8pm CET). Check out all the comings and goings at the 18 clubs in Germany's second tier below...",
+      "url": "https://www.bundesliga.com/en/2bundesliga/news/official-bundesliga-2-second-division-transfer-centre-january-2027-40437",
+      "publishedAt": "2026-12-30T09:00:00Z",
       "time": "LATEST",
-      "source": "Primeira Liga English"
+      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -278,16 +328,6 @@
       "publishedAt": "2026-12-30T07:19:52Z",
       "time": "LATEST",
       "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Bundesliga January 2027 Transfer Primers | 1. FC Köln",
-      "summary": "The next installment of our Get German Football News \"Bundesliga January 2027 Transfer Primer\" series takes us to the cathedral city for a look at 1. FC Köln.",
-      "url": "https://www.getfootballnewsgermany.com/2026/koln-transfers-2027/",
-      "publishedAt": "2026-12-30T07:09:58Z",
-      "time": "LATEST",
-      "source": "Get German Football News"
     },
     {
       "mark": "NEWS",
@@ -322,12 +362,22 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Sky Bet League One results, table & stats",
-      "summary": "Huddersfield Town rescued a dramatic late point in a top of the table clash with Stockport County. Joe Taylor netted his 14th goal of the season to cancel out Jack Diamond's opener for the Hatters, with the sides remaining level on points heading into 2027. Robbie Savage's Peterborough United scored two late goals through Harry Leonard to snatch a comeback win over Reading, sparking raucous full-time scenes. Sheffield Wednesday thrashed Mansfield Town 5-0 at Hillsborough, while Bromley came from",
-      "url": "https://www.efl.com/news/2026/december/30/sky-bet-league-one-results--table---stats/",
-      "publishedAt": "2026-12-30T01:46:14Z",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T23:23:18Z",
       "time": "LATEST",
-      "source": "EFL"
+      "source": "BBC Sport Premier League"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T23:12:26Z",
+      "time": "LATEST",
+      "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
@@ -346,26 +396,6 @@
       "summary": "Enzo Maresca shares his thoughts on Manchester City's 0-0 draw with Everton at the Hill Dickinson Stadium in the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T23:02:12Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
-      "summary": "Hull City manager Sergej Jakirovic shares his thoughts after his side's 5-0 defeat at home to Leeds United in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T22:50:18Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
-      "summary": "Leeds United manager Daniel Farke reacts to his side's emphatic 5-0 away win over Hull City in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T22:47:31Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -398,36 +428,6 @@
       "publishedAt": "2026-12-29T15:29:53Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Vote for your Bundesliga Rookie of the Month for December 2026",
-      "summary": "The Bundesliga is once again highlighting its best young stars in 2026/27 with the Rookie of the Month award presented by Sorare. After winning the November 2026 vote, Bayer Leverkusen's Afonso Moreira is once again on the shortlist for December, alongside Elversberg's Francis Onyeka and Cologne's Mikey Moore.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/vote-rookie-of-the-month-2026-27-winners-sorare-39298",
-      "publishedAt": "2026-12-29T15:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "How the Bundesliga stars are spending their 2026/27 winter holidays",
-      "summary": "Whether courtside, on the slopes, or exploring the city, here's how the likes of Michael Olise, Alphonso Davies, and David Raum are spending their winter break ahead of the season's restart...",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560",
-      "publishedAt": "2026-12-29T13:28:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "2026 Bundesliga Advent Calendar: Door 25 to open soon!",
-      "summary": "Users in the Bundesliga app still have the chance to win great prizes with our 2026 Advent Calendar - with another chance from 4 January.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/advent-calender-2026-win-prizes-jerseys-tickets-40124",
-      "publishedAt": "2026-12-29T11:14:54Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
     },
     {
       "mark": "NEWS",
@@ -739,14 +739,14 @@
         "awayFull": "Capitals",
         "awayAbbrev": "WSH",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "awayScore": null,
+        "awayScore": 0,
         "home": "Islanders",
         "homeFull": "Islanders",
         "homeAbbrev": "NYI",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "homeScore": null,
-        "status": "Wed · 21:00",
-        "gameState": "FUT",
+        "homeScore": 2,
+        "status": "LIVE · P2 · 06:47",
+        "gameState": "LIVE",
         "url": "https://www.nhl.com/gamecenter/wsh-vs-nyi/2026/12/30/2026020637"
       },
       {
@@ -820,118 +820,99 @@
         "status": "Thu · 03:00",
         "gameState": "FUT",
         "url": "https://www.nhl.com/gamecenter/tor-vs-lak/2026/12/30/2026020641"
+      },
+      {
+        "id": "2026020642",
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T19:00:00Z",
+        "away": "Penguins",
+        "awayFull": "Penguins",
+        "awayAbbrev": "PIT",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "awayScore": null,
+        "home": "Senators",
+        "homeFull": "Senators",
+        "homeAbbrev": "OTT",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "homeScore": null,
+        "status": "Thu · 19:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/pit-vs-ott/2026/12/31/2026020642"
+      },
+      {
+        "id": "2026020643",
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T19:00:00Z",
+        "away": "Hurricanes",
+        "awayFull": "Hurricanes",
+        "awayAbbrev": "CAR",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "awayScore": null,
+        "home": "Red Wings",
+        "homeFull": "Red Wings",
+        "homeAbbrev": "DET",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+        "homeScore": null,
+        "status": "Thu · 19:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/car-vs-det/2026/12/31/2026020643"
+      },
+      {
+        "id": "2026020644",
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T19:00:00Z",
+        "away": "Canadiens",
+        "awayFull": "Canadiens",
+        "awayAbbrev": "MTL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "awayScore": null,
+        "home": "Lightning",
+        "homeFull": "Lightning",
+        "homeAbbrev": "TBL",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "homeScore": null,
+        "status": "Thu · 19:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/mtl-vs-tbl/2026/12/31/2026020644"
+      },
+      {
+        "id": "2026020645",
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T19:00:00Z",
+        "away": "Capitals",
+        "awayFull": "Capitals",
+        "awayAbbrev": "WSH",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+        "awayScore": null,
+        "home": "Blue Jackets",
+        "homeFull": "Blue Jackets",
+        "homeAbbrev": "CBJ",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "homeScore": null,
+        "status": "Thu · 19:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/wsh-vs-cbj/2026/12/31/2026020645"
+      },
+      {
+        "id": "2026020646",
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T20:00:00Z",
+        "away": "Blues",
+        "awayFull": "Blues",
+        "awayAbbrev": "STL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "awayScore": null,
+        "home": "Golden Knights",
+        "homeFull": "Golden Knights",
+        "homeAbbrev": "VGK",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "homeScore": null,
+        "status": "Thu · 20:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/stl-vs-vgk/2026/12/31/2026020646"
       }
     ],
-    "recentResults": [
-      {
-        "id": "2026020620",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T00:00:00Z",
-        "away": "Red Wings",
-        "awayFull": "Red Wings",
-        "awayAbbrev": "DET",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "awayScore": 6,
-        "home": "Sabres",
-        "homeFull": "Sabres",
-        "homeAbbrev": "BUF",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "homeScore": 2,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/det-vs-buf/2026/12/28/2026020620"
-      },
-      {
-        "id": "2026020621",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T00:00:00Z",
-        "away": "Predators",
-        "awayFull": "Predators",
-        "awayAbbrev": "NSH",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "awayScore": 2,
-        "home": "Panthers",
-        "homeFull": "Panthers",
-        "homeAbbrev": "FLA",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "homeScore": 3,
-        "status": "FINAL / OT",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/nsh-vs-fla/2026/12/28/2026020621"
-      },
-      {
-        "id": "2026020622",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T00:00:00Z",
-        "away": "Oilers",
-        "awayFull": "Oilers",
-        "awayAbbrev": "EDM",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "awayScore": 2,
-        "home": "Capitals",
-        "homeFull": "Capitals",
-        "homeAbbrev": "WSH",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "homeScore": 4,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/edm-vs-wsh/2026/12/28/2026020622"
-      },
-      {
-        "id": "2026020623",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T00:00:00Z",
-        "away": "Lightning",
-        "awayFull": "Lightning",
-        "awayAbbrev": "TBL",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "awayScore": 2,
-        "home": "Hurricanes",
-        "homeFull": "Hurricanes",
-        "homeAbbrev": "CAR",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "homeScore": 6,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/tbl-vs-car/2026/12/28/2026020623"
-      },
-      {
-        "id": "2026020624",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T00:00:00Z",
-        "away": "Sharks",
-        "awayFull": "Sharks",
-        "awayAbbrev": "SJS",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "awayScore": 5,
-        "home": "Jets",
-        "homeFull": "Jets",
-        "homeAbbrev": "WPG",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "homeScore": 0,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/sjs-vs-wpg/2026/12/28/2026020624"
-      },
-      {
-        "id": "2026020625",
-        "date": "2026-12-28",
-        "timestamp": "2026-12-29T02:30:00Z",
-        "away": "Kings",
-        "awayFull": "Kings",
-        "awayAbbrev": "LAK",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "awayScore": 3,
-        "home": "Canucks",
-        "homeFull": "Canucks",
-        "homeAbbrev": "VAN",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "homeScore": 2,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/lak-vs-van/2026/12/28/2026020625"
-      }
-    ],
+    "recentResults": [],
     "standings": {
       "east": [
         {
@@ -1450,9 +1431,29 @@
         }
       ]
     },
-    "updatedAt": "2026-12-30T16:37:51Z",
+    "updatedAt": "2026-12-30T22:30:14Z",
     "source": "NHL.com public Web API",
     "news": [
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Where to watch NHL Winter Classic -- Avalanche vs. Mammoth: TV channel, start time, odds and prediction",
+        "summary": "The Avs and Mammoth will do battle it out from Rice-Eccles Stadium in Salt Lake City",
+        "url": "https://www.cbssports.com/nhl/news/where-to-watch-nhl-winter-classic-2027-avalanche-vs-mammoth-tv-channel-start-time/",
+        "publishedAt": "2026-12-30T21:05:10Z",
+        "time": "LATEST",
+        "source": "CBS Sports NHL"
+      },
+      {
+        "mark": "NHL",
+        "category": "NHL news",
+        "title": "Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more",
+        "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
+        "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-miami-vs-utah-cfp-quarterfinal-knicks-vs-jazz-and-more/",
+        "publishedAt": "2026-12-30T20:19:48Z",
+        "time": "LATEST",
+        "source": "CBS Sports NHL"
+      },
       {
         "mark": "NHL",
         "category": "NHL news",
@@ -1492,30 +1493,10 @@
         "publishedAt": "2026-12-28T14:58:15Z",
         "time": "LATEST",
         "source": "CBS Sports NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "NHL Power Rankings: Sabres have the gift that keeps on giving in Zach Benson as they catch fire",
-        "summary": "The Sabres heating up for the holidays as we compare each team to a Christmas gift",
-        "url": "https://www.cbssports.com/nhl/news/nhl-power-rankings-sabres-zach-benson-christmas-2026/",
-        "publishedAt": "2026-12-23T15:42:15Z",
-        "time": "LATEST",
-        "source": "CBS Sports NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Today's top games to watch, best bets, odds: Mavericks vs. Warriors, Cure Bowl and more",
-        "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
-        "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-warriors-cure-bowl-and-more/",
-        "publishedAt": "2026-12-22T20:05:54Z",
-        "time": "LATEST",
-        "source": "CBS Sports NHL"
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2026-12-30T16:37:58Z"
+    "newsUpdatedAt": "2026-12-30T22:30:21Z"
   },
   "leagues": {
     "champions": {
@@ -1530,37 +1511,25 @@
       "emblem": "https://crests.football-data.org/PL.png",
       "scores": [
         [
-          "MUN",
-          "Man United",
-          null,
-          "SUN",
-          "Sunderland",
-          null,
-          "KO 19:30",
+          "FUL",
+          "Fulham",
+          1,
+          "ARS",
+          "Arsenal",
+          2,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/66.png",
-          "https://crests.football-data.org/71.png"
-        ],
-        [
-          "COV",
-          "Coventry City",
-          null,
-          "BRE",
-          "Brentford",
-          null,
-          "KO 19:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1076.png",
-          "https://crests.football-data.org/402.png"
+          "https://crests.football-data.org/63.png",
+          "https://crests.football-data.org/57.png"
         ],
         [
           "NEW",
           "Newcastle",
-          null,
+          2,
           "NOT",
           "Nottingham",
-          null,
-          "KO 19:30",
+          2,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/67.png",
           "https://crests.football-data.org/351.png"
@@ -1568,35 +1537,47 @@
         [
           "CRY",
           "Crystal Palace",
-          null,
+          0,
           "BOU",
           "Bournemouth",
-          null,
-          "KO 19:30",
+          2,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/354.png",
           "https://crests.football-data.org/bournemouth.png"
         ],
         [
-          "FUL",
-          "Fulham",
-          null,
-          "ARS",
-          "Arsenal",
-          null,
-          "KO 19:30",
+          "MUN",
+          "Man United",
+          2,
+          "SUN",
+          "Sunderland",
+          0,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/63.png",
-          "https://crests.football-data.org/57.png"
+          "https://crests.football-data.org/66.png",
+          "https://crests.football-data.org/71.png"
+        ],
+        [
+          "COV",
+          "Coventry City",
+          1,
+          "BRE",
+          "Brentford",
+          3,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1076.png",
+          "https://crests.football-data.org/402.png"
         ],
         [
           "IPS",
           "Ipswich Town",
-          null,
+          0,
           "CHE",
           "Chelsea",
-          null,
-          "KO 20:15",
+          4,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/349.png",
           "https://crests.football-data.org/61.png"
@@ -1604,11 +1585,11 @@
         [
           "AVL",
           "Aston Villa",
-          null,
+          2,
           "LIV",
           "Liverpool",
-          null,
-          "KO 20:15",
+          5,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/58.png",
           "https://crests.football-data.org/64.png"
@@ -1628,18 +1609,6 @@
           "https://crests.football-data.org/65.png"
         ],
         [
-          "TOT",
-          "Tottenham",
-          1,
-          "BHA",
-          "Brighton Hove",
-          1,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/73.png",
-          "https://crests.football-data.org/397.png"
-        ],
-        [
           "HUL",
           "Hull City",
           0,
@@ -1650,13 +1619,25 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/322.png",
           "https://crests.football-data.org/341.png"
+        ],
+        [
+          "TOT",
+          "Tottenham",
+          1,
+          "BHA",
+          "Brighton Hove",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/73.png",
+          "https://crests.football-data.org/397.png"
         ]
       ],
       "table": [
         [
           "Arsenal",
-          17,
-          38,
+          18,
+          41,
           "D",
           "D",
           "W",
@@ -1687,6 +1668,17 @@
           "https://crests.football-data.org/397.png"
         ],
         [
+          "Liverpool",
+          18,
+          33,
+          "D",
+          "W",
+          "D",
+          "W",
+          "D",
+          "https://crests.football-data.org/64.png"
+        ],
+        [
           "Leeds United",
           18,
           30,
@@ -1698,31 +1690,9 @@
           "https://crests.football-data.org/341.png"
         ],
         [
-          "Liverpool",
-          17,
-          30,
-          "D",
-          "W",
-          "D",
-          "W",
-          "D",
-          "https://crests.football-data.org/64.png"
-        ],
-        [
-          "Aston Villa",
-          17,
-          28,
-          "D",
-          "W",
-          "W",
-          "W",
-          "W",
-          "https://crests.football-data.org/58.png"
-        ],
-        [
           "Brentford",
-          17,
-          26,
+          18,
+          29,
           "W",
           "D",
           "W",
@@ -1732,8 +1702,8 @@
         ],
         [
           "Chelsea",
-          17,
-          26,
+          18,
+          29,
           "L",
           "W",
           "D",
@@ -1742,15 +1712,37 @@
           "https://crests.football-data.org/61.png"
         ],
         [
+          "Aston Villa",
+          18,
+          28,
+          "D",
+          "W",
+          "W",
+          "W",
+          "W",
+          "https://crests.football-data.org/58.png"
+        ],
+        [
           "Newcastle",
-          17,
-          25,
+          18,
+          26,
           "W",
           "L",
           "W",
           "W",
           "L",
           "https://crests.football-data.org/67.png"
+        ],
+        [
+          "Bournemouth",
+          18,
+          26,
+          "W",
+          "D",
+          "L",
+          "D",
+          "L",
+          "https://crests.football-data.org/bournemouth.png"
         ],
         [
           "Hull City",
@@ -1775,15 +1767,15 @@
           "https://crests.football-data.org/73.png"
         ],
         [
-          "Bournemouth",
-          17,
-          23,
+          "Nottingham",
+          18,
+          19,
           "W",
           "D",
-          "L",
           "D",
+          "W",
           "L",
-          "https://crests.football-data.org/bournemouth.png"
+          "https://crests.football-data.org/351.png"
         ],
         [
           "Everton",
@@ -1797,19 +1789,19 @@
           "https://crests.football-data.org/62.png"
         ],
         [
-          "Nottingham",
-          17,
+          "Man United",
           18,
-          "W",
-          "D",
-          "D",
-          "W",
+          17,
           "L",
-          "https://crests.football-data.org/351.png"
+          "L",
+          "L",
+          "L",
+          "W",
+          "https://crests.football-data.org/66.png"
         ],
         [
           "Sunderland",
-          17,
+          18,
           17,
           "L",
           "W",
@@ -1820,7 +1812,7 @@
         ],
         [
           "Coventry City",
-          17,
+          18,
           16,
           "L",
           "W",
@@ -1830,19 +1822,8 @@
           "https://crests.football-data.org/1076.png"
         ],
         [
-          "Man United",
-          17,
-          14,
-          "L",
-          "L",
-          "L",
-          "L",
-          "W",
-          "https://crests.football-data.org/66.png"
-        ],
-        [
           "Fulham",
-          17,
+          18,
           13,
           "D",
           "D",
@@ -1853,7 +1834,7 @@
         ],
         [
           "Crystal Palace",
-          17,
+          18,
           13,
           "L",
           "L",
@@ -1864,7 +1845,7 @@
         ],
         [
           "Ipswich Town",
-          17,
+          18,
           13,
           "D",
           "L",
@@ -1890,90 +1871,6 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/384.png",
           "https://crests.football-data.org/76.png"
-        ],
-        [
-          "SWA",
-          "Swansea",
-          null,
-          "CHA",
-          "Charlton",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/348.png"
-        ],
-        [
-          "DER",
-          "Derby County",
-          null,
-          "BLA",
-          "Blackburn",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/342.png",
-          "https://crests.football-data.org/59.png"
-        ],
-        [
-          "MID",
-          "Middlesbrough",
-          null,
-          "PNE",
-          "Preston NE",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/343.png",
-          "https://crests.football-data.org/1081.png"
-        ],
-        [
-          "WBA",
-          "West Brom",
-          null,
-          "STK",
-          "Stoke",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/74.png",
-          "https://crests.football-data.org/70.png"
-        ],
-        [
-          "WAT",
-          "Watford",
-          null,
-          "QPR",
-          "QPR",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/346.png",
-          "https://crests.football-data.org/69.png"
-        ],
-        [
-          "WRE",
-          "Wrexham",
-          null,
-          "BOL",
-          "Bolton",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/404.png",
-          "https://crests.football-data.org/60.png"
-        ],
-        [
-          "BIR",
-          "Birmingham",
-          null,
-          "POR",
-          "Portsmouth",
-          null,
-          "Fri 01 · KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/332.png",
-          "https://crests.football-data.org/325.png"
         ],
         [
           "SOU",
@@ -2010,6 +1907,90 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/68.png",
           "https://crests.football-data.org/1126.png"
+        ],
+        [
+          "WRE",
+          "Wrexham",
+          null,
+          "BOL",
+          "Bolton",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/404.png",
+          "https://crests.football-data.org/60.png"
+        ],
+        [
+          "BIR",
+          "Birmingham",
+          null,
+          "POR",
+          "Portsmouth",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/332.png",
+          "https://crests.football-data.org/325.png"
+        ],
+        [
+          "WBA",
+          "West Brom",
+          null,
+          "STK",
+          "Stoke",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/74.png",
+          "https://crests.football-data.org/70.png"
+        ],
+        [
+          "WAT",
+          "Watford",
+          null,
+          "QPR",
+          "QPR",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/346.png",
+          "https://crests.football-data.org/69.png"
+        ],
+        [
+          "SWA",
+          "Swansea",
+          null,
+          "CHA",
+          "Charlton",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/348.png"
+        ],
+        [
+          "DER",
+          "Derby County",
+          null,
+          "BLA",
+          "Blackburn",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/342.png",
+          "https://crests.football-data.org/59.png"
+        ],
+        [
+          "MID",
+          "Middlesbrough",
+          null,
+          "PNE",
+          "Preston NE",
+          null,
+          "Fri 01 · KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/343.png",
+          "https://crests.football-data.org/1081.png"
         ],
         [
           "BUR",
@@ -2050,52 +2031,28 @@
           "https://crests.football-data.org/715.png"
         ],
         [
-          "BRI",
-          "Bristol City",
+          "WAT",
+          "Watford",
           0,
-          "STK",
-          "Stoke",
+          "WOL",
+          "Wolverhampton",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/346.png",
+          "https://crests.football-data.org/76.png"
+        ],
+        [
+          "MID",
+          "Middlesbrough",
           3,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/387.png",
-          "https://crests.football-data.org/70.png"
-        ],
-        [
-          "BUR",
-          "Burnley",
-          1,
-          "LIN",
-          "Lincoln City",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/328.png",
-          "https://crests.football-data.org/1126.png"
-        ],
-        [
-          "SWA",
-          "Swansea",
-          2,
-          "QPR",
-          "QPR",
+          "BOL",
+          "Bolton",
           2,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/72.png",
-          "https://crests.football-data.org/69.png"
-        ],
-        [
-          "WBA",
-          "West Brom",
-          0,
-          "PNE",
-          "Preston NE",
-          6,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/74.png",
-          "https://crests.football-data.org/1081.png"
+          "https://crests.football-data.org/343.png",
+          "https://crests.football-data.org/60.png"
         ],
         [
           "NOR",
@@ -2134,28 +2091,52 @@
           "https://crests.football-data.org/325.png"
         ],
         [
-          "WAT",
-          "Watford",
+          "WBA",
+          "West Brom",
           0,
-          "WOL",
-          "Wolverhampton",
+          "PNE",
+          "Preston NE",
+          6,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/74.png",
+          "https://crests.football-data.org/1081.png"
+        ],
+        [
+          "BRI",
+          "Bristol City",
+          0,
+          "STK",
+          "Stoke",
+          3,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/387.png",
+          "https://crests.football-data.org/70.png"
+        ],
+        [
+          "BUR",
+          "Burnley",
+          1,
+          "LIN",
+          "Lincoln City",
           0,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/346.png",
-          "https://crests.football-data.org/76.png"
+          "https://crests.football-data.org/328.png",
+          "https://crests.football-data.org/1126.png"
         ],
         [
-          "MID",
-          "Middlesbrough",
-          3,
-          "BOL",
-          "Bolton",
+          "SWA",
+          "Swansea",
+          2,
+          "QPR",
+          "QPR",
           2,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/343.png",
-          "https://crests.football-data.org/60.png"
+          "https://crests.football-data.org/72.png",
+          "https://crests.football-data.org/69.png"
         ],
         [
           "WRE",
@@ -2444,11 +2425,11 @@
         [
           "EST",
           "Estoril Praia",
-          null,
+          1,
           "ALV",
           "Alverca",
-          null,
-          "KO 20:15",
+          1,
+          "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/582.png",
           "https://crests.football-data.org/7822.png"
@@ -2571,8 +2552,8 @@
         ],
         [
           "Alverca",
-          15,
-          18,
+          16,
+          19,
           "",
           "W",
           "W",
@@ -2670,8 +2651,8 @@
         ],
         [
           "Estoril Praia",
-          14,
-          6,
+          15,
+          7,
           "",
           "L",
           "D",
@@ -3110,16 +3091,16 @@
           "https://crests.football-data.org/516.png"
         ],
         [
-          "ASM",
-          "Monaco",
+          "TOU",
+          "Toulouse",
           null,
-          "NIC",
-          "Nice",
+          "ANG",
+          "Angers SCO",
           null,
           "Sat 02 · KO 20:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/548.png",
-          "https://crests.football-data.org/522.png"
+          "https://crests.football-data.org/511.png",
+          "https://crests.football-data.org/532.png"
         ],
         [
           "FCL",
@@ -3146,16 +3127,16 @@
           "https://crests.football-data.org/529.png"
         ],
         [
-          "TOU",
-          "Toulouse",
+          "ASM",
+          "Monaco",
           null,
-          "ANG",
-          "Angers SCO",
+          "NIC",
+          "Nice",
           null,
           "Sat 02 · KO 20:00",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/511.png",
-          "https://crests.football-data.org/532.png"
+          "https://crests.football-data.org/548.png",
+          "https://crests.football-data.org/522.png"
         ],
         [
           "LMF",
@@ -3170,18 +3151,6 @@
           "https://crests.football-data.org/523.png"
         ],
         [
-          "PFC",
-          "Paris FC",
-          null,
-          "HAC",
-          "Le Havre",
-          null,
-          "Sun 03 · KO 16:15",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/1045.png",
-          "https://crests.football-data.org/533.png"
-        ],
-        [
           "LIL",
           "Lille",
           null,
@@ -3192,6 +3161,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/521.png",
           "https://crests.football-data.org/576.png"
+        ],
+        [
+          "PFC",
+          "Paris FC",
+          null,
+          "HAC",
+          "Le Havre",
+          null,
+          "Sun 03 · KO 16:15",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/1045.png",
+          "https://crests.football-data.org/533.png"
         ],
         [
           "RCL",
@@ -3425,18 +3406,6 @@
           "https://crests.football-data.org/107.png"
         ],
         [
-          "TOR",
-          "Torino",
-          null,
-          "VEN",
-          "Venezia FC",
-          null,
-          "Sat 02 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/586.png",
-          "https://crests.football-data.org/454.png"
-        ],
-        [
           "FIO",
           "Fiorentina",
           null,
@@ -3447,6 +3416,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/99.png",
           "https://crests.football-data.org/110.png"
+        ],
+        [
+          "TOR",
+          "Torino",
+          null,
+          "VEN",
+          "Venezia FC",
+          null,
+          "Sat 02 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/586.png",
+          "https://crests.football-data.org/454.png"
         ],
         [
           "ROM",
@@ -3485,18 +3466,6 @@
           "https://crests.football-data.org/471.png"
         ],
         [
-          "COM",
-          "Como 1907",
-          null,
-          "USL",
-          "Lecce",
-          null,
-          "Sun 03 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/7397.png",
-          "https://crests.football-data.org/5890.png"
-        ],
-        [
           "UDI",
           "Udinese",
           null,
@@ -3507,6 +3476,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/115.png",
           "https://crests.football-data.org/102.png"
+        ],
+        [
+          "COM",
+          "Como 1907",
+          null,
+          "USL",
+          "Lecce",
+          null,
+          "Sun 03 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/7397.png",
+          "https://crests.football-data.org/5890.png"
         ],
         [
           "PAR",
@@ -3834,18 +3815,6 @@
           "https://crests.football-data.org/82.png"
         ],
         [
-          "SAN",
-          "Santander",
-          null,
-          "ATH",
-          "Athletic",
-          null,
-          "Sun 03 · KO 17:30",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/5335.png",
-          "https://crests.football-data.org/77.png"
-        ],
-        [
           "MAL",
           "Málaga",
           null,
@@ -3856,6 +3825,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/84.png",
           "https://crests.football-data.org/285.png"
+        ],
+        [
+          "SAN",
+          "Santander",
+          null,
+          "ATH",
+          "Athletic",
+          null,
+          "Sun 03 · KO 17:30",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/5335.png",
+          "https://crests.football-data.org/77.png"
         ],
         [
           "CEL",
@@ -4095,7 +4076,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2026-12-30T16:37:58Z",
+  "newsUpdatedAt": "2026-12-30T22:30:21Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -4177,7 +4158,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2026-12-30T16:38:03Z"
+    "updatedAt": "2026-12-30T22:30:25Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4315,38 +4296,88 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2026-12-30T16:38:03Z",
-    "updatedAt": "2026-12-30T16:38:03Z",
+    "championsUpdatedAt": "2026-12-30T22:30:25Z",
+    "updatedAt": "2026-12-30T22:30:25Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Will Ospreay Shares That He Spent Almost A Month Flying In 2026",
-        "summary": "Will Ospreay has shared a look at the amount of hours that he spent flying between the US, the UK and Japan in 2026. Wrestlers travel for their profession all the time, with independent wrestlers usually traveling around their home country for events all the time. For talent in major companies such as WWE, AEW…",
-        "url": "https://www.fightful.com/wrestling-news/will-ospreay-shares-that-he-spent-almost-a-month-flying-in-2026",
-        "publishedAt": "2026-12-30T16:34:51Z",
-        "time": "3 MIN AGO",
+        "title": "Danhausen Named Pro Wrestling Tees Top Seller Of 2026",
+        "summary": "Danhausen continues to move merchandise. Pro Wrestling Tees put out its top 25 sellers of 2026, and WWE superstar Danhausen was at the top of the list. He was followed by Kenny Omega, Randy Savage, Kyle Fletcher, and MJF. Danhausen was signed by WWE in March and no new merchandise was released through PWTees following…",
+        "url": "https://www.fightful.com/wrestling-news/danhausen-named-pro-wrestling-tees-top-seller-of-2026",
+        "publishedAt": "2026-12-30T22:25:41Z",
+        "time": "4 MIN AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE Holiday Live Tour From Detroit, MI Results (12/29)",
-        "summary": "WWE held a live event on December 29 from Little Caesars Arena in Detroit, MI. Full results (courtesy of Wrestling Bodyslam) are below. WWE Holiday Live Tour From Detroit, MI Results (12/29) WWE Intercontinental Championship: Chad Gable (c) def. Ethan Page Kelani Jordan & Becky Lynch def. Judgment Day (Roxane Perez & Raquel Rodriguez) Joe…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-holiday-live-tour-from-detroit-mi-results-12-29",
-        "publishedAt": "2026-12-30T15:50:42Z",
-        "time": "47 MIN AGO",
+        "title": "NXT's Lizzy Rain Returns To PROGRESS Wrestling",
+        "summary": "Lizzy Rain returns to PROGRESS. PROGRESS Wrestling presented its Chapter 201: Unboxing IX: Snow Mercy event on December 30th at the Electric Ballroom in London, England. There was a six-woman tag main event, and making her surprise return to the promotion was current WWE NXT talent Lizzy Rain f.k.a. Rayne Leverkusen. Rain teamed with Nikki…",
+        "url": "https://www.fightful.com/wrestling-news/nxts-lizzy-rain-returns-to-progress-wrestling",
+        "publishedAt": "2026-12-30T22:25:01Z",
+        "time": "5 MIN AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Avery Styles Says He's Also On A WWE ID Deal",
-        "summary": "Avery Styles confirms he's under a WWE ID deal. Speaking with Doc Gallows & Karl Anderson on Talk N Shop, Styles revealed he's under a WWE ID contract along with his TNA Wrestling deal. \"I also have a WWE ID (contract). I don't know if my dad would want me to say that. I wrestling…",
-        "url": "https://www.fightful.com/wrestling-news/avery-styles-says-hes-also-on-a-wwe-id-deal",
-        "publishedAt": "2026-12-30T15:18:15Z",
+        "title": "Avery Styles Wishes AJ Styles Got A Retirement Tour",
+        "summary": "AJ Styles called it a career at WWE Royal Rumble 2026 when he lost to Gunther with his career on the line. Unlike John Cena and Hiroshi Tanahashi, who retired within the same time frame of Styles, he didn't do a big retirement tour where it was clear that he would be having his last…",
+        "url": "https://www.fightful.com/wrestling-news/avery-styles-wishes-aj-styles-got-a-retirement-tour",
+        "publishedAt": "2026-12-30T21:20:48Z",
         "time": "1 HR AGO",
         "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Former WWE On USA Social Media Employee Opens Up About Job Rules, Helpful Talent, & More",
+        "summary": "A former WWE On USA social media employee is providing some information about his former job. Kyle Lewis took to social media on Wednesday, December 30 to reveal some behind-the-scenes information about his time with the brand. In what may be a shocking turn of events, Lewis noted that WWE didn't have many notes for…",
+        "url": "https://www.fightful.com/wrestling-news/former-wwe-on-usa-social-media-employee-opens-up-about-job-rules-helpful-talent-more",
+        "publishedAt": "2026-12-30T21:13:40Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Health Update On WWE HOFer Ricky Morton",
+        "summary": "WWE Hall of Famer Ricky Morton provides an update on his health, revealing that he is home from the hospital and recovering from his ailments",
+        "url": "https://www.wrestlinginc.com/2360452/wwe-ricky-morton-health-update-home-hospital/",
+        "publishedAt": "2026-12-30T21:12:42Z",
+        "time": "1 HR AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Avery Styles Says He Would've Set Up Chairs If Asked, 'None Of It Was True'",
+        "summary": "Over SummerSlam weekend, Arik Cannon claimed that Avery Styles didn’t help set up chairs at the GCW event in Minnesota. In response to Natalya saying in an interview that Avery wanted to pay his dues, Cannon wrote, “As someone who watched this kid skirt away from helping with a single thing at this very show…I’d…",
+        "url": "https://www.fightful.com/wrestling-news/avery-styles-says-he-wouldve-set-up-chairs-if-asked-none-of-it-was-true",
+        "publishedAt": "2026-12-30T21:07:58Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Kevin Owens Details Match With Steve Austin Coming Together",
+        "summary": "For the first time in 19 years, Steve Austin returned to the ring at WrestleMania 38, taking on Kevin Owens in the main event of night one of the event. Fightful had reported in February 2022 that WWE had made overtures towards Austin for him to appear and get physical at WrestleMania 38 in Texas.…",
+        "url": "https://www.fightful.com/wrestling-news/kevin-owens-details-match-with-steve-austin-coming-together",
+        "publishedAt": "2026-12-30T20:59:19Z",
+        "time": "1 HR AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Kairi Elaborates On WWE Departure",
+        "summary": "Former WWE star elaborates on her WWE departure for the first time since she was released last April, admitting it took time for her to process",
+        "url": "https://www.wrestlinginc.com/2360176/wwe-kairi-sane-elaborates-departure-unfulfilled-potential/",
+        "publishedAt": "2026-12-30T18:02:58Z",
+        "time": "4 HRS AGO",
+        "source": "Wrestling Inc"
       },
       {
         "mark": "WWE",
@@ -4355,7 +4386,7 @@
         "summary": "WWE legend Kevin Nash doesn't think it was a wise decision for a top AEW star to take a nasty fall during his match at the Worlds End pay-per-view.",
         "url": "https://www.wrestlinginc.com/2359758/wwe-hofer-kevin-nash-aew-star-f-mark-worlds-end-bump/",
         "publishedAt": "2026-12-30T14:30:00Z",
-        "time": "2 HRS AGO",
+        "time": "8 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4365,7 +4396,7 @@
         "summary": "WWE Hall of Famer Stephanie McMahon describes her close relationship with the late Andre The Giant.",
         "url": "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting/",
         "publishedAt": "2026-12-30T13:30:00Z",
-        "time": "3 HRS AGO",
+        "time": "9 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4375,7 +4406,7 @@
         "summary": "The last WWE NXT Loved & Hateds for 2026.",
         "url": "https://www.wrestlinginc.com/2359717/wwe-nxt-december-29-2026-3-things-hated-loved-opinion-review/",
         "publishedAt": "2026-12-30T07:52:18Z",
-        "time": "8 HRS AGO",
+        "time": "14 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4385,7 +4416,7 @@
         "summary": "\"WWE NXT\" is kicking off the new year with a bang, with two major women's championship matches now slated to take place in 2027.",
         "url": "https://www.wrestlinginc.com/2359674/wwe-nxt-sets-two-major-womens-title-matches/",
         "publishedAt": "2026-12-30T02:55:28Z",
-        "time": "13 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4395,7 +4426,7 @@
         "summary": "Kevin Nash remembers the less-than-ideal standards of WWE's medical staff in the 90s.",
         "url": "https://www.wrestlinginc.com/2357053/kevin-nash-wwe-doctor-on-site-diesel/",
         "publishedAt": "2026-12-30T02:00:00Z",
-        "time": "14 HRS AGO",
+        "time": "20 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4405,7 +4436,7 @@
         "summary": "Noam Dar and Romeo Moreno's first NXT Tag Team Title defense proved successful as they overcame Vanity Project on \"WWE NXT.\"",
         "url": "https://www.wrestlinginc.com/2359668/ultranueva-retain-wwe-nxt-tag-team-titles/",
         "publishedAt": "2026-12-30T01:41:38Z",
-        "time": "14 HRS AGO",
+        "time": "20 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4415,7 +4446,7 @@
         "summary": "This is Wrestling Inc.'s live coverage of the last \"WWE NXT\" of 2026.",
         "url": "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results/",
         "publishedAt": "2026-12-30T01:16:49Z",
-        "time": "15 HRS AGO",
+        "time": "21 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4425,57 +4456,7 @@
         "summary": "WWE Raw's December 21 episode, the last Raw before Christmas, betters its viewership from the two Raws that took place the week earlier on December 14",
         "url": "https://www.wrestlinginc.com/2359576/wwe-raw-viewership-ratings-december-21-2026/",
         "publishedAt": "2026-12-29T22:57:42Z",
-        "time": "17 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Dave Meltzer & Bryan Alvarez Speculate On Roman Reigns' WWE Return, First Match Back",
-        "summary": "Dave Meltzer and Bryan Alvarez speculate on Roman Reigns' WWE return and his first match back, with both agreeing the latter will be at the Royal Rumble",
-        "url": "https://www.wrestlinginc.com/2359534/wwe-roman-reigns-dave-meltzer-bryan-alvarez-speculate-return-first-match-back/",
-        "publishedAt": "2026-12-29T22:18:40Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE NXT Stalwart Shawn Spears Posts Possible Retirement Announcement",
-        "summary": "Former NXT North American Champion Shawn Spears seemingly hints at retirement from in-ring competition.",
-        "url": "https://www.wrestlinginc.com/2359519/wwe-nxt-stalwart-shawn-spears-posts-possible-retirement-announcement/",
-        "publishedAt": "2026-12-29T22:05:23Z",
-        "time": "18 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Club WWE To Stream Live Event Featuring Rey Mysterio's Final MSG Match",
-        "summary": "WWE announces that their Club WWE service will stream the live event featuring Rey Mysterio's final Madison Square Garden match on Wednesday night",
-        "url": "https://www.wrestlinginc.com/2359466/wwe-club-rey-mysterio-stream-live-event-final-madison-square-garden-msg-match/",
-        "publishedAt": "2026-12-29T21:20:44Z",
-        "time": "19 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Backstage Report On Tyra Mae Steele's WWE Departure",
-        "summary": "Dave Meltzer provides some insight into Tyra Mae Steele's WWE departure earlier this year after Steele commented on her WWE tenure in a social media post",
-        "url": "https://www.wrestlinginc.com/2359397/wwe-tyra-mae-steele-tamyra-mensah-stock-backstage-report-departure/",
-        "publishedAt": "2026-12-29T20:32:08Z",
-        "time": "20 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Additional Details On Bayley's WWE Contract Negotiations, Potential Future",
-        "summary": "Bayley is once again the subject of contract rumors and Fightful Select has provided more details about her potential future as well as contract negotiations.",
-        "url": "https://www.wrestlinginc.com/2359274/wwe-bayley-additional-details-contract-negotiations-potential-future/",
-        "publishedAt": "2026-12-29T19:11:32Z",
-        "time": "21 HRS AGO",
+        "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
