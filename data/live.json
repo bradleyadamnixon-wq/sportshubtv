@@ -1,7 +1,7 @@
 {
   "status": "live",
-  "updatedAt": "2027-01-01T04:00:43Z",
-  "tablesUpdatedAt": "2027-01-01T04:00:43Z",
+  "updatedAt": "2027-01-01T12:36:03Z",
+  "tablesUpdatedAt": "2027-01-01T12:36:02Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
@@ -9,6 +9,226 @@
   "logosSource": "Football-Data.org team and competition crests",
   "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+      "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Luke January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82. Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "publishedAt": "2027-01-01T12:15:13Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Khvicha Kvaratskhelia – PSG’s man for the big occasion",
+      "summary": "Khvicha Kvaratskhelia enjoyed a remarkable 2026, establishing himself as one of the most influential attacking players in European football. The Paris Saint-Germain winger played a central role in the club’s…",
+      "url": "https://www.getfootballnewsfrance.com/2027/profile-khvicha-kvaratskhelia-psgs-man-for-the-big-occasion/",
+      "publishedAt": "2027-01-01T12:10:37Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "summary": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work The Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty. Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup. The clock is ticking towards the 47th minute and Aymeric Laporte is certain he ",
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "publishedAt": "2027-01-01T12:00:18Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Millwall vs Wolves LIVE!",
+      "summary": "",
+      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Official Bundesliga 2 transfer centre: January 2027",
+      "summary": "The winter transfer window is open from 1 January to 2 February 2027 (8pm CET). Check out all the comings and goings at the 18 clubs in Germany's second tier below...",
+      "url": "https://www.bundesliga.com/en/2bundesliga/news/official-bundesliga-2-second-division-transfer-centre-january-2027-40437",
+      "publishedAt": "2027-01-01T11:56:32Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Official Bundesliga transfer centre: January 2027",
+      "summary": "Clubs in Germany have from 1 January until 2 February 2027 (8pm CET) to complete their winter business. Find out who has joined and who has left the Bundesliga…",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-january-2027-40434",
+      "publishedAt": "2027-01-01T11:50:00Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Monaco’s Lamine Camara favours Liverpool switch",
+      "summary": "Lamine Camara, who celebrates his 23rd birthday today, favours a move to Liverpool, Nice-Matin understands. The Senegal international is also the subject of renewed interest from Chelsea, whom he almost…",
+      "url": "https://www.getfootballnewsfrance.com/2027/monacos-lamine-camara-favours-liverpool-switch/",
+      "publishedAt": "2027-01-01T11:40:35Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "EFL latest: Former Brighton winger March joins Charlton",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "publishedAt": "2027-01-01T11:36:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "All done deals from January 2027",
+      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:35:03Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Man City latest: 'No one has asked to leave club,' says Maresca",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2027-01-01T11:34:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich. The defender made the first of 119 Wrexham appearances in February 1966. Continue reading...",
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "publishedAt": "2027-01-01T11:33:45Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "How the Bundesliga stars are spending their 2026/27 winter holidays",
+      "summary": "Whether courtside, on the slopes, or exploring the city, here's how the likes of Michael Olise, Alphonso Davies, and David Raum are spending their winter break ahead of the season's restart...",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560",
+      "publishedAt": "2027-01-01T11:17:53Z",
+      "time": "LATEST",
+      "source": "Bundesliga.com"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Three players to watch for potential free Serie A transfers in 2027",
+      "summary": "The new year has begun, and it’s the perfect time to look at players whose...",
+      "url": "https://football-italia.net/3-players-watch-potential-free-2027-moves/",
+      "publishedAt": "2027-01-01T11:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+      "summary": "The new year begins with plenty of Serie A action, with three rounds being played...",
+      "url": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv/",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The surprise contenders in Europe's top leagues",
+      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T09:50:10Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Premier League predictor - play and see how the table could look!",
+      "summary": "",
+      "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+      "publishedAt": "2027-01-01T09:30:00Z",
+      "time": "LATEST",
+      "source": "Sky Sports"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PROFILE | Journeyman forward Louis Mafouta finally makes impact in Ligue 1",
+      "summary": "Louis Mafouta hadn’t previously made an impact in France’s top flight. A journeyman in the lower tiers, his only previous stint came at FC Metz during the 2021/22 season. He…",
+      "url": "https://www.getfootballnewsfrance.com/2027/profile-journeyman-forward-louis-mafouta-finally-makes-impact-in-ligue-1/",
+      "publishedAt": "2027-01-01T09:08:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+      "summary": "Fabio Capello has had a look ahead to 2027 and has predicted what the remainder...",
+      "url": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs/",
+      "publishedAt": "2027-01-01T09:00:00Z",
+      "time": "LATEST",
+      "source": "Football Italia"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T08:50:27Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Real Madrid start 2027 without Courtois and Endrick after training-ground injuries",
+      "summary": "Thibaut Courtois has a grade-two ankle sprain, and Endrick has a broken foot that needs surgery. Real Madrid now face Getafe and CE Europa without their first-choice goalkeeper while sitting eight points behind Barcelona. The post Real Madrid start 2027 without Courtois and Endrick after training-ground injuries appeared first on Football España .",
+      "url": "https://www.football-espana.net/2027/01/01/real-madrid-start-2027-without-courtois-and-endrick-after-training-ground-injuries",
+      "publishedAt": "2027-01-01T08:28:29Z",
+      "time": "LATEST",
+      "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "The key player who never gets Wrexham headlines",
+      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T08:25:39Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Liga Portugal Bwin results 2016/17: all fixtures and scores - www.footballtransfers.com",
+      "summary": "Liga Portugal Bwin results 2016/17: all fixtures and scores www.footballtransfers.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkp6ZzAyeXpiMjRTdVgwNTh2Z1A5OW9BUkk2THF0bFM2cDZjWTNSY1FILWVVMmFlNkY4QVlRZ0I1MnB5dTZzY0MzR0s2V3U4bTFoQzkzS2pHd0RmeDJtWjhhUHQtODZlLTVTS2pyWm1MdkpWQ2FBWVFJOXlmYm1kZjNRQnNTTzlhLWpITVQ1MU5Dck9SRkhicFlVTG15NVE?oc=5",
+      "publishedAt": "2027-01-01T01:48:49Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
     {
       "mark": "NEWS",
       "category": "Football news",
@@ -22,32 +242,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Su",
-      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "publishedAt": "2027-01-01T00:00:05Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Bundesliga January 2027 Transfer Primers | The full 18-club-index",
       "summary": "Our full January 2027 Bundesliga Transfer Primer index brings together all 18 installments from this year's Get German Football News series.",
       "url": "https://www.getfootballnewsgermany.com/2026/bundesliga-january-2027-transfer-primers-index/",
       "publishedAt": "2026-12-31T22:18:43Z",
       "time": "LATEST",
       "source": "Get German Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "publishedAt": "2026-12-31T22:14:30Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -72,52 +272,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
-      "summary": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team. Popovic led the Australians to ⁠the knockout ⁠rounds ​of the World Cup in July, losing on penalties to Egypt in the last ⁠32, but announced on Monday he was standing down from the role following prot",
-      "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
-      "publishedAt": "2026-12-31T21:28:55Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:39:11Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:03:49Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "The Biggest Stories That Shaped Portuguese Football in 2026 - beIN SPORTS",
       "summary": "The Biggest Stories That Shaped Portuguese Football in 2026 beIN SPORTS",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWk5ySnJoaWswZ0dXV3ZWNUZOMkxrbTkxZzhlTTYxTjdUeUFLUnJHcGswUFhQc2hEUXk4a2NmS2JVMDNLbjRYUkpTRVlUbnRncERiVDVxeFVvZTdUWEFyQkxfSkJFeTFaMnB1UVltNmx2TFBzbXVtMHNGY1RFZnRCTHBVXzFqRlVTY2hyY1dqak1zYXVEOU1XQWdCX09Ga3NNV09xYTRxelN3MnhQLVp4cjhOdUcySDVSYWxzZzZmbGgyVjd6SlM2Rl9qVU9IakFvR0czRUt3?oc=5",
       "publishedAt": "2026-12-31T20:00:00Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Black football pioneer Stacey dies aged 82",
-      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T19:48:17Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
     },
     {
       "mark": "NEWS",
@@ -132,42 +292,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "The men's footballers who could be on the move in January",
-      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T19:07:30Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait",
       "summary": "Como will not sell Jacobo Ramón in January despite interest from Arsenal and Chelsea, but...",
       "url": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
       "publishedAt": "2026-12-31T19:00:00Z",
       "time": "LATEST",
       "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | Charlie Cresswell’s ‘scary decision’ pays dividends",
-      "summary": "Charlie Cresswell has never sought to stay in his comfort zone. Leaving it doesn’t come without apprehension, however. “Leaving England is such a scary, scary decision,” the Englishman told us…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-charlie-cresswells-scary-decision-pays-dividends/",
-      "publishedAt": "2026-12-31T18:54:44Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "PROFILE | PSG captain Marquinhos postpones inevitable transition",
-      "summary": "“I will give everything to stay at Paris Saint-Germain as long as possible,” said Marquinhos in November 2025. Having won the UEFA Champions League, the Brazilian’s days looked numbered. The…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-psg-captain-marquinhos-postpones-inevitable-transition/",
-      "publishedAt": "2026-12-31T18:38:00Z",
-      "time": "LATEST",
-      "source": "Get French Football News"
     },
     {
       "mark": "NEWS",
@@ -192,82 +322,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "PROFILE | Moussa Niakhaté – Lyon’s gamble pays off",
-      "summary": "Eyebrows were raised when Olympique Lyonnais broke their transfer record to sign Moussa Niakhaté from Nottingham Forest in July 2024. The €31.9m fee represented a significant investment, particularly for a…",
-      "url": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
-      "publishedAt": "2026-12-31T17:39:11Z",
+      "title": "Liga Portugal Bwin results 2013/14: all fixtures and scores - www.footballtransfers.com",
+      "summary": "Liga Portugal Bwin results 2013/14: all fixtures and scores www.footballtransfers.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGNUZ1pVVVFRN2ZMZm8xSnV2eHJ1RVBaNS1zNTV4cGtMTlAzeTZjSlNCenFmWlJEUU9KYXJacnFMR2Y3bC12VGZXLWhHZjhXM1NOYzE4dUdjdVV1RTFsU1VmNFBlcllTYmt5eUFiSDJQYmtiT1NoMDFfNmE2RU00dE4tQnZSLU83dEVQdjl4WkZPUjdIU1JNQ3lCWU9OUGM?oc=5",
+      "publishedAt": "2026-12-31T16:19:05Z",
       "time": "LATEST",
-      "source": "Get French Football News"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-31T17:18:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Gary Neville Podcast: Man Utd have turned a corner",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-      "publishedAt": "2026-12-31T17:10:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-31T17:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Everton latest: Offer made for Espanyol striker",
-      "summary": "",
-      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "publishedAt": "2026-12-31T17:00:00Z",
-      "time": "LATEST",
-      "source": "Sky Sports"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Lazio reject €40m Isaksen offer as Premier League clubs circle",
-      "summary": "Lazio have turned down a €40m offer from the Premier League for Gustav Isaksen, with...",
-      "url": "https://football-italia.net/lazio-reject-e40m-isaksen-offer-premier-league/",
-      "publishedAt": "2026-12-31T17:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
-      "summary": "Miralem Pjanic has explained how a group of senior players taught him the meaning of...",
-      "url": "https://football-italia.net/pjanic-juventus-senior-players-taught-us/",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
-      "summary": "Fabio Capello has shared his thoughts following Alessandro Del Piero’s recent proposal to reduce the...",
-      "url": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal/",
-      "publishedAt": "2026-12-31T15:00:00Z",
-      "time": "LATEST",
-      "source": "Football Italia"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -292,22 +352,12 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Liga Portugal Bwin transfers 2019/20 - www.footballtransfers.com",
-      "summary": "Liga Portugal Bwin transfers 2019/20 www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFlBcDNvZlRrWVdOTXRubnBiNFZRSXQxTXFvb1RXcE5xcXBMcUJnNXcwRVVvOEZQcHlyMlB1NU1zcXlLaFR4cVNvZ0xwVU5RVVdobnR2NXdCSWVWQjhScnlQeGhLMEhBYW11UHFyRDczRHVlUVQ1aE9lZDBNeHhGSW9qR01WdFlMYkhwcHhkTXp5aS0xMzhQcXk0OFViM2V4X1E?oc=5",
-      "publishedAt": "2026-12-31T04:04:59Z",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T23:45:38Z",
       "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "FC Felgueiras 1932 vs Estrela Amadora Preview and Tips - Football.com",
-      "summary": "FC Felgueiras 1932 vs Estrela Amadora Preview and Tips Football.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibEFjN2JKYUt2SXRvekF3TWVCcXlWTHRGUTRvUnVjWkc1M0NFYmt6d1BVeV90Mmtld2hrMDV2UV91Q05fRHJmeG9TalMtNjBr?oc=5",
-      "publishedAt": "2026-12-31T01:46:30Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
+      "source": "BBC Sport Premier League"
     },
     {
       "mark": "NEWS",
@@ -336,16 +386,6 @@
       "summary": "Sunderland manager Regis Le Bris reacts to his side's 2-0 defeat to Manchester United at Old Trafford in the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnz0k0kjo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T23:12:38Z",
-      "time": "LATEST",
-      "source": "BBC Sport Premier League"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
-      "summary": "Arsenal manager Mikel Arteta reacts after his side come from behind to beat Fulham 2-1 and move six points clear at the top of the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T22:59:23Z",
       "time": "LATEST",
       "source": "BBC Sport Premier League"
     },
@@ -392,36 +432,6 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "How Manuel Baum got Augsburg hitting new heights",
-      "summary": "Quietly going about his business at Augsburg, Manuel Baum has transformed the Bavarians from relegation candidates into European contenders in his 12 months in the job, with his team just five points behind fifth-placed RB Leipzig heading into 2027.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/augsburg-hitting-new-heights-under-manuel-baum-40576",
-      "publishedAt": "2026-12-30T13:52:35Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Official Bundesliga transfer centre: January 2027",
-      "summary": "Clubs in Germany have from 1 January until 2 February 2027 (8pm CET) to complete their winter business. Find out who has joined and who has left the Bundesliga…",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-january-2027-40434",
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Vote for your Bundesliga Player of the Month for December 2026",
-      "summary": "The Bundesliga is once again presenting the official Player of the Month award for the 2026/27 season. The vote has been conducted in cooperation with official licensing partner EA SPORTS since 2018/19. Bayer Munich pair Tom Bischof and Nathaniel Brown are joined on the December shortlist by Hoffenheim duo Adam Hložek and Adam Daghim, as well as Stefan Posch and Can Uzun.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/vote-player-of-the-month-2026-27-ea-sports-winners-39299",
-      "publishedAt": "2026-12-30T11:00:00Z",
-      "time": "LATEST",
-      "source": "Bundesliga.com"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
       "title": "Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal",
       "summary": "Real Madrid have loaned academy midfielder Thiago Pitarch to Racing de Santander until 30 June 2027, with no option to buy. The 19-year-old has barely featured under Mourinho this season and now has a chance of six months of Primera División football. The post Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/30/real-madrid-loan-thiago-pitarch-to-racing-after-mourinho-drops-his-refusal",
@@ -446,16 +456,6 @@
       "summary": "Barcelona dominated LaLiga's 2025/26 awards gala in Dubai, while Real Madrid talents Arda Güler and Carlos Espí took the other two prizes. The ceremony came days before the Espanyol derby, the fixture in which Joan García made his winning save. The post Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/29/barcelona-take-three-of-five-laliga-2025-26-awards-as-yamal-eyes-espanyol-derby-return",
       "publishedAt": "2026-12-29T07:18:26Z",
-      "time": "LATEST",
-      "source": "Football España"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Levante move early for little-used Porto defender Prpić with €7 million option",
-      "summary": "Levante, 18th and one point from safety, have signed Porto centre-back Dominik Prpić on loan before the winter window opens. The deal gives Luís Castro a new defender at little upfront cost, with the loan fee reportedly tied to how much he plays. The post Levante move early for little-used Porto defender Prpić with €7 million option appeared first on Football España .",
-      "url": "https://www.football-espana.net/2026/12/28/levante-move-early-for-little-used-porto-defender-prpic-with-e7-million-option",
-      "publishedAt": "2026-12-28T07:18:32Z",
       "time": "LATEST",
       "source": "Football España"
     },
@@ -667,14 +667,14 @@
         "awayFull": "Rangers",
         "awayAbbrev": "NYR",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "awayScore": 3,
+        "awayScore": 5,
         "home": "Stars",
         "homeFull": "Stars",
         "homeAbbrev": "DAL",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
         "homeScore": 4,
-        "status": "LIVE · P2 · 05:44",
-        "gameState": "LIVE",
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/nyr-vs-dal/2026/12/31/2026020649"
       },
       {
@@ -1033,13 +1033,29 @@
           "streakCount": 1
         },
         {
+          "name": "New York Rangers",
+          "abbrev": "NYR",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+          "divisionAbbrev": "M",
+          "divisionName": "Metropolitan",
+          "divisionRank": 3,
+          "conferenceRank": 6,
+          "gamesPlayed": 41,
+          "wins": 22,
+          "losses": 16,
+          "otLosses": 3,
+          "points": 47,
+          "streakCode": "W",
+          "streakCount": 4
+        },
+        {
           "name": "Washington Capitals",
           "abbrev": "WSH",
           "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
           "divisionAbbrev": "M",
           "divisionName": "Metropolitan",
-          "divisionRank": 3,
-          "conferenceRank": 6,
+          "divisionRank": 4,
+          "conferenceRank": 7,
           "gamesPlayed": 38,
           "wins": 23,
           "losses": 15,
@@ -1055,7 +1071,7 @@
           "divisionAbbrev": "A",
           "divisionName": "Atlantic",
           "divisionRank": 4,
-          "conferenceRank": 7,
+          "conferenceRank": 8,
           "gamesPlayed": 40,
           "wins": 20,
           "losses": 14,
@@ -1071,7 +1087,7 @@
           "divisionAbbrev": "A",
           "divisionName": "Atlantic",
           "divisionRank": 5,
-          "conferenceRank": 8,
+          "conferenceRank": 9,
           "gamesPlayed": 41,
           "wins": 20,
           "losses": 15,
@@ -1079,22 +1095,6 @@
           "points": 46,
           "streakCode": "L",
           "streakCount": 1
-        },
-        {
-          "name": "New York Rangers",
-          "abbrev": "NYR",
-          "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-          "divisionAbbrev": "M",
-          "divisionName": "Metropolitan",
-          "divisionRank": 4,
-          "conferenceRank": 9,
-          "gamesPlayed": 40,
-          "wins": 21,
-          "losses": 16,
-          "otLosses": 3,
-          "points": 45,
-          "streakCode": "W",
-          "streakCount": 3
         },
         {
           "name": "New York Islanders",
@@ -1330,13 +1330,13 @@
           "divisionName": "Central",
           "divisionRank": 6,
           "conferenceRank": 8,
-          "gamesPlayed": 38,
+          "gamesPlayed": 39,
           "wins": 22,
-          "losses": 13,
+          "losses": 14,
           "otLosses": 3,
           "points": 47,
           "streakCode": "L",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Winnipeg Jets",
@@ -1468,7 +1468,7 @@
         }
       ]
     },
-    "updatedAt": "2027-01-01T04:00:43Z",
+    "updatedAt": "2027-01-01T12:36:03Z",
     "source": "NHL.com public Web API",
     "news": [
       {
@@ -1533,7 +1533,7 @@
       }
     ],
     "newsSource": "CBS Sports NHL",
-    "newsUpdatedAt": "2027-01-01T04:00:50Z"
+    "newsUpdatedAt": "2027-01-01T12:36:09Z"
   },
   "leagues": {
     "champions": {
@@ -2899,18 +2899,6 @@
           "https://crests.football-data.org/516.png"
         ],
         [
-          "ASM",
-          "Monaco",
-          null,
-          "NIC",
-          "Nice",
-          null,
-          "Sat 02 · KO 20:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/548.png",
-          "https://crests.football-data.org/522.png"
-        ],
-        [
           "FCL",
           "Lorient",
           null,
@@ -2933,6 +2921,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/531.png",
           "https://crests.football-data.org/529.png"
+        ],
+        [
+          "ASM",
+          "Monaco",
+          null,
+          "NIC",
+          "Nice",
+          null,
+          "Sat 02 · KO 20:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/548.png",
+          "https://crests.football-data.org/522.png"
         ],
         [
           "TOU",
@@ -3214,18 +3214,6 @@
           "https://crests.football-data.org/107.png"
         ],
         [
-          "FIO",
-          "Fiorentina",
-          null,
-          "LAZ",
-          "Lazio",
-          null,
-          "Sat 02 · KO 14:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/99.png",
-          "https://crests.football-data.org/110.png"
-        ],
-        [
           "TOR",
           "Torino",
           null,
@@ -3236,6 +3224,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/586.png",
           "https://crests.football-data.org/454.png"
+        ],
+        [
+          "FIO",
+          "Fiorentina",
+          null,
+          "LAZ",
+          "Lazio",
+          null,
+          "Sat 02 · KO 14:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/99.png",
+          "https://crests.football-data.org/110.png"
         ],
         [
           "ROM",
@@ -3884,7 +3884,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2027-01-01T04:00:50Z",
+  "newsUpdatedAt": "2027-01-01T12:36:09Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3966,7 +3966,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2027-01-01T04:00:52Z"
+    "updatedAt": "2027-01-01T12:36:15Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4104,9 +4104,19 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2027-01-01T04:00:52Z",
-    "updatedAt": "2027-01-01T04:00:52Z",
+    "championsUpdatedAt": "2027-01-01T12:36:15Z",
+    "updatedAt": "2027-01-01T12:36:15Z",
     "news": [
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Karen Q (Wendy Choo) Returns To ROH",
+        "summary": "Karen Q (Wendy Choo in WWE) is back in ROH. Karen made her return on the December 31 episode of the program, stating that her goal was to takeover the ROH women's division. She noted that the last time she was in ROH, there was no ROH Women's Championship. She last wrestled in ROH in…",
+        "url": "https://www.fightful.com/wrestling-news/karen-q-wendy-choo-returns-to-roh",
+        "publishedAt": "2027-01-01T04:28:04Z",
+        "time": "8 HRS AGO",
+        "source": "Fightful"
+      },
       {
         "mark": "WWE",
         "category": "WWE news",
@@ -4114,7 +4124,7 @@
         "summary": "Chad Gable opens up about his long-running friendship with Otis, with whom he once reigned as a WWE Raw Tag Team Champion.",
         "url": "https://www.wrestlinginc.com/2357048/wwe-chad-gable-otis-details-long-running-friendship/",
         "publishedAt": "2027-01-01T02:00:00Z",
-        "time": "2 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4124,7 +4134,7 @@
         "summary": "TNT Champion Darby Allin says talents that viewed All Elite Wrestling as a stepping stone have since been washed out of the company.",
         "url": "https://www.wrestlinginc.com/2361494/aew-wwe-darby-allin-washed-out-wrestlers-stepping-stone/",
         "publishedAt": "2027-01-01T01:34:12Z",
-        "time": "2 HRS AGO",
+        "time": "11 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4134,7 +4144,7 @@
         "summary": "WWE officials are reportedly considering a pair of former stars as potential opponents for Rey Mysterio along his retirement tour.",
         "url": "https://www.wrestlinginc.com/2361480/wwe-rey-mysterio-rob-van-dam-chavo-guerrero-considering-former-stars-retirement-tour/",
         "publishedAt": "2027-01-01T00:29:56Z",
-        "time": "3 HRS AGO",
+        "time": "12 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4144,7 +4154,7 @@
         "summary": "Details on Maggie Lee and TNA. Fightful Select reports, \"Maggie Lee (M by Elegance) is still with TNA and was at the recent tapings. A WWE source told @FightfulSelect that they would explore interest when she is available, but they believe she still has time on her deal.\" Full details are available for subscribers Maggie…",
         "url": "https://www.fightful.com/wrestling-news/update-on-the-tna-status-of-maggie-lee",
         "publishedAt": "2026-12-31T21:22:29Z",
-        "time": "6 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -4154,7 +4164,7 @@
         "summary": "Kevin Owens spent years on the independent scene, becoming one of the top names in ROH before making it to NXT and then the main roster. A veteran of over two decades, Owens has seen it all in wrestling, having absolute classics and some matches that may have fallen short. Speaking to Rick Rubin on…",
         "url": "https://www.fightful.com/wrestling-news/kevin-owens-explains-the-difference-between-a-wrestler-and-a-worker-believes-passion-for-being-a-good-worker-has-fallen-off",
         "publishedAt": "2026-12-31T21:17:46Z",
-        "time": "6 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Fightful"
       },
       {
@@ -4164,38 +4174,8 @@
         "summary": "A new report reveals that WWE is expected to make their \"best effort\" to re-sign Bayley, though whether it will be enough to retain her remains a mystery",
         "url": "https://www.wrestlinginc.com/2361384/wwe-bayley-expected-make-best-effort-re-sign/",
         "publishedAt": "2026-12-31T21:04:56Z",
-        "time": "6 HRS AGO",
+        "time": "15 HRS AGO",
         "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Stephanie McMahon Announces Final Episode Of 'What's Your Story?' Podcast",
-        "summary": "Stephanie McMahon is getting out of the podcast game. On Thursday, Stephanie McMahon announced that the final episode of \"What's Your Story?\" will air on Friday, January 1. The podcast was part of the WWE and Fanatics podcast network and launched in April 2025. The series featured Stephanie interviewing various wrestlers and personalities, diving into…",
-        "url": "https://www.fightful.com/wrestling-news/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast",
-        "publishedAt": "2026-12-31T20:24:29Z",
-        "time": "7 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Wants To Use Hornswoggle Again In The Future",
-        "summary": "WWE fans, get ready for more Hornswoggle. WrestleVotes Radio on Fightful Select is reporting that WWE wants to use Hornswoggle more in the near future, as the company was happy with the social media reaction to his Christmas Day return. The internal expectation is that we should be seeing more of Hornswoggle down the line.…",
-        "url": "https://www.fightful.com/wrestling-news/wwe-wants-to-use-hornswoggle-again-in-the-future",
-        "publishedAt": "2026-12-31T19:38:51Z",
-        "time": "8 HRS AGO",
-        "source": "Fightful"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "WWE Has Explored Rob Van Dam And Chavo Guerrero As Potential Retirement Tour Opponents For Rey Mysterio",
-        "summary": "Rey Mysterio could share the ring with some familiar names in 2027. WrestleVotes Radio on Fightful Select is reporting that both Rob Van Dam and Chavo Guerrero have been discussed as potential opponents for Rey Mysterio on his upcoming retirement tour. Fans can subscribe to Fightful Select to check out this week’s full episode of…",
-        "url": "https://www.fightful.com/wrestling-news/346350-wwe-rey-mysterio",
-        "publishedAt": "2026-12-31T19:36:45Z",
-        "time": "8 HRS AGO",
-        "source": "Fightful"
       },
       {
         "mark": "WWE",
@@ -4204,7 +4184,7 @@
         "summary": "WWE's Titus O'Neil refutes the idea that his former boss Vince McMahon is not a racist, though he does also refer to McMahon as \"f***ing crazy\"",
         "url": "https://www.wrestlinginc.com/2361235/wwe-titus-oneil-vince-mcmahon-not-racist-crazy/",
         "publishedAt": "2026-12-31T18:45:43Z",
-        "time": "9 HRS AGO",
+        "time": "17 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4214,7 +4194,7 @@
         "summary": "Avery Styles confirms that he also has a WWE ID contract in addition to his deal with TNA, and that he plans to challenge for the WWE ID Championship",
         "url": "https://www.wrestlinginc.com/2361188/tna-wwe-id-avery-styles-confirms-deal-working/",
         "publishedAt": "2026-12-31T17:53:52Z",
-        "time": "10 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4224,7 +4204,7 @@
         "summary": "New information is out on why Bayley's WWE Women's World Championship match against Liv Morgan was scrapped at Madison Square Garden this past Saturday.",
         "url": "https://www.wrestlinginc.com/2361149/wwe-bayley-backstage-report-title-match-pulled-live-event/",
         "publishedAt": "2026-12-31T17:22:04Z",
-        "time": "10 HRS AGO",
+        "time": "19 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4234,7 +4214,7 @@
         "summary": "Former WWE & UFC star Ronda Rousey shared the news of her pregnancy on Instagram on Thursday. This will be her third child with husband, Travis Browne.",
         "url": "https://www.wrestlinginc.com/2361063/wwe-ronda-rousey-announces-expecting-third-child/",
         "publishedAt": "2026-12-31T16:23:33Z",
-        "time": "11 HRS AGO",
+        "time": "20 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4244,7 +4224,7 @@
         "summary": "Wrestling legend Matt Hardy candidly describes the backstage bullying The Miz endured during his earlier years.",
         "url": "https://www.wrestlinginc.com/2357042/wwe-matt-hardy-hazing-miz/",
         "publishedAt": "2026-12-31T13:30:00Z",
-        "time": "14 HRS AGO",
+        "time": "23 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
