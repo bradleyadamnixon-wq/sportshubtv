@@ -1,19 +1,79 @@
 {
   "status": "live",
-  "updatedAt": "2027-01-02T01:32:09Z",
-  "tablesUpdatedAt": "2027-01-02T01:32:08Z",
+  "updatedAt": "2027-01-02T08:25:58Z",
+  "tablesUpdatedAt": "2027-01-02T08:25:58Z",
   "formsSchemaVersion": 2,
   "scoreSource": "football-data.org",
   "scoreDelay": "delayed",
   "logosEnabled": true,
   "logosSource": "Football-Data.org team and competition crests",
-  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España",
+  "newsSource": "English football: BBC Sport · BBC Sport Premier League · BBC Sport Champions League · EFL · Primeira Liga English · Sky Sports · The Guardian · Bundesliga.com · Get German Football News · Football Italia · Football España · Get French Football News · Get Belgian & Dutch Football News",
   "news": [
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic Good morning all and Happy New Year! Dom here, still full from festive leftovers and having eaten far too much chocolate, but buzzing to the brim about another bumper day of football on the way. How will 2027 get under way in Premier League terms? What will be the big stories away from the English top flight? Will Manchester United start it the way they started (and finished) 202",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "publishedAt": "2027-01-02T08:10:41Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "summary": "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for football The countdown to the 2027 World Cup is on and in Brazil we are ready to welcome you with open arms. We do not know how many people will attend but early ticket sales suggest it is going to be one big party . Even before the general sale opened more than one million tickets had been sold. If you are looking for a month filled with football, music, cult",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "publishedAt": "2027-01-02T08:00:44Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "summary": "Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 games Seldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers. Celtic will cross Glasgow on Sunday with opprobrium swirling around Martin O’Neill. Meanwhile, Derek McInnes is less than half a season from reaching his holy grail at Rangers. Point-missing is something of an art within Scottish football. It has reared its head again ar",
+      "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+      "publishedAt": "2027-01-02T08:00:44Z",
+      "time": "LATEST",
+      "source": "The Guardian"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:37:08Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:33:31Z",
+      "time": "LATEST",
+      "source": "BBC Sport"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Why did PSG’s Vitinha win the GFFN 100 2026?",
+      "summary": "In December, Vitinha told The Guardian that he wasn’t “a No.6 in most teams”; it just so happens that he is a No.6 in the best midfield in the world. …",
+      "url": "https://www.getfootballnewsfrance.com/2027/why-did-psgs-vitinha-win-the-gffn-100-2026/",
+      "publishedAt": "2027-01-01T23:55:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T23:51:39Z",
       "time": "LATEST",
@@ -48,36 +108,6 @@
       "publishedAt": "2027-01-01T23:17:56Z",
       "time": "LATEST",
       "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "My family received death threats - Calvert-Lewin",
-      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T23:00:55Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Everton have been in more difficult positions before - Moyes",
-      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T22:55:23Z",
-      "time": "LATEST",
-      "source": "BBC Sport"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
-      "summary": "Manchester City to decide on Donnarumma on Saturday Arsenal manager says midfielder can ‘raise temperature’ Continue reading...",
-      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-      "publishedAt": "2027-01-01T22:30:46Z",
-      "time": "LATEST",
-      "source": "The Guardian"
     },
     {
       "mark": "NEWS",
@@ -142,12 +172,72 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Official | RC Lens terminate Franjo Ivanovic’s loan move",
+      "summary": "Franjo Ivanovic’s (23) loan move to RC Lens has been cut short, prompting the Croatian international to return to parent club SL Benfica, both clubs have announced. Ivanovic made a…",
+      "url": "https://www.getfootballnewsfrance.com/2027/official-rc-lens-terminate-franjo-ivanovics-loan-move/",
+      "publishedAt": "2027-01-01T20:41:12Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Karlsruhe confirm trial for veteran Bundesliga striker Ihlas Bebou (32)",
       "summary": "Karlsruher SC have confirmed that former Hoffenheim striker Ihlas Bebou will be given a trial with the 2. Bundesliga outfit.",
       "url": "https://www.getfootballnewsgermany.com/2027/ihlas-bebou-karlsruhe-trial/",
       "publishedAt": "2027-01-01T20:26:02Z",
       "time": "LATEST",
       "source": "Get German Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Liga Portugal Bwin 2005/06 final table: champions - www.footballtransfers.com",
+      "summary": "Liga Portugal Bwin 2005/06 final table: champions www.footballtransfers.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1dVUE9Qay12d3JnbV9HRjRSYVNwTWNINFd2Z3N3ZXE5SV9ob1UxdUhWckJqNUpNSmZJd2ZEZk9wa0QtakJQdGpTcHVGbThETnVDSUxZQ01yT0ExYzdZbWhyRW1EcXd1SGFQM3lyZlhiM212Xzd0S3ZqU1BJWlpzcjhlTEpQbWREcE11S3RTbjlRNG11?oc=5",
+      "publishedAt": "2027-01-01T20:23:45Z",
+      "time": "LATEST",
+      "source": "Primeira Liga English"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "AS Roma loanee Robinio Vaz to leave Hull City",
+      "summary": "AS Roma loanee Robinio Vaz (19) is expected to leave Hull City FC during the 2027 winter transfer window, according to Foot Mercato. Hull City manager Sergej Jakirovic revealed on…",
+      "url": "https://www.getfootballnewsfrance.com/2027/as-roma-loanee-robinio-vaz-to-leave-hull-city/",
+      "publishedAt": "2027-01-01T20:22:00Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Ajax considering recalling former Borussia Dortmund striker from loan spell at FC Andorra",
+      "summary": "According to Mounir Boualin, Ajax are considering bringing back Julian Rijkhoff from his loan spell in Spain with FC Andorra. The striker, formerly of Borussia Dortmund, has struggled for game…",
+      "url": "https://getfootballnewsbene.com/ajax-considering-recalling-former-borussia-dortmund-striker-from-loan-spell-at-fc-andorra/",
+      "publishedAt": "2027-01-01T20:10:01Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "PSG target Kenan Yildiz rejects Arsenal move",
+      "summary": "Juventus winger Kenan Yildiz (21) favours a move to PSG rather than joining Arsenal, according to Foot Mercato. The Türkiye international striker is courted by the back-to-back UEFA Champions League…",
+      "url": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/",
+      "publishedAt": "2027-01-01T19:56:36Z",
+      "time": "LATEST",
+      "source": "Get French Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Willem II confirm departure of young striker back to Manchester United",
+      "summary": "Willem II have announced that young striker Chido Obi back to Manchester United. The teenager had been on loan at the struggling Eredivisie club from a struggling Manchester United but…",
+      "url": "https://getfootballnewsbene.com/willem-ii-confirm-departure-of-young-striker-back-to-manchester-united/",
+      "publishedAt": "2027-01-01T19:55:35Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -204,8 +294,8 @@
       "category": "Football news",
       "title": "Primeira Liga Table: Football Scores, Results & Fixtures - TNT Sports",
       "summary": "Primeira Liga Table: Football Scores, Results & Fixtures TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDM0UWxlcWxuOExCbmpjQlB1WXNMeXVTaWo4TVhkOXlsREtNVGR4amctZlZSUlpfckhEb1dHLVYyNHYwdGFJdklHRDBKcDY0c2JNNk1MZnMyNGRzY243RjRZalJiRlhubHB3cERMbXFWN1U4b1ktZ3pBQ1FITmZRZ0VZLUtaTmhQTFp2b29kZFZ5QnBCSWlZT21MazZfQWhGRjd4eUd1MDJhcDRQS2xPVjY0Y2FraFVpMlNWdg?oc=5",
-      "publishedAt": "2027-01-01T18:08:35Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUE4X2J3YjZwRFpDUlp0QU0zN0JyUXNhSmdsTlFSeXRPVFFlZ3poVTJzYnRRODFoM1JOQTVjYmN2X1hwLWVHNFd4MUd3Qkk3R3BLckRmN213U1FpalFtYmNOREN6MXRvLXc3czhHYjJNamIzUlB6LXU5XzQ5X2tDMlhkQXFKOWxYVzlsempRUmZmRDJaLTZFQlNmclp1VTd3V3ZyQjVqQzRIVkg2ME9CU2FFMU5QSi1pT0otQw?oc=5",
+      "publishedAt": "2027-01-01T18:39:29Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
@@ -222,32 +312,22 @@
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-      "summary": "West Brom defeat Stoke and leapfrog them to second Burnley come from two down to beat Sheffield United Middlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg. The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net. Continue reading...",
-      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-      "publishedAt": "2027-01-01T17:53:33Z",
-      "time": "LATEST",
-      "source": "The Guardian"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Rio Ave FC - Moreirense Live - Primeira Liga: Football Scores & Highlights - 10/01/2027 - TNT Sports",
-      "summary": "Rio Ave FC - Moreirense Live - Primeira Liga: Football Scores & Highlights - 10/01/2027 TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTlZX1FsWjVBSlg1RnlXQ1JWNkRBdHAtbXMtaEJlaTdPUHVKZzB6eFh0eWZFSTl3eU43S1VvVDhoWWpkWHFUNzV4NElRYU9UYTY1N3hnOXJFUk5xbW15M3NjU2hFNTlHTU55LTA4UmkwY3l3XzN1WFdlSUlodHB1bjQ4cjNZQ3JNMms3M1YwYkt4YnNtZmlkeXZtYkY0dDdha09EUHEyaGs?oc=5",
-      "publishedAt": "2027-01-01T17:27:27Z",
+      "title": "Académico de Viseu - Casa Pia AC Live - Primeira Liga: Football Scores & Highlights - 10/01/2027 - TNT Sports",
+      "summary": "Académico de Viseu - Casa Pia AC Live - Primeira Liga: Football Scores & Highlights - 10/01/2027 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnNERGdScDZCeFhfYW5Oa0dsdTlZYmJZdW1INGdCTnJZemlFUlJweURMLTZBSVRweG1pYklzMmNac0c0dDhDVjIxWVFFZFNQeUZ5NWtTMWNqb2JwWTNlaXJqb2l4UlVEUzNQdzBsLXNFRk9yUWVXZmltYlRudFhMNW4wVUZhY3poLU10TE4wRVZydjBEcldwTTVKcGpRRjVwdlV5ZWtmcng5U1liQnNaMTJQVGs?oc=5",
+      "publishedAt": "2027-01-01T17:45:58Z",
       "time": "LATEST",
       "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
       "category": "Football news",
-      "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-      "summary": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the establishment has christened him Ciderman. Bristol City require a saviour to maintain their Championship status and the early signs, chiefly a swarming second-half performance, were positi",
-      "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
-      "publishedAt": "2027-01-01T17:10:35Z",
+      "title": "FC Famalicão - Vitória Guimarães Live - Primeira Liga: Football Scores & Highlights - 11/01/2027 - TNT Sports",
+      "summary": "FC Famalicão - Vitória Guimarães Live - Primeira Liga: Football Scores & Highlights - 11/01/2027 TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0xQaUx2MmlHQ21DZVpiSTMxbndodk9qMGh4M3FBcUtwb0hrd0JuZ1A5anpVQmZIdHpXMG4zV3N2Nk52NnFrcHV1TFpGYjhmZVJmQkgyOHNRMVg1U2VrZDQtdVpkZXdVWUU4VWwtbTFwSlU1bnltdUllel9WcVN4bnRXeFBFaFg4YVVtTE9LX3cwUUgzOVJkNHBQenZWQkx6Njl2QzF2YmVGdHpKdmNOSmM2N2I?oc=5",
+      "publishedAt": "2027-01-01T17:35:58Z",
       "time": "LATEST",
-      "source": "The Guardian"
+      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -278,26 +358,6 @@
       "publishedAt": "2027-01-01T16:00:00Z",
       "time": "LATEST",
       "source": "Football Italia"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Liga Portugal Bwin 2016/17 final table: champions - www.footballtransfers.com",
-      "summary": "Liga Portugal Bwin 2016/17 final table: champions www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZi1rVnI2amc5T0NPcVZrcDNSeFl1ekhGcG04MmdIaGp2RXNBYmJ5dV9QS0JPRF9ibnBzZXVVLW1QaUZZTWxwTU9mMkpJVVNkUmJyajJ0R01HRjF1NFoxNDdJNWhQb2pPMEtsY0cwNVBlb2p4WXVSSFF2eUU0Sm1jVW1jdWJlV0I3eGplNTd6OUk0Y1Zo?oc=5",
-      "publishedAt": "2027-01-01T12:44:16Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
-    },
-    {
-      "mark": "NEWS",
-      "category": "Football news",
-      "title": "Liga Portugal Bwin 2006/07 final table: champions - www.footballtransfers.com",
-      "summary": "Liga Portugal Bwin 2006/07 final table: champions www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3VCMExYMlA2UHR1VFhzR2J5UU81MjJTVGE0U2tEVDliUU5faFJDVkFpMVRyOVV0eTdaYUJONWJSVVgzMjF5SzhuWDNiZFJPbHNpT01zUThMOFJ4M0RrVnA0YWg2SU5Na1QydUJqcnVwa09hRS1OOWY3V0tPa1hLMmxtVzBFTGs5Q0RFbkZqYkY5OTVW?oc=5",
-      "publishedAt": "2027-01-01T12:33:56Z",
-      "time": "LATEST",
-      "source": "Primeira Liga English"
     },
     {
       "mark": "NEWS",
@@ -402,12 +462,32 @@
     {
       "mark": "NEWS",
       "category": "Football news",
+      "title": "Zulte Waregem choose to stick with Steve Colpaert after Michael Beale’s departure",
+      "summary": "Zulte Waregem have decided that Steve Colpaert will be their head coach until the end of the season. Colpaert took over after Michael Beale decided to leave the club. The…",
+      "url": "https://getfootballnewsbene.com/zulte-waregem-choose-to-stick-with-steve-colpaert-after-michael-beales-departure/",
+      "publishedAt": "2026-12-29T16:58:07Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
       "title": "Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return",
       "summary": "Barcelona dominated LaLiga's 2025/26 awards gala in Dubai, while Real Madrid talents Arda Güler and Carlos Espí took the other two prizes. The ceremony came days before the Espanyol derby, the fixture in which Joan García made his winning save. The post Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return appeared first on Football España .",
       "url": "https://www.football-espana.net/2026/12/29/barcelona-take-three-of-five-laliga-2025-26-awards-as-yamal-eyes-espanyol-derby-return",
       "publishedAt": "2026-12-29T07:18:26Z",
       "time": "LATEST",
       "source": "Football España"
+    },
+    {
+      "mark": "NEWS",
+      "category": "Football news",
+      "title": "Feyenoord announce Pascal Jansen as new boss with 18-month contract",
+      "summary": "In something of a festive announcement, Pascal Jansen has been declared the new Feyenoord boss.",
+      "url": "https://getfootballnewsbene.com/feyenoord-announce-pascal-jansen-as-new-boss-with-18-month-contract/",
+      "publishedAt": "2026-12-26T12:21:28Z",
+      "time": "LATEST",
+      "source": "Get Belgian & Dutch Football News"
     },
     {
       "mark": "NEWS",
@@ -453,24 +533,6 @@
   "nhl": {
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Hockey_League_shield_%282%29.svg",
     "scores": [
-      {
-        "id": "2026020649",
-        "date": "2026-12-31",
-        "timestamp": "2027-01-01T02:00:00Z",
-        "away": "Rangers",
-        "awayFull": "Rangers",
-        "awayAbbrev": "NYR",
-        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "awayScore": 5,
-        "home": "Stars",
-        "homeFull": "Stars",
-        "homeAbbrev": "DAL",
-        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "homeScore": 4,
-        "status": "FINAL",
-        "gameState": "OFF",
-        "url": "https://www.nhl.com/gamecenter/nyr-vs-dal/2026/12/31/2026020649"
-      },
       {
         "id": "2026020650",
         "date": "2027-01-01",
@@ -551,14 +613,14 @@
         "awayFull": "Wild",
         "awayAbbrev": "MIN",
         "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "awayScore": 4,
+        "awayScore": 5,
         "home": "Penguins",
         "homeFull": "Penguins",
         "homeAbbrev": "PIT",
         "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
         "homeScore": 2,
-        "status": "LIVE · P3 · 04:06",
-        "gameState": "CRIT",
+        "status": "FINAL",
+        "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/min-vs-pit/2027/01/01/2026020654"
       },
       {
@@ -740,6 +802,78 @@
         "status": "Sun · 01:00",
         "gameState": "FUT",
         "url": "https://www.nhl.com/gamecenter/chi-vs-dal/2027/01/02/2026020664"
+      },
+      {
+        "id": "2026020665",
+        "date": "2027-01-02",
+        "timestamp": "2027-01-03T02:00:00Z",
+        "away": "Devils",
+        "awayFull": "Devils",
+        "awayAbbrev": "NJD",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "awayScore": null,
+        "home": "Kings",
+        "homeFull": "Kings",
+        "homeAbbrev": "LAK",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "homeScore": null,
+        "status": "Sun · 02:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/njd-vs-lak/2027/01/02/2026020665"
+      },
+      {
+        "id": "2026020666",
+        "date": "2027-01-02",
+        "timestamp": "2027-01-03T03:00:00Z",
+        "away": "Canucks",
+        "awayFull": "Canucks",
+        "awayAbbrev": "VAN",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "awayScore": null,
+        "home": "Mammoth",
+        "homeFull": "Mammoth",
+        "homeAbbrev": "UTA",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "homeScore": null,
+        "status": "Sun · 03:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/van-vs-uta/2027/01/02/2026020666"
+      },
+      {
+        "id": "2026020667",
+        "date": "2027-01-02",
+        "timestamp": "2027-01-03T03:00:00Z",
+        "away": "Avalanche",
+        "awayFull": "Avalanche",
+        "awayAbbrev": "COL",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "awayScore": null,
+        "home": "Golden Knights",
+        "homeFull": "Golden Knights",
+        "homeAbbrev": "VGK",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "homeScore": null,
+        "status": "Sun · 03:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/col-vs-vgk/2027/01/02/2026020667"
+      },
+      {
+        "id": "2026020668",
+        "date": "2027-01-02",
+        "timestamp": "2027-01-03T03:00:00Z",
+        "away": "Islanders",
+        "awayFull": "Islanders",
+        "awayAbbrev": "NYI",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "awayScore": null,
+        "home": "Kraken",
+        "homeFull": "Kraken",
+        "homeAbbrev": "SEA",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "homeScore": null,
+        "status": "Sun · 03:00",
+        "gameState": "FUT",
+        "url": "https://www.nhl.com/gamecenter/nyi-vs-sea/2027/01/02/2026020668"
       }
     ],
     "recentResults": [
@@ -850,6 +984,24 @@
         "status": "FINAL",
         "gameState": "OFF",
         "url": "https://www.nhl.com/gamecenter/phi-vs-sjs/2027/01/01/2026020653"
+      },
+      {
+        "id": "2026020654",
+        "date": "2027-01-01",
+        "timestamp": "2027-01-01T23:00:00Z",
+        "away": "Wild",
+        "awayFull": "Wild",
+        "awayAbbrev": "MIN",
+        "awayLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "awayScore": 5,
+        "home": "Penguins",
+        "homeFull": "Penguins",
+        "homeAbbrev": "PIT",
+        "homeLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "homeScore": 2,
+        "status": "FINAL",
+        "gameState": "OFF",
+        "url": "https://www.nhl.com/gamecenter/min-vs-pit/2027/01/01/2026020654"
       }
     ],
     "standings": {
@@ -1086,13 +1238,13 @@
           "divisionName": "Metropolitan",
           "divisionRank": 8,
           "conferenceRank": 15,
-          "gamesPlayed": 40,
+          "gamesPlayed": 41,
           "wins": 15,
-          "losses": 22,
+          "losses": 23,
           "otLosses": 3,
           "points": 33,
           "streakCode": "L",
-          "streakCount": 4
+          "streakCount": 5
         },
         {
           "name": "Toronto Maple Leafs",
@@ -1136,13 +1288,13 @@
           "divisionName": "Central",
           "divisionRank": 1,
           "conferenceRank": 2,
-          "gamesPlayed": 41,
-          "wins": 25,
+          "gamesPlayed": 42,
+          "wins": 26,
           "losses": 9,
           "otLosses": 7,
-          "points": 57,
+          "points": 59,
           "streakCode": "W",
-          "streakCount": 1
+          "streakCount": 2
         },
         {
           "name": "Nashville Predators",
@@ -1370,69 +1522,9 @@
         }
       ]
     },
-    "updatedAt": "2027-01-02T01:32:09Z",
+    "updatedAt": "2027-01-02T08:25:58Z",
     "source": "NHL.com public Web API",
     "news": [
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "As trade request lingers, NHLPA files grievance on behalf of suspended Lightning star Kucherov",
-        "summary": "The NHLPA filed a grievance Friday on behalf of Nikita Kucherov after the Tampa Bay Lightning suspended the reigning MVP indefinitely without pay.",
-        "url": "https://www.espn.com/nhl/story/_/id/50941911/nhlpa-files-grievance-behalf-lightning-star-kucherov",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "U.S., Canada top groups as world juniors moves to quarterfinals",
-        "summary": "The United States beat Sweden on Thursday night to finish preliminary play atop Group A, while Canada beat Czechia to top Group B.",
-        "url": "https://www.espn.com/olympics/hockey/story/_/id/50935376/us-canada-top-groups-world-junior-hockey-championship",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Blackhawks goalie Commesso gets win in first game against hometown Bruins",
-        "summary": "Drew Commesso faced his hometown team for the first time and helped the Blackhawks to a 3-2 win over Jeremy Swayman and the Bruins.",
-        "url": "https://www.espn.com/nhl/story/_/id/50941707/blackhawks-goalie-drew-commesso-win-hometown-bruins",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Mammoth stage late comeback to upend Avs in first Winter Classic in Utah",
-        "summary": "MacKenzie Weegar got the Mammoth on the board with 5:05 left, Vincent Trocheck broke a tie with 44 seconds remaining and Utah beat Colorado on Thursday night.",
-        "url": "https://www.espn.com/nhl/story/_/id/50934736/trocheck-late-goal-mammoth-avs-winter-classic",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Source: Lightning's Kucherov willing to miss rest of season amid impasse",
-        "summary": "Suspended Lightning winger Nikita Kucherov is comfortable sitting out the rest of the season, if necessary, a source close to the reigning NHL MVP told ESPN.",
-        "url": "https://www.espn.com/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
-      {
-        "mark": "NHL",
-        "category": "NHL news",
-        "title": "Latvia, Slovakia use close wins to secure quarterfinal spots at world juniors",
-        "summary": "Rudolfs Berzkalns scored with 4:34 left and Latvia beat Norway 3-2 on Wednesday to secure a quarterfinal spot in the world junior hockey championship.",
-        "url": "https://www.espn.com/olympics/hockey/story/_/id/50925137/latvia-slovakia-win-world-junior-hockey-quarterfinals",
-        "publishedAt": "2027-01-02T01:13:26Z",
-        "time": "LATEST",
-        "source": "ESPN NHL"
-      },
       {
         "mark": "NHL",
         "category": "NHL news",
@@ -1494,8 +1586,8 @@
         "source": "CBS Sports NHL"
       }
     ],
-    "newsSource": "ESPN NHL · CBS Sports NHL",
-    "newsUpdatedAt": "2027-01-02T01:32:15Z"
+    "newsSource": "CBS Sports NHL",
+    "newsUpdatedAt": "2027-01-02T08:26:02Z"
   },
   "leagues": {
     "champions": {
@@ -1534,18 +1626,6 @@
           "https://crests.football-data.org/322.png"
         ],
         [
-          "NOT",
-          "Nottingham",
-          null,
-          "FUL",
-          "Fulham",
-          null,
-          "KO 15:00",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/351.png",
-          "https://crests.football-data.org/63.png"
-        ],
-        [
           "ARS",
           "Arsenal",
           null,
@@ -1580,6 +1660,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/402.png",
           "https://crests.football-data.org/354.png"
+        ],
+        [
+          "NOT",
+          "Nottingham",
+          null,
+          "FUL",
+          "Fulham",
+          null,
+          "KO 15:00",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/351.png",
+          "https://crests.football-data.org/63.png"
         ],
         [
           "BOU",
@@ -1849,30 +1941,6 @@
           "https://crests.football-data.org/356.png"
         ],
         [
-          "BRI",
-          "Bristol City",
-          1,
-          "WHU",
-          "West Ham",
-          2,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/387.png",
-          "https://crests.football-data.org/563.png"
-        ],
-        [
-          "NOR",
-          "Norwich",
-          3,
-          "LIN",
-          "Lincoln City",
-          0,
-          "FT",
-          "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/68.png",
-          "https://crests.football-data.org/1126.png"
-        ],
-        [
           "WRE",
           "Wrexham",
           1,
@@ -1909,16 +1977,28 @@
           "https://crests.football-data.org/715.png"
         ],
         [
-          "WAT",
-          "Watford",
-          0,
-          "QPR",
-          "QPR",
+          "BRI",
+          "Bristol City",
           1,
+          "WHU",
+          "West Ham",
+          2,
           "FT",
           "FOOTBALL-DATA.ORG · DELAYED",
-          "https://crests.football-data.org/346.png",
-          "https://crests.football-data.org/69.png"
+          "https://crests.football-data.org/387.png",
+          "https://crests.football-data.org/563.png"
+        ],
+        [
+          "NOR",
+          "Norwich",
+          3,
+          "LIN",
+          "Lincoln City",
+          0,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/68.png",
+          "https://crests.football-data.org/1126.png"
         ],
         [
           "SWA",
@@ -1967,6 +2047,18 @@
           "FOOTBALL-DATA.ORG · DELAYED",
           "https://crests.football-data.org/74.png",
           "https://crests.football-data.org/70.png"
+        ],
+        [
+          "WAT",
+          "Watford",
+          0,
+          "QPR",
+          "QPR",
+          1,
+          "FT",
+          "FOOTBALL-DATA.ORG · DELAYED",
+          "https://crests.football-data.org/346.png",
+          "https://crests.football-data.org/69.png"
         ],
         [
           "MIL",
@@ -3233,7 +3325,7 @@
           "W",
           "D",
           "L",
-          "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+          "https://crests.football-data.org/535.png"
         ],
         [
           "Troyes",
@@ -3859,7 +3951,7 @@
       ]
     }
   },
-  "newsUpdatedAt": "2027-01-02T01:32:15Z",
+  "newsUpdatedAt": "2027-01-02T08:26:02Z",
   "aaa": {
     "source": "TheSportsDB",
     "leagueId": "4593",
@@ -3941,7 +4033,7 @@
       }
     ],
     "championsSource": "Wikipedia current title pages",
-    "updatedAt": "2027-01-02T01:32:19Z"
+    "updatedAt": "2027-01-02T08:26:06Z"
   },
   "wwe": {
     "source": "TheSportsDB",
@@ -4020,7 +4112,7 @@
       },
       {
         "title": "Women's United States Championship",
-        "name": "Jacy Jayne",
+        "name": "Charlotte Flair",
         "url": "https://www.wwe.com/classics/titlehistory/womens-united-states-championship",
         "image": "https://www.wwe.com/f/styles/og_image/public/all/2024/12/WWE_World_Championship--3f7deec341d4257875929ee8ab140834--5ecea966961a3c5560ba144292dc1146.png"
       },
@@ -4079,27 +4171,117 @@
         "image": ""
       }
     ],
-    "championsUpdatedAt": "2027-01-02T01:32:19Z",
-    "updatedAt": "2027-01-02T01:32:19Z",
+    "championsUpdatedAt": "2027-01-02T08:26:06Z",
+    "updatedAt": "2027-01-02T08:26:06Z",
     "news": [
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "Drew McIntyre Releases Statement Addressing Online Impersonation Scams",
-        "summary": "Drew McIntyre sends a message to the fans. On social media recently, McIntyre released the following statement against impersonation scams. “It seems that these days, common sense isn't very common, especially online. Instead of giving the usual PSA to stop listening to obvious scammers pretending to be me or any of our superstars, male or…",
-        "url": "https://www.fightful.com/wrestling-news/drew-mcintyre-releases-statement-addressing-online-impersonation-scams",
-        "publishedAt": "2027-01-02T01:23:54Z",
-        "time": "8 MIN AGO",
+        "title": "WWE House Show Results (1/1/27): Tiffany Stratton vs. Tatum Paxley For WWE Women's Title",
+        "summary": "Tiffany Stratton defends the gold in her home state. Grand Casino Arena in Saint Paul, Minnesota, played host to WWE's house show on January 1st, 2027. There were multiple title bouts on the night, including Minnesota's own Tiffany Stratton defending the WWE Women's Championship against Tatum Paxley. Below are the results (courtesy of Pro Wrestling…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-house-show-results-1-1-27-tiffany-stratton-vs-tatum-paxley-for-wwe-womens-title",
+        "publishedAt": "2027-01-02T06:07:22Z",
+        "time": "2 HRS AGO",
         "source": "Fightful"
       },
       {
         "mark": "WWE",
         "category": "WWE news",
-        "title": "WWE SmackDown - 1/1/2027 Results W/ Live Updates",
+        "title": "AEW Dynamite New Year's Smash/WWE SmackDown - 1/1/2027: 4 Things We Hated & 4 Things We Loved",
+        "summary": "The best and the worst of January 1st's big double header from AEW and WWE.",
+        "url": "https://www.wrestlinginc.com/2361841/aew-dynamite-new-years-smash-wwe-smackdown-january-1-2027-4-things-hated-loved-opinion-review/",
+        "publishedAt": "2027-01-02T05:28:00Z",
+        "time": "2 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE SmackDown Results (1/1/2027): Jacy Jayne vs. Charlotte Flair, Cody Rhodes, Shiloh Hill, More",
+        "summary": "Full results for the January 1, 2027, WWE SmackDown edition from the Benchmark International Arena in Tampa, Florida. On January 1, 2027, World Wrestling Entertainment hosted a new episode of Friday Night SmackDown from the Benchmark International Arena in Tampa, Florida. Two title matches headlined the show. The full results are listed below. Refresh the…",
+        "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-results-1-1-2027-jacy-jayne-vs-charlotte-flair-cody-rhodes-shiloh-hill-more",
+        "publishedAt": "2027-01-02T04:25:00Z",
+        "time": "4 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Street Profits Earn WWE Tag Team Title Shot",
+        "summary": "The Street Profits move one step closer to reclaiming the WWE Tag Team Champions as they became the number one contenders on \"WWE SmackDown.\"",
+        "url": "https://www.wrestlinginc.com/2361829/street-profits-earn-wwe-tag-team-title-shot/",
+        "publishedAt": "2027-01-02T03:31:06Z",
+        "time": "4 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Women's Tag Team Title Match, More Set For 1/8 WWE SmackDown",
+        "summary": "Here’s everything confirmed for 1/8 WWE SmackDown. The first WWE SmackDown of the year aired on Friday night, when fans saw a new Women’s United States Champion crowned, among other things. Throughout the show, multiple matches were announced for next week’s event. After being beaten up by The Miz and Kit Wilson following his SmackDown…",
+        "url": "https://www.fightful.com/wrestling-news/womens-tag-team-title-match-more-set-for-1-8-wwe-smackdown",
+        "publishedAt": "2027-01-02T02:59:27Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Naraku Appears On 1/1 WWE SmackDown, Mists Ivar",
+        "summary": "Naraku appeared on the January 1, 2027 edition of WWE SmackDown. He appeared during the WWE Tag Team Championships #1 Contenders match between Bakusai (Shinsuke Nakamura & Kyoki), Street Profits (Montez Ford & Angelo Dawkins) and War Raiders (Erik & Ivar). Towards the end of the match, Naraku appeared and misted Ivar, who had just…",
+        "url": "https://www.fightful.com/wrestling-news/naraku-appears-on-1-1-wwe-smackdown-mists-ivar",
+        "publishedAt": "2027-01-02T02:53:03Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Cody Rhodes Addresses Top Of A Steel Cage Dive At WWE Live Event, Says He Apologizes To Nobody",
+        "summary": "Cody Rhodes says he will not apologize for his steel cage dive at a recent WWE Live Event. At a WWE Live Event from Wilkes-Barre, Pennsylvania, on December 26, 2026, Cody Rhodes faced Baron Corbin in a Steel Cage match. One moment from this match made headlines, in which Rhodes jumped off the steel cage…",
+        "url": "https://www.fightful.com/wrestling-news/cody-rhodes-addresses-top-of-a-steel-cage-dive-at-wwe-live-event-says-he-apologizes-to-nobody",
+        "publishedAt": "2027-01-02T02:46:27Z",
+        "time": "5 HRS AGO",
+        "source": "Fightful"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Charlotte Flair Dethrones Jacy Jayne On New Year's Day WWE SmackDown",
+        "summary": "Charlotte Flair kicks off 2027 in style as she can call herself a double champion following her WWE Women's US Title win on \"WWE SmackDown.\"",
+        "url": "https://www.wrestlinginc.com/2361822/charlotte-flair-dethrones-jacy-jayne-new-years-day-wwe-smackdown/",
+        "publishedAt": "2027-01-02T02:46:06Z",
+        "time": "5 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "AEW's MVP Assesses Potential Impact If Vince McMahon Returned To WWE",
+        "summary": "AEW star MVP has discussed the possibility of Vince McMahon returning to WWE and how the talent would react to it.",
+        "url": "https://www.wrestlinginc.com/2357149/wwe-aew-mvp-impact-vince-mcmahon-return/",
+        "publishedAt": "2027-01-02T02:00:00Z",
+        "time": "6 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "Damian Priest Retains WWE US Title In New Year's Day Defense",
+        "summary": "Damian Priest retained the United States Championship during \"WWE SmackDown\" to kick off 2027.",
+        "url": "https://www.wrestlinginc.com/2361819/damian-priest-retains-wwe-us-title-new-years-day-defense/",
+        "publishedAt": "2027-01-02T01:36:25Z",
+        "time": "6 HRS AGO",
+        "source": "Wrestling Inc"
+      },
+      {
+        "mark": "WWE",
+        "category": "WWE news",
+        "title": "WWE SmackDown - 1/1/2027 Results W/ Live Updates: US Title Defended, More",
         "summary": "On the first \"SmackDown\" of the New Year, there will be two titles on the line along with a Number One contenders match for the Men's WWE tag titles.",
         "url": "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog/",
         "publishedAt": "2027-01-01T22:00:00Z",
-        "time": "3 HRS AGO",
+        "time": "10 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4109,7 +4291,7 @@
         "summary": "Following his surprise return on \"WWE SmackDown,\" a new report indicates that WWE fans may be seeing more of Hornswoggle in the future.",
         "url": "https://www.wrestlinginc.com/2361690/wwe-hornswoggle-backstage-report-future/",
         "publishedAt": "2027-01-01T17:32:51Z",
-        "time": "7 HRS AGO",
+        "time": "14 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4119,7 +4301,7 @@
         "summary": "Following his teases of retirement, a new report provides an update on Shawn Spears' current contract status with WWE.",
         "url": "https://www.wrestlinginc.com/2361652/wwe-shawn-spears-backstage-report-contract-status-retirement-tease/",
         "publishedAt": "2027-01-01T16:25:14Z",
-        "time": "9 HRS AGO",
+        "time": "16 HRS AGO",
         "source": "Wrestling Inc"
       },
       {
@@ -4129,27 +4311,7 @@
         "summary": "Chad Gable has spoken fondly about his friendship with WWE producer and former tag team partner Jason Jordan, highlighting how their bond continues to grow.",
         "url": "https://www.wrestlinginc.com/2357135/wwe-chad-gable-jason-jordan-close-knit-bond-former-tag-partner/",
         "publishedAt": "2027-01-01T13:30:00Z",
-        "time": "12 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Chad Gable Details Long-Running Friendship With Fellow WWE Star Otis",
-        "summary": "Chad Gable opens up about his long-running friendship with Otis, with whom he once reigned as a WWE Raw Tag Team Champion.",
-        "url": "https://www.wrestlinginc.com/2357048/wwe-chad-gable-otis-details-long-running-friendship/",
-        "publishedAt": "2027-01-01T02:00:00Z",
-        "time": "23 HRS AGO",
-        "source": "Wrestling Inc"
-      },
-      {
-        "mark": "WWE",
-        "category": "WWE news",
-        "title": "Darby Allin: AEW Has 'Washed Out' Wrestlers Who Saw Company As Stepping Stone To WWE",
-        "summary": "TNT Champion Darby Allin says talents that viewed All Elite Wrestling as a stepping stone have since been washed out of the company.",
-        "url": "https://www.wrestlinginc.com/2361494/aew-wwe-darby-allin-washed-out-wrestlers-stepping-stone/",
-        "publishedAt": "2027-01-01T01:34:12Z",
-        "time": "23 HRS AGO",
+        "time": "18 HRS AGO",
         "source": "Wrestling Inc"
       }
     ],
